@@ -4,7 +4,16 @@
   "label": { "en": "Polling data",
              "nl": "Polling gegevens",
              "de": "Umfragedaten",
-             "fr": "Données de sondage"},
+             "fr": "Données de sondage",
+             "ar": "بيانات الاستطلاع",
+             "da": "Aflæsningsdata",
+             "es": "Datos de consulta",
+             "it": "Dati di polling",
+             "ko": "폴링 데이터",
+             "no": "Avlesningsdata",
+             "pl": "Dane odpytywania",
+             "ru": "Данные опроса",
+             "sv": "Avläsningsdata"},
   "children": 
   [
     {
@@ -14,7 +23,16 @@
       "en": "Pause start time (HH:MM)",
       "nl": "Pauze start tijd (HH:MM)",
       "de": "Pausenbeginn (HH:MM)",
-      "fr": "Heure de début de la pause (HH:MM)"
+      "fr": "Heure de début de la pause (HH:MM)",
+      "ar": "وقت بدء الإيقاف المؤقت (HH:MM)",
+      "da": "Pausens starttidspunkt (HH:MM)",
+      "es": "Hora de inicio de la pausa (HH:MM)",
+      "it": "Ora di inizio della pausa (HH:MM)",
+      "ko": "일시 중지 시작 시간(HH:MM)",
+      "no": "Starttid for pause (HH:MM)",
+      "pl": "Godzina rozpoczęcia wstrzymania (HH:MM)",
+      "ru": "Время начала паузы (HH:MM)",
+      "sv": "Pausens starttid (HH:MM)"
     },
     "default": "23:00"
   },
@@ -25,7 +43,16 @@
       "en": "Pause end time (HH:MM)",
       "nl": "Pauze eind tijd (HH:MM)",
       "de": "Endzeit der Pause (HH:MM)",
-      "fr": "Heure de fin de pause (HH:MM)"
+      "fr": "Heure de fin de pause (HH:MM)",
+      "ar": "وقت انتهاء الإيقاف المؤقت (HH:MM)",
+      "da": "Pausens sluttidspunkt (HH:MM)",
+      "es": "Hora de finalización de la pausa (HH:MM)",
+      "it": "Ora di fine della pausa (HH:MM)",
+      "ko": "일시 중지 종료 시간(HH:MM)",
+      "no": "Sluttid for pause (HH:MM)",
+      "pl": "Godzina zakończenia wstrzymania (HH:MM)",
+      "ru": "Время окончания паузы (HH:MM)",
+      "sv": "Pausens sluttid (HH:MM)"
     },
     "default": "06:00"
   },
@@ -36,14 +63,32 @@
      "en": "Polling interval",
      "nl": "Polling interval",
      "de": "Abfrageintervall",
-     "fr": "Intervalle d'interrogation"
+     "fr": "Intervalle d'interrogation",
+     "ar": "فترة الاستطلاع",
+     "da": "Aflæsningsinterval",
+     "es": "Intervalo de consulta",
+     "it": "Intervallo di polling",
+     "ko": "폴링 간격",
+     "no": "Avlesningsintervall",
+     "pl": "Interwał odpytywania",
+     "ru": "Интервал опроса",
+     "sv": "Avläsningsintervall"
    },
    "default": 15,
    "units": {
      "en": "minutes",
      "nl": "minuten",
      "de": "Minuten",
-     "fr": "minutes"
+     "fr": "minutes",
+     "ar": "دقائق",
+     "da": "minutter",
+     "es": "minutos",
+     "it": "minuti",
+     "ko": "분",
+     "no": "minutter",
+     "pl": "minuty",
+     "ru": "минут",
+     "sv": "minuter"
    }
   },
   {
@@ -54,7 +99,16 @@
      "en": "Perform pauses through flowcards",
      "nl": "Pauze uitvoeren door flowcards",
      "de": "Pausen durch Flowcards durchführen",
-     "fr": "Effectuer des pauses à travers des flowcards"
+     "fr": "Effectuer des pauses à travers des flowcards",
+     "ar": "تنفيذ الإيقاف المؤقت من خلال بطاقات التدفق",
+     "da": "Udfør pauser via flowkort",
+     "es": "Realizar pausas mediante tarjetas de flujo",
+     "it": "Esegui le pause tramite le schede di flusso",
+     "ko": "플로우 카드를 통해 일시 중지 수행",
+     "no": "Utfør pauser via flowkort",
+     "pl": "Wykonuj wstrzymania za pomocą kart przepływu",
+     "ru": "Выполнять паузы с помощью Flow-карт",
+     "sv": "Utför pauser via flowkort"
    }
   }
  ]}

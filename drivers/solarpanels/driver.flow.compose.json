@@ -6,13 +6,31 @@
         "en": "Pause solarpanel polling",
         "nl": "Pauzeer zonnepaneel polling",
         "de": "Solarpanel-Abfrage anhalten",
-        "fr": "Suspendre le sondage sur les panneaux solaires"
+        "fr": "Suspendre le sondage sur les panneaux solaires",
+        "ar": "إيقاف استطلاع الألواح الشمسية مؤقتًا",
+        "da": "Sæt solcelleaflæsning på pause",
+        "es": "Pausar la consulta de los paneles solares",
+        "it": "Metti in pausa il polling dei pannelli solari",
+        "ko": "태양광 패널 폴링 일시 중지",
+        "no": "Sett solcelleavlesning på pause",
+        "pl": "Wstrzymaj odpytywanie paneli słonecznych",
+        "ru": "Приостановить опрос солнечных панелей",
+        "sv": "Pausa avläsningen av solpaneler"
   },
   "hint": {
         "en": "This overrides pause start time",
         "nl": "Dit overschrijft de pauze starttijd",
         "de": "Dies überschreibt die Pausenstartzeit",
-        "fr": "Ceci remplace l'heure de début de la pause"
+        "fr": "Ceci remplace l'heure de début de la pause",
+        "ar": "سيؤدي هذا إلى تجاوز وقت بدء الإيقاف المؤقت",
+        "da": "Dette tilsidesætter pausens starttid",
+        "es": "Esto reemplaza la hora de inicio de la pausa",
+        "it": "Questo sovrascrive l'ora di inizio della pausa",
+        "ko": "일시 중지 시작 시간을 덮어씁니다",
+        "no": "Dette overstyrer starttiden for pausen",
+        "pl": "Zastępuje czas rozpoczęcia wstrzymania",
+        "ru": "Это заменяет время начала паузы",
+        "sv": "Detta åsidosätter pausens starttid"
   }
 },
 {
@@ -21,13 +39,31 @@
         "en": "Start solarpanel polling",
         "nl": "Start zonnepaneel polling",
         "de": "Solarpanel-Abfrage starten",
-        "fr": "Démarrer le sondage sur les panneaux solaires"
+        "fr": "Démarrer le sondage sur les panneaux solaires",
+        "ar": "بدء استطلاع الألواح الشمسية",
+        "da": "Start solcelleaflæsning",
+        "es": "Iniciar consulta de los paneles solares",
+        "it": "Avvia il polling dei pannelli solari",
+        "ko": "태양광 패널 폴링 시작",
+        "no": "Start solcelleavlesning",
+        "pl": "Rozpocznij odpytywanie paneli słonecznych",
+        "ru": "Начать опрос солнечных панелей",
+        "sv": "Starta avläsningen av solpaneler"
     },              
     "hint": {
         "en": "This overrides pause end time",
         "nl": "Dit overschrijft de pauze eindtijd",
         "de": "Dies überschreibt die Pausenendzeit",
-        "fr": "Ceci remplace l'heure de fin de la pause"
+        "fr": "Ceci remplace l'heure de fin de la pause",
+        "ar": "سيؤدي هذا إلى تجاوز وقت انتهاء الإيقاف المؤقت",
+        "da": "Dette tilsidesætter pausens sluttid",
+        "es": "Esto reemplaza la hora de finalización de la pausa",
+        "it": "Questo sovrascrive l'ora di fine della pausa",
+        "ko": "일시 중지 종료 시간을 덮어씁니다",
+        "no": "Dette overstyrer sluttiden for pausen",
+        "pl": "Zastępuje czas zakończenia wstrzymania",
+        "ru": "Это заменяет время окончания паузы",
+        "sv": "Detta åsidosätter pausens sluttid"
   }
 },
 {
@@ -36,13 +72,31 @@
       "en": "Reset polling counter",
       "nl": "Reset polling teller",
       "fr": "Réinitialiser le compteur de sondage",
-      "de": "Polling-Zähler zurücksetzen"
+      "de": "Polling-Zähler zurücksetzen",
+      "ar": "إعادة تعيين عداد الاستطلاع",
+      "da": "Nulstil pollingtælleren",
+      "es": "Restablecer el contador de consultas",
+      "it": "Reimposta il contatore di polling",
+      "ko": "폴링 카운터 초기화",
+      "no": "Tilbakestill pollingtelleren",
+      "pl": "Zresetuj licznik odpytywania",
+      "ru": "Сбросить счетчик опросов",
+      "sv": "Återställ avläsningsräknaren"
     },
       "hint": {
         "en": "Reset the counter to zero"               ,
         "nl": "Zet de teller weer op nul",
         "de": "Den Zähler auf Null zurücksetzen",
-        "fr": "Réinitialiser le compteur à zéro"
+        "fr": "Réinitialiser le compteur à zéro",
+        "ar": "إعادة ضبط العداد إلى الصفر",
+        "da": "Nulstil tælleren til nul",
+        "es": "Restablece el contador a cero",
+        "it": "Reimposta il contatore a zero",
+        "ko": "카운터를 0으로 초기화합니다",
+        "no": "Tilbakestill telleren til null",
+        "pl": "Zresetuj licznik do zera",
+        "ru": "Сбросить счетчик до нуля",
+        "sv": "Återställ räknaren till noll"
   }
 }     
 ],
@@ -53,13 +107,31 @@
         "en": "API call rejected ",
         "nl": "API-aanroep afgewezen",
         "de": "API-Aufruf abgelehnt",
-        "fr": "Appel API rejeté"
+        "fr": "Appel API rejeté",
+        "ar": "تم رفض استدعاء API",
+        "da": "API-kald afvist",
+        "es": "Llamada API rechazada",
+        "it": "Chiamata API rifiutata",
+        "ko": "API 호출 거부됨",
+        "no": "API-kall avvist",
+        "pl": "Odrzucono wywołanie API",
+        "ru": "Вызов API отклонен",
+        "sv": "API-anrop avvisat"
   },
     "hint": {
         "en": "Check your API settings and amount of calls",
         "nl": "Controleer uw API-instellingen en het aantal oproepen",
         "de": "Überprüfen Sie Ihre API-Einstellungen und die Anzahl der Aufrufe",
-        "fr": "Vérifiez vos paramètres API et le nombre d'appels"
+        "fr": "Vérifiez vos paramètres API et le nombre d'appels",
+        "ar": "تحقق من إعدادات API وعدد الاستدعاءات",
+        "da": "Kontrollér dine API-indstillinger og antal kald",
+        "es": "Comprueba la configuración de la API y el número de llamadas",
+        "it": "Controlla le impostazioni API e il numero di chiamate",
+        "ko": "API 설정과 호출 횟수를 확인하세요",
+        "no": "Kontroller API-innstillingene og antall kall",
+        "pl": "Sprawdź ustawienia API i liczbę wywołań",
+        "ru": "Проверьте настройки API и количество вызовов",
+        "sv": "Kontrollera API-inställningarna och antalet anrop"
   },
      "tokens": [
     {    
@@ -69,7 +141,16 @@
             "en": "API Return Code",
             "nl": "API Retourcode",
             "de": "API-Rückgabecode",
-            "fr": "Code de retour API"
+            "fr": "Code de retour API",
+            "ar": "رمز استجابة API",
+            "da": "API-returkode",
+            "es": "Código de respuesta de la API",
+            "it": "Codice di risposta API",
+            "ko": "API 반환 코드",
+            "no": "API-returkode",
+            "pl": "Kod odpowiedzi API",
+            "ru": "Код ответа API",
+            "sv": "API-returkod"
       }
     },
     {    
@@ -79,7 +160,16 @@
             "en": "API Return Message",
             "nl": "API Retourbericht",
             "de": "API-Rückgabemeldung",
-            "fr": "Message de retour API"
+            "fr": "Message de retour API",
+            "ar": "رسالة استجابة API",
+            "da": "API-returmeddelelse",
+            "es": "Mensaje de respuesta de la API",
+            "it": "Messaggio di risposta API",
+            "ko": "API 반환 메시지",
+            "no": "API-returmelding",
+            "pl": "Komunikat odpowiedzi API",
+            "ru": "Сообщение ответа API",
+            "sv": "API-returmeddelande"
       }
     }]
     }
@@ -90,13 +180,31 @@
         "en": "WEB polling is !{{active|not active}}",
         "nl": "WEB polling is !{{actief|niet actief}}",
         "de": "WEB-Abfrage ist !{{aktiv|nicht aktiv}}",
-        "fr": "Le sondage WEB est !{{actif|inactif}}"
+        "fr": "Le sondage WEB est !{{actif|inactif}}",
+        "ar": "استطلاع WEB !{{نشط|غير نشط}}",
+        "da": "WEB-aflæsning er !{{aktiv|ikke aktiv}}",
+        "es": "La consulta WEB está !{{activa|inactiva}}",
+        "it": "Il polling WEB è !{{attivo|non attivo}}",
+        "ko": "WEB 폴링이 !{{활성|비활성}} 상태입니다",
+        "no": "WEB-avlesning er !{{aktiv|ikke aktiv}}",
+        "pl": "Odpytywanie WEB jest !{{aktywne|nieaktywne}}",
+        "ru": "Опрос WEB !{{активен|неактивен}}",
+        "sv": "WEB-avläsning är !{{aktiv|inaktiv}}"
   },
     "hint": {
         "en": "Check if WEB polling is active or paused",
         "nl": "Controleer of WEB polling actief of gepauzeerd is",
         "de": "Überprüfen Sie, ob die WEB-Abfrage aktiv oder pausiert ist",
-        "fr": "Vérifiez si le sondage WEB est actif ou en pause"
+        "fr": "Vérifiez si le sondage WEB est actif ou en pause",
+        "ar": "تحقق مما إذا كان استطلاع WEB نشطًا أو متوقفًا مؤقتًا",
+        "da": "Kontrollér, om WEB-aflæsning er aktiv eller sat på pause",
+        "es": "Comprueba si la consulta WEB está activa o en pausa",
+        "it": "Verifica se il polling WEB è attivo o in pausa",
+        "ko": "WEB 폴링이 활성 상태인지 일시 중지되었는지 확인합니다",
+        "no": "Kontroller om WEB-avlesning er aktiv eller satt på pause",
+        "pl": "Sprawdź, czy odpytywanie WEB jest aktywne lub wstrzymane",
+        "ru": "Проверить, активен ли опрос WEB или приостановлен",
+        "sv": "Kontrollera om WEB-avläsningen är aktiv eller pausad"
   }
 }
 ]

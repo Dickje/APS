@@ -6,6 +6,8 @@ const { isValidTimeFormat, isPaused } = require('../../lib/apslib');
 const { setCapabilities } = require('../../lib/setEZ1capabilities');
 const { settings } = require('cluster');
 const debug = false; //Enable error reporting if true
+const changeSettings = require('../../lib/changeSettings');
+
 
 module.exports = class MyDevice extends Homey.Device {
 
@@ -58,13 +60,13 @@ module.exports = class MyDevice extends Homey.Device {
       
     });
 
-    await this.setSettings({
-      pause_start: this.pauseStartStr,
-      pause_end: this.pauseEndStr,
-      poll_interval: this.pollingInterval,
-      pause_by_flowcard: this.pause_by_flowcard,
-      maxPower: this.maxPower
-    })
+    // await this.setSettings({
+    //   pause_start: this.pauseStartStr,
+    //   pause_end: this.pauseEndStr,
+    //   poll_interval: this.pollingInterval,
+    //   pause_by_flowcard: this.pause_by_flowcard,
+    //   maxPower: this.maxPower
+    // })
 
     // Run once immediately on init
     console.log("Start polloop", this.getName());
@@ -272,62 +274,51 @@ module.exports = class MyDevice extends Homey.Device {
     console.log('🔧 Old settings:', oldSettings);
     console.log('🆕 New settings:', newSettings);
     console.log('🔑 Changed keys:', changedKeys,'\n');
-    
-    for (const key of changedKeys) {
-      let value = newSettings[key];
+    console.log('Naam ', this.getName())
 
-      if (key === 'set_DevicePower') {
-        this.maxPower = value; // Blijf string
-        const maxPowerNum = Number(value); // Converteer voor validatie
-        if (isNaN(maxPowerNum)) {
-          throw new Error(this.homey.__("Input_is_no_number"));
-        }
-        console.log(`Attempting to set device power to ${value}W  (min: ${this.minDevicePower}W, max: ${this.maxDevicePower}W)`);
-        if (!Number.isInteger(maxPowerNum) || maxPowerNum <= this.minDevicePower || maxPowerNum >= this.maxDevicePower) {
-          throw new Error(this.homey.__("maxDevicePower_incorrect", { min: this.minDevicePower, max: this.maxDevicePower }));
-        }
-        console.log(`Setting `, this.getName(), ` power to ${this.maxPower}W`);
-      }
-
-      if (key === 'poll_interval') {
-        const pollingIntervalnum = Number(value);
-        if (!Number.isInteger(pollingIntervalnum) || pollingIntervalnum <= 0 || pollingIntervalnum >= 61) {
-          throw new Error(this.homey.__("Polling_interval_incorrect"));
-        }
-        this.pollingInterval = pollingIntervalnum;
-        console.log("Polling interval changed to:", this.pollingInterval);
-      }
-
-      if (key === 'pause_start') {
-        if (!isValidTimeFormat(value)) {
-          throw new Error(this.homey.__("Pause_start_incorrect"));
-        }
-        this.pauseStartStr = value.trim();
-      }
-      
-      if (key === 'pause_end') {
-        if (!isValidTimeFormat(value)) {
-          throw new Error(this.homey.__("Pause_end_incorrect"));
-        }
-        this.pauseEndStr = value.trim();
-      }
-
-      if (key === 'pause_by_flowcard') {
-        this.pause_by_flowcard = value;
-      }
-    }
+    const updatedSettings = await changeSettings.call(this, oldSettings, newSettings, changedKeys);
 
     //Restart polling to reflect changes
-    {
-      setImmediate(async () => await this.pollLoop());
-    }
+  //   {
+  //     setImmediate(async () => await this.pollLoop());
+  //   }
 
-    return;
+  //   setImmediate(async () => {
+  //     try {
+  //       await this.pollLoop(); 
+  //     } catch (err) {
+  //       this.error('Error restarting pollLoop:', err);
+  //     }
+  //   });
+
+  //   return updatedSettings;
+
+  // } catch (err) {
+  //   console.log(`❌ Error in onSettings: ${err.message}`);
+  //   throw err; 
+  // }
+    
+  //   return updatedSettings;
+  // } catch (err) {
+  //   console.log(`❌ Error in onSettings: ${err.message}`);
+  //   throw err; // Rethrow to ensure Homey shows the error message to the user
+  // }
+  //} 
+    setImmediate(async () => {
+      try {
+        await this.pollLoop(); 
+      } catch (err) {
+        this.error('Error restarting pollLoop:', err);
+      }
+    });
+
+    return updatedSettings;
+
   } catch (err) {
     console.log(`❌ Error in onSettings: ${err.message}`);
-    throw err; // Rethrow to ensure Homey shows the error message to the user
+    throw err; 
   }
-  } 
+}
 
   async pollLoop() {
   try {
@@ -412,6 +403,8 @@ module.exports = class MyDevice extends Homey.Device {
    */
     async onDeleted() {
         this.log('Device deleted:', this.getName());
+        this.homey.clearTimeout;
+        this.homey.clearInterval;
         this.destroy();
     }
 

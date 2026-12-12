@@ -8,12 +8,52 @@
   "class": "solarpanel",
   "capabilities": [
     "measure_power",
-    "peak_power", 
+    "peak_power",
+    "meter_power.lifetime",
     "meter_power.exported",
     "measure_voltage",
     "measure_temperature",
     "inverters_online"
   ],
+"capabilitiesOptions": {
+    "meter_power.lifetime": {
+      "title": {
+        "en": "Total production",
+        "nl": "Totale productie",
+        "fr": "Production totale",
+        "de": "Gesamtproduktion",
+        "ar": "إجمالي الإنتاج",
+        "da": "Samlet produktion",
+        "es": "Producción total",
+        "it": "Produzione totale",
+        "ko": "총 생산량",
+        "no": "Total produksjon",
+        "pl": "Całkowita produkcja",
+        "ru": "Общая выработка",
+        "sv": "Total produktion"
+      },
+      "icon": "assets/icons/lifetime.svg"  
+    },
+    "meter_power.exported": {
+      "title": {
+        "en": "Production today",
+        "nl": "Productie vandaag",
+        "fr": "Production du jour",
+        "de": "Produktion heute",
+        "ar": "إنتاج اليوم",
+        "da": "Produktion i dag",
+        "es": "Producción de hoy",
+        "it": "Produzione di oggi",
+        "ko": "오늘 생산량",
+        "no": "Produksjon i dag",
+        "pl": "Produkcja dzisiaj",
+        "ru": "Выработка за сегодня",
+        "sv": "Produktion idag"
+      },
+      "icon": "assets/icons/measure_power.svg"  
+    }
+  },
+
   "platforms": [
     "local"
   ],
@@ -36,7 +76,7 @@
       "id": "list_devices",
       "template": "list_devices",
       "navigation": {
-      "next": "add_devices"
+        "next": "add_devices"
       }
     },
     {

@@ -6,7 +6,6 @@ module.exports = class MyApi extends Homey.Api {
     async fetchData(request_path, request_param, http_method, api_Key, api_Secret) {
  
         console.log('API request called');
-        //throw new Error("API call rejected");
         const axios = require("axios"); 
         const timestamp = Date.now().toString();
         const myUUID = uuidFromTimestamp(Date.now());
@@ -40,8 +39,6 @@ module.exports = class MyApi extends Homey.Api {
 
         const url = base_url + request_path + request_param;
         console.log('Complete URL:', url);
-        //console.log('Laatste segment:', lastSegment);
-
 
         try {
             const response = await axios.get(url, { headers });

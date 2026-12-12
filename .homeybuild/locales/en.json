@@ -1,41 +1,50 @@
 {
     "pair": {
-    "ecu": {
-      "title": "Please enter your ECU details"
+        "ecu": {
+            "title": "Please enter your ECU details"
+        },
+        "ez1": {
+            "title": "Please enter your EZ1 IP address"
+        },
+        "ip_address": "IP address",
+        "connect": "Connect",
+        "solarpanels": {
+            "title": "Please enter your API details"
+        },
+        "api_secret": "APsystems API secret",
+        "api_key": "APsystems API key",
+        "system_identity": "APsystems system identity"
     },
-    "ez1": {
-      "title": "Please enter your EZ1 IP address"
+    "repair": {
+        "ecurep": {
+            "title": "Enter your ECU details (including changes)"
+        },
+        "ip_address": "IP address",
+        "connect": "Connect"
     },
-    "ip_address": "IP address",
-    "connect": "Connect",
-    "solarpanels": {
-      "title": "Please enter your API details"
-    },
-    "api_secret": "APsystems API secret",
-    "api_key": "APsystems API key",
-    "system_identity": "APsystems system identity"
-  },
-    "IP_address_saved": "IP address was successfully saved.",
+    "IP_address_saved": "The IP address for __setting__ is now __value__.",
     "IP_address_invalid": "This is an invalid IP address.",
-    "ECU_ID_saved": "The ECU ID has been saved.",
+    "ECU_ID_saved": "The ECU serial number is now __value__.",
     "ECU_ID_invalid": "The ECU ID must contain 12 digits.",
     "Connection_error": "Connection error ",
     "ECU_timeout": "No response from ECU",
     "ECU_token": "ECU response data",
     "ECU_data_failure ": "Error retrieving data from ECU: ",
-    "ECU_connection_failure ": "Error connecting to ECU", 
-     "polling_too_fast": "An interval of less than 5 minutes is not recommended",
-    "Pause_start_changed" : "Pause start has changed",
-    "Pause_start_incorrect" : "The pause start time is incorrect",
-    "Pause_end_changed" : "The pause end time has changed",
-    "Pause_end_incorrect" : "The pause end time is incorrect",
-    "Polling_interval_changed": "Polling interval changed",
-    "pause_by_flowcard_changed" : "Polling choice changed",
-    "pause_by_flowcard_incorrect" : "Error in polling choice change",
+    "ECU_connection_failure ": "Error connecting to ECU",
+    "polling_too_fast": "An interval of less than 5 minutes is not recommended",
+    "Pause_start_changed": "The pause start time for __setting__ changed to __value__.",
+    "Pause_start_incorrect": "The pause start time is incorrect",
+    "Pause_end_changed": "The pause end time for __setting__ changed to __value__.",
+    "Pause_end_incorrect": "The pause end time is incorrect",
+    "Polling_interval_changed": "Polling interval for __setting__ changed to __value__ minutes.",
+    "polling_too_much": "This will result in more than 1000 API calls per month",
+    "pause_by_flowcard_true": "Polling by flowcard for __setting__ enabled.",
+    "pause_by_flowcard_false": "Polling by flowcard for __setting__ disabled.",
+    "pause_by_flowcard_incorrect": "Error in polling choice change",
     "API call rejected": "API call rejected",
-    "all_online": "All inverters online",
     "maxDevicePower_incorrect": "The input power must be an integer from __min__ to __max__.",
     "Input_is_no_number": "The input is not a valid number.",
     "connection_error": "No connection to device",
-    "timeout_error": "No response from device"
-}  
+    "timeout_error": "No response from device",
+    "set_DevicePower": "Power for __setting__ set to __value__ W."
+}

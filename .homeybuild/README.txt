@@ -1,4 +1,4 @@
-This app allows you to read the generated power and energy from either the ECU and/ or via the web API.
+This app allows you to read the generated power and energy from either the ECU-R and/ or via the web API.
 
 For using the ECU: 
 - Download and install the EMA Manager app on your mobile device from the appropriate app store.

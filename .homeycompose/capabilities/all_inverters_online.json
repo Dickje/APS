@@ -1,0 +1,23 @@
+{
+  "type": "boolean",
+  "title": { 
+     "en": "All inverters online",
+     "nl": "Alle omvormers online",
+     "fr": "Tous les onduleurs en ligne",
+     "de": "Alle Wechselrichter online",
+     "ar": "جميع العواكس متصلة",
+     "da": "Alle invertere online",
+     "es": "Todos los inversores en línea",
+     "it": "Tutti gli inverter online",
+     "ko": "모든 인버터가 온라인 상태입니다",
+     "no": "Alle invertere online",
+     "pl": "Wszystkie inwertery online",
+     "ru": "Все инверторы онлайн",
+     "sv": "Alla växelriktare online"},
+  "uiComponent": "sensor",
+  "getable": true,
+  "setable": false,
+  "units": { "en": ""},
+  "insights": false,
+  "icon" : "/assets/icons/inverters_online.svg"
+}

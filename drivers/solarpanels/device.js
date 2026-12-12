@@ -2,9 +2,10 @@
 
 const Homey = require('homey');
 const MyApi = require('./api');
-//const { isValidTimeFormat } = require('../../lib/apslib');
 const { setCapabilities } = require('../../lib/setWebAPIcapabilities');
 const { isValidTimeFormat, isPaused } = require('../../lib/apslib');
+const { changeSettings } = require('../../lib/changeSettings');
+
 let pauseStartStr;
 let pauseEndStr;
 let pollingInterval=30;
@@ -41,15 +42,18 @@ module.exports = class MyWebApi extends Homey.Device {
       if (isNaN(pollingInterval) || pollingInterval < 1) { pollingInterval = 30; }
     }
 
-    this.homey.flow.getActionCard('polling_pause_panel').registerRunListener(async (args, state) => {
+    this.homey.flow.getConditionCard('WEB_polling_active').registerRunListener(async() => {
+      return polling_on; })
+
+    this.homey.flow.getActionCard('polling_pause_panel').registerRunListener(async () => {
       console.log('Flowcard polling_pause_panel triggered');
       polling_on = false;});
 
-    this.homey.flow.getActionCard('polling_start_panel').registerRunListener(async (args, state) => {
+    this.homey.flow.getActionCard('polling_start_panel').registerRunListener(async () => {
       console.log('Flowcard polling_start_panel triggered');
       polling_on = true;});
 
-    this.homey.flow.getActionCard('polling_reset').registerRunListener(async (args, state) => {
+    this.homey.flow.getActionCard('polling_reset').registerRunListener(async () => {
       console.log('Flowcard pollingcounter_reset');
       measure_polling = 0;
       await this.setStoreValue('measure_polling', measure_polling);});
@@ -59,13 +63,13 @@ module.exports = class MyWebApi extends Homey.Device {
       measure_polling = 1;
     }
 
-    await this.setSettings({
-      pause_start: pauseStartStr,
-      pause_end: pauseEndStr,
-      poll_interval: pollingInterval,
-      pause_by_flowcard: pause_by_flowcard,
-      polling_on: polling_on
-    })
+    // await this.setSettings({
+    //   pause_start: pauseStartStr,
+    //   pause_end: pauseEndStr,
+    //   poll_interval: pollingInterval,
+    //   pause_by_flowcard: pause_by_flowcard,
+    //   polling_on: polling_on
+    // })
 
     const settings = this.getSettings();
     console.log('Alle settings voor WEB:', settings);
@@ -137,126 +141,67 @@ module.exports = class MyWebApi extends Homey.Device {
 }
  
    
-epochToDate(epoch) {
-  try {
-    let date = new Date(epoch*1); //* 1 for typeconversion string to number
-    let year = date.getFullYear();
-    let month = String(date.getMonth() + 1).padStart(2, '0'); // January is 0, so add 1
-    let day = String(date.getDate()).padStart(2, '0'); // The last bit makes sure that the result is two digits
-    return `${year}-${month}-${day}`;
-  } catch (error){
-    console.log('Error in epochToDate ', error);
-    return
+  epochToDate(epoch) {
+    try {
+      let date = new Date(epoch*1); //* 1 for typeconversion string to number
+      let year = date.getFullYear();
+      let month = String(date.getMonth() + 1).padStart(2, '0'); // January is 0, so add 1
+      let day = String(date.getDate()).padStart(2, '0'); // The last bit makes sure that the result is two digits
+      return `${year}-${month}-${day}`;
+    } catch (error){
+      console.log('Error in epochToDate ', error);
+      return
+    }
   }
-}
 
   async onAdded() {
     this.log('Solarpanel has been added');
     //this.log('Mydevice', returndata);
      }
 
-  async onSettings({ oldSettings, newSettings, changedKeys }) {
-  console.log('Solarpanel settings where changed');
-  console.log('🔧 Old settings:', oldSettings);
-  console.log('🆕 New settings:', newSettings);
-  console.log('🔑 Changed keys:', changedKeys);
-
+async onSettings({ oldSettings, newSettings, changedKeys }) {
   try {
-  const messages = [];
-  await this.unsetWarning();
+    console.log('Solarpanel settings where changed');
+    console.log('🔧 Old settings:', oldSettings);
+    console.log('🆕 New settings:', newSettings);
+    console.log('🔑 Changed keys:', changedKeys);
 
-  for (const key of changedKeys) {
-    let value = newSettings[key];
-    console.log('Key', key);
-    console.log('Setting', value);
-
-    if (key === 'pause_start') {
-      // Validate the new value (not the old variable)
-      if (isValidTimeFormat(value)) {
-        this.homey.settings.set("pause_start", value);
-        pauseStartStr = value.trim();
-        messages.push(this.homey.__("Pause_start_changed"));
-      } else {
-        messages.push(this.homey.__("Pause_start_incorrect"));
-      }
-    }
-
-    if (key === 'pause_end') {
-      if (isValidTimeFormat(value)) {
-        this.homey.settings.set("pause_end", value);
-        pauseEndStr = value.trim();
-        messages.push(this.homey.__("Pause_end_changed"));
-      } else {
-        messages.push(this.homey.__("Pause_end_incorrect"));
-      }
-    }
-    if (key === 'pause_by_flowcard') {
-      // Validate the new value (not the old variable)
-      this.homey.settings.set("pause_by_flowcard", value);
-      pause_by_flowcard = value;
-      messages.push(this.homey.__("Pause_by_flowcard_changed"));
-    }
-    
-    if (key === 'poll_interval') {
-       const pollingIntervalnum = Number(pollingInterval);
-       if (Number.isInteger(pollingIntervalnum) && pollingIntervalnum > 1 && pollingIntervalnum < 61) {
-        //await this.setSettings({ poll_interval: value});
-        pollingInterval=value;
-        //  this.homey.settings.set("polling_interval", value);
-        //  pollingInterval=value;
-         messages.push(this.homey.__("Polling_interval_changed"));
-         await this.pollLoop(); // Restart polling with new interval
-       } else {
-            messages.push(this.homey.__("Polling_interval_incorrect"));
-       }
-    }
-  }
-
-  const [endHour, endMinute] = pauseEndStr.split(':').map(Number);
-  const [startHour, startMinute] = pauseStartStr.split(':').map(Number);
-  let pollingWindow = (endHour * 60 + endMinute) - (startHour * 60 + startMinute);
-    if (pollingWindow < 0) {
-    pollingWindow = pollingWindow + 24 * 60; 
-  }
+    const updatedSettings = await changeSettings.call(this, oldSettings, newSettings, changedKeys);
   
-  console.log(pauseEndStr, pauseStartStr);
-  console.log('pollingWindow (minutes): ' , pollingWindow);
-  const pollingperday = pollingWindow / pollingInterval
-  console.log('pollingperday: ', pollingperday);
-  if (pollingperday*30 > 1000) {
-    messages.push(this.homey.__("polling_too_much"));
-    console.log('⚠️ Polling too much warning set, polling per day: ', pollingperday);
-      //https://github.com/athombv/eu.huum/blob/d36061bd219cecd88019c4e9f507f1efc7061a67/lib/HuumDevice.js#L148
-      //https://apps-sdk-v3.developer.homey.app/Device.html#setWarning
-
-      await this.setWarning(this.homey.__('polling_too_much',)); 
-      //} else {await this.setWarning(null);
-  }
-
-      await this.setSettings({
-      pause_start: pauseStartStr,
-      pause_end: pauseEndStr,
-      poll_interval: pollingInterval,
-      pause_by_flowcard: pause_by_flowcard
-    })
+    //Restart polling to reflect changes
+    setImmediate(async () => {
+      try {
+        await this.pollLoop(); 
+      } catch (err) {
+        this.error('Error restarting pollLoop:', err);
+      }
+    });
+    //   await this.setSettings({
+    //   pause_start: pauseStartStr,
+    //   pause_end: pauseEndStr,
+    //   poll_interval: pollingInterval,
+    //   pause_by_flowcard: pause_by_flowcard
+    // })
 
   // Combine all messages into a single return value
   //Promise.resolve().then(() => this.onInit()); // To prevent that setSettings is still running when callin onInit
-  return messages.join('\n');
+  return updatedSettings;
 
   } catch (err) {
     console.log(`❌ Error in onSettings: ${err.message}`);
+    throw err;
   } 
 
-   
-  }
+}
 
   async onRenamed(name) {
-    this.log('Solarpanel was renamed');
+    this.log('Solarpanel was renamed to ', name);
   }
 
   async onDeleted() {
     this.log('Solarpanel has been deleted');
+    this.homey.clearTimeout;
+    this.homey.clearInterval;
     this.destroy();
   }
 
@@ -276,9 +221,9 @@ async pollLoop() {
     return;
   }
 
-  this.homey.flow.getConditionCard('WEB_polling_active').registerRunListener(async() => {
-      return polling_on;
-  })
+  // this.homey.flow.getConditionCard('WEB_polling_active').registerRunListener(async() => {
+  //     return polling_on;
+  // })
 
   try {
     pause_by_flowcard = this.getSetting('pause_by_flowcard');

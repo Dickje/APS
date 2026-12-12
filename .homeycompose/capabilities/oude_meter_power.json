@@ -1,0 +1,23 @@
+{
+  "type": "number",
+  "title": {
+      "en": "Todays energy",
+      "nl": "Energie vandaag",
+      "fr": "Performance aujourd'hui",
+      "de": "Leistung heute",
+      "ar": "طاقة اليوم",
+      "da": "Dagens energi",
+      "es": "Energía de hoy",
+      "it": "Energia di oggi",
+      "ko": "오늘의 에너지",
+      "no": "Dagens energi",
+      "pl": "Energia dzisiaj",
+      "ru": "Энергия за сегодня",
+      "sv": "Dagens energi"},
+  "uiComponent": "sensor",
+  "getable": true,
+  "setable": false,
+  "units": { "en": "kWh"},
+  "insights": true,
+  "icon" : "/assets/icons/measure_power.svg"
+}

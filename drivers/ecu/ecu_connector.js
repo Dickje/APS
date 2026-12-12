@@ -11,8 +11,7 @@ const net = require('net');
       const client = new net.Socket();
       client.setTimeout(5000); // 5 seconds timeout
       let hasError = false;
-      let err;
-
+     
       client.connect(8899, ECU_address, () => { client.write(ECU_command, 'utf-8'); });
 
       client.on('error', (err) => {

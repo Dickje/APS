@@ -15,30 +15,36 @@
         "api_key": "Clé API APsystems",
         "system_identity": "Identité du système APsystems"
     },
-    "IP_address_saved": "L'adresse IP a été enregistrée avec succès.",
+    "repair": {
+        "ecurep": {
+            "title": "Saisissez les informations (modifiées) de votre ECU"
+        },
+        "ip_address": "Adresse IP",
+        "connect": "Connecter"
+    },
+    "IP_address_saved": "L'adresse IP de __setting__ est maintenant __value__.",
     "IP_address_invalid": "Il s'agit d'une adresse IP invalide.",
-    "ECU_ID_saved": "L'ID de l'ECU a été enregistré.",
+    "ECU_ID_saved": "Le numéro de série de l'ECU est maintenant __value__.",
     "ECU_ID_invalid": "L'ID ECU doit contenir 12 chiffres.",
     "Connection_error": "Erreur de connexion",
     "ECU_timeout": "Aucune réponse de l'ECU",
     "ECU_token": "Données de réponse de l'ECU",
     "ECU_data_failure ": "Erreur lors de la récupération des données de l'ECU: ",
     "ECU_connection_failure ": "Erreur de connexion à l'ECU",
-     "polling_too_fast": "Un intervalle inférieur à 5 minutes n'est pas recommandé",
-    "Pause_start_changed" : "Le départ de la pause a changé",
-    "Pause_start_incorrect" : "L'heure de début de la pause est incorrecte",
-    "Pause_end_changed" : "L'heure de fin de la pause a changé",
-    "Pause_end_incorrect" : "L'heure de fin de la pause est incorrecte",
-    "Polling_interval_changed": "L'intervalle d'interrogation a été modifié",
-    "pause_by_flowcard_changed" : "Changement de choix de sondage",
-    "pause_by_flowcard_incorrect" : "Erreur dans le changement de choix du sondage",
+    "polling_too_fast": "Un intervalle inférieur à 5 minutes n'est pas recommandé",
+    "Pause_start_changed": "L'heure de début de pause de __setting__ a été modifiée à __value__.",
+    "Pause_start_incorrect": "L'heure de début de la pause est incorrecte",
+    "Pause_end_changed": "L'heure de fin de pause de __setting__ a été modifiée à __value__.",
+    "Pause_end_incorrect": "L'heure de fin de la pause est incorrecte",
+    "Polling_interval_changed": "L'intervalle d'interrogation de __setting__ a été modifié à __value__ minutes.",
+    "polling_too_much": "Cela entraînera plus de 1000 appels API par mois",
+    "pause_by_flowcard_true": "Interrogation par flowcard pour __setting__ activée.",
+    "pause_by_flowcard_false": "Interrogation par flowcard pour __setting__ désactivée.",
+    "pause_by_flowcard_incorrect": "Erreur dans le changement de choix du sondage",
     "API call rejected": "Appel API rejeté",
-    "all_online": "Tous les onduleurs en ligne",
     "maxDevicePower_incorrect": "La puissance d'entrée doit être un nombre entier entre __min__ et __max__.",
     "Input_is_no_number": "L'entrée n'est pas un nombre valide.",
-    "connection error": "Aucune connexion à l'appareil.",
-    "timeout_error": "Aucune réponse de l'appareil"
-
-    
-
-}  
+    "timeout_error": "Aucune réponse de l'appareil",
+    "set_DevicePower": "La puissance de __setting__ a été réglée sur __value__ W.",
+    "connection_error": "Aucune connexion à l'appareil."
+}

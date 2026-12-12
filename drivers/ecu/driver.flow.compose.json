@@ -6,13 +6,31 @@
         "en": "Start ECU polling",
         "nl": "Start ECU polling",
         "de": "Umfrage ECU starten",
-        "fr": "Démarrer le sondage ECU "
+        "fr": "Démarrer le sondage ECU ",
+        "ar": "بدء استطلاع ECU",
+        "da": "Start ECU-aflæsning",
+        "es": "Iniciar consulta de la ECU",
+        "it": "Avvia il polling della ECU",
+        "ko": "ECU 폴링 시작",
+        "no": "Start ECU-avlesning",
+        "pl": "Rozpocznij odpytywanie ECU",
+        "ru": "Начать опрос ECU",
+        "sv": "Starta ECU-avläsning"
     },
     "hint": {
         "en": "This overrides pause end time",
         "nl": "Dit overschrijft de pauze eindtijd",
         "de": "Dies überschreibt die Pausenendzeit",
-        "fr": "Ceci remplace l'heure de fin de la pause"
+        "fr": "Ceci remplace l'heure de fin de la pause",
+        "ar": "سيؤدي هذا إلى تجاوز وقت انتهاء الإيقاف المؤقت",
+        "da": "Dette tilsidesætter pausenes sluttid",
+        "es": "Esto reemplaza la hora de finalización de la pausa",
+        "it": "Questo sovrascrive l'ora di fine della pausa",
+        "ko": "일시 중지 종료 시간을 덮어씁니다",
+        "no": "Dette overstyrer sluttiden for pausen",
+        "pl": "Zastępuje czas zakończenia wstrzymania",
+        "ru": "Это заменяет время окончания паузы",
+        "sv": "Detta åsidosätter pausens sluttid"
         }
     },   
     {
@@ -21,13 +39,31 @@
         "en": "Pause ECU polling",
         "nl": "Pauzeer ECU polling",
         "de": "Umfrage ECU pausieren",
-        "fr": "Suspendre le ECU sondage"
+        "fr": "Suspendre le ECU sondage",
+        "ar": "إيقاف استطلاع ECU مؤقتًا",
+        "da": "Sæt ECU-aflæsning på pause",
+        "es": "Pausar la consulta de la ECU",
+        "it": "Metti in pausa il polling della ECU",
+        "ko": "ECU 폴링 일시 중지",
+        "no": "Sett ECU-avlesning på pause",
+        "pl": "Wstrzymaj odpytywanie ECU",
+        "ru": "Приостановить опрос ECU",
+        "sv": "Pausa ECU-avläsning"
   },
   "hint": {
         "en": "This overrides pause start time",
         "nl": "Dit overschrijft de pauze starttijd",
         "de": "Dies überschreibt die Pausenstartzeit",
-        "fr": "Ceci remplace l'heure de début de la pause"
+        "fr": "Ceci remplace l'heure de début de la pause",
+        "ar": "سيؤدي هذا إلى تجاوز وقت بدء الإيقاف المؤقت",
+        "da": "Dette tilsidesætter pausenes starttid",
+        "es": "Esto reemplaza la hora de inicio de la pausa",
+        "it": "Questo sovrascrive l'ora di inizio della pausa",
+        "ko": "일시 중지 시작 시간을 덮어씁니다",
+        "no": "Dette overstyrer starttiden for pausen",
+        "pl": "Zastępuje czas rozpoczęcia wstrzymania",
+        "ru": "Это заменяет время начала паузы",
+        "sv": "Detta åsidosätter pausens starttid"
   }
 }
 ],
@@ -39,13 +75,31 @@
     "en": "Error in retreiving ECU-data",
     "nl": "Fout bij het ophalen van ECU-gegevens",
     "de": "Fehler beim Abrufen der ECU-Daten",
-    "fr": "Erreur lors de la récupération des données ECU"
+    "fr": "Erreur lors de la récupération des données ECU",
+    "ar": "خطأ في استرداد بيانات ECU",
+    "da": "Fejl ved hentning af ECU-data",
+    "es": "Error al obtener los datos de la ECU",
+    "it": "Errore nel recupero dei dati della ECU",
+    "ko": "ECU 데이터 검색 오류",
+    "no": "Feil ved henting av ECU-data",
+    "pl": "Błąd pobierania danych ECU",
+    "ru": "Ошибка получения данных ECU",
+    "sv": "Fel vid hämtning av ECU-data"
             },
   "hint":   {
     "en": "Let's you know when the ECU is not communicating",
     "nl": "Laat je weten dat de ECU niet communiceert",
     "de": "Informiert Sie darüber, dass die ECU nicht kommuniziert",
-    "fr": "Vous permet de savoir que l'ECU ne communique pas"
+    "fr": "Vous permet de savoir que l'ECU ne communique pas",
+    "ar": "يُعلمك عندما لا تتصل وحدة ECU",
+    "da": "Giver dig besked, når ECU'en ikke kommunikerer",
+    "es": "Te avisa cuando la ECU no se comunica",
+    "it": "Ti avvisa quando la ECU non comunica",
+    "ko": "ECU가 통신하지 않을 때 알려줍니다",
+    "no": "Varsler deg når ECU-en ikke kommuniserer",
+    "pl": "Powiadamia, gdy ECU nie komunikuje się",
+    "ru": "Сообщает, если ECU не отвечает",
+    "sv": "Meddelar dig när ECU:n inte kommunicerar"
             },
   "tokens": [
             {
@@ -55,13 +109,31 @@
         "en": "Error message",
         "de": "Fehlermeldung",
         "fr": "Message d'erreur",
-        "nl": "Foutmelding"
+        "nl": "Foutmelding",
+        "ar": "رسالة الخطأ",
+        "da": "Fejlmeddelelse",
+        "es": "Mensaje de error",
+        "it": "Messaggio di errore",
+        "ko": "오류 메시지",
+        "no": "Feilmelding",
+        "pl": "Komunikat o błędzie",
+        "ru": "Сообщение об ошибке",
+        "sv": "Felmeddelande"
                 },
       "example":{
         "en": "No connection to ECU",
         "fr": "Aucune connexion à l'ECU",
         "de": "Keine Verbindung zur ECU",
-        "nl": "Geen verbinding met ECU"
+        "nl": "Geen verbinding met ECU",
+        "ar": "لا يوجد اتصال بوحدة ECU",
+        "da": "Ingen forbindelse til ECU",
+        "es": "Sin conexión con la ECU",
+        "it": "Nessuna connessione alla ECU",
+        "ko": "ECU에 연결되지 않음",
+        "no": "Ingen forbindelse til ECU",
+        "pl": "Brak połączenia z ECU",
+        "ru": "Нет соединения с ECU",
+        "sv": "Ingen anslutning till ECU"
                 }
              }
             ]
@@ -73,13 +145,31 @@
         "en": "Power has changed",
         "nl": "Vermogen is veranderd",
         "de": "Leistung hat sich geändert",
-        "fr": "La puissance a changé"
+        "fr": "La puissance a changé",
+        "ar": "تغيرت القدرة",
+        "da": "Effekten er ændret",
+        "es": "La potencia ha cambiado",
+        "it": "La potenza è cambiata",
+        "ko": "전력이 변경됨",
+        "no": "Effekten er endret",
+        "pl": "Moc uległa zmianie",
+        "ru": "Мощность изменилась",
+        "sv": "Effekten har ändrats"
   },
     "hint": {
         "en": "Triggers when the ECU power changes",
         "nl": "Wordt geactiveerd als het vermogen van de ECU verandert",
         "de": "Wird ausgelöst, wenn sich die ECU-Leistung ändert",
-        "fr": "Déclenché lorsque la puissance de l'ECU change"
+        "fr": "Déclenché lorsque la puissance de l'ECU change",
+        "ar": "يتم تشغيله عند تغير قدرة وحدة ECU",
+        "da": "Udløses, når ECU-effekten ændres",
+        "es": "Se activa cuando cambia la potencia de la ECU",
+        "it": "Si attiva quando cambia la potenza della ECU",
+        "ko": "ECU 전력이 변경되면 실행됩니다",
+        "no": "Utløses når ECU-effekten endres",
+        "pl": "Uruchamia się, gdy zmieni się moc ECU",
+        "ru": "Срабатывает при изменении мощности ECU",
+        "sv": "Utlöses när ECU-effekten ändras"
   },
     "tokens": [
     {
@@ -89,13 +179,31 @@
         "en": "New power",
         "de": "Neue Leistung",
         "fr": "Nouvelle puissance",
-        "nl": "Nieuw vermogen"
+        "nl": "Nieuw vermogen",
+        "ar": "القدرة الجديدة",
+        "da": "Ny effekt",
+        "es": "Nueva potencia",
+        "it": "Nuova potenza",
+        "ko": "새 전력",
+        "no": "Ny effekt",
+        "pl": "Nowa moc",
+        "ru": "Новая мощность",
+        "sv": "Ny effekt"
       },
       "example": {
         "en": "3500",
         "fr": "3500",
         "de": "3500",
-        "nl": "3500"
+        "nl": "3500",
+        "ar": "3500",
+        "da": "3500",
+        "es": "3500",
+        "it": "3500",
+        "ko": "3500",
+        "no": "3500",
+        "pl": "3500",
+        "ru": "3500",
+        "sv": "3500"
       }
     }
   ]
@@ -109,19 +217,46 @@
         "en": "!{{Not all|All}} inverters are online",
         "nl": "!{{Niet alle|Alle}} omvormers zijn online",
         "de": "!{{Nicht alle|Alle}} Wechselrichter sind online",
-        "fr": "Tous les onduleurs !{{sont|ne sont pas}} en ligne"
+        "fr": "Tous les onduleurs !{{sont|ne sont pas}} en ligne",
+        "ar": "العاكسات !{{ليست كلها|كلها}} متصلة",
+        "da": "!{{Ikke alle|Alle}} invertere er online",
+        "es": "!{{No todos|Todos}} los inversores están en línea",
+        "it": "!{{Non tutti|Tutti}} gli inverter sono online",
+        "ko": "인버터가 !{{모두 온라인 상태인 것은 아닙니다|모두 온라인 상태입니다}}",
+        "no": "!{{Ikke alle|Alle}} vekselrettere er tilkoblet",
+        "pl": "!{{Nie wszystkie|Wszystkie}} falowniki są online",
+        "ru": "!{{Не все|Все}} инверторы в сети",
+        "sv": "!{{Inte alla|Alla}} växelriktare är online"
   },
     "hint": {
         "en": "Check if all inverters are online",
         "nl": "Controleer of alle omvormers online zijn",
         "de": "Überprüfen Sie, ob alle Wechselrichter online sind",
-        "fr": "Vérifiez si tous les onduleurs sont en ligne"
+        "fr": "Vérifiez si tous les onduleurs sont en ligne",
+        "ar": "تحقق مما إذا كانت جميع العاكسات متصلة",
+        "da": "Kontrollér, om alle invertere er online",
+        "es": "Comprueba si todos los inversores están en línea",
+        "it": "Verifica se tutti gli inverter sono online",
+        "ko": "모든 인버터가 온라인 상태인지 확인합니다",
+        "no": "Kontroller om alle vekselrettere er tilkoblet",
+        "pl": "Sprawdź, czy wszystkie falowniki są online",
+        "ru": "Проверить, подключены ли все инверторы",
+        "sv": "Kontrollera om alla växelriktare är online"
   },
   "titleFormatted": {
         "en": "[[amountonline]] of inverter(s) online.",
         "nl": "[[amountonline]] omvormer(s) online.",
         "de": "[[amountonline]] Wechselrichter online.",
-        "fr": "[[amountonline]] onduleur(s) en ligne."
+        "fr": "[[amountonline]] onduleur(s) en ligne.",
+        "ar": "[[amountonline]] من العاكسات متصل.",
+        "da": "[[amountonline]] inverter(e) online.",
+        "es": "[[amountonline]] inversor(es) en línea.",
+        "it": "[[amountonline]] inverter online.",
+        "ko": "온라인 인버터 [[amountonline]]대.",
+        "no": "[[amountonline]] vekselretter(e) tilkoblet.",
+        "pl": "[[amountonline]] falownik(i) online.",
+        "ru": "Инверторов в сети: [[amountonline]].",
+        "sv": "[[amountonline]] växelriktare online."
   },
   "args": [
     {
@@ -136,13 +271,31 @@
         "en": "ECU polling is !{{active|not active}}",
         "nl": "ECU polling is !{{actief|niet actief}}",
         "de": "ECU-Abfrage ist !{{aktiv|nicht aktiv}}",
-        "fr": "Le sondage ECU est !{{actif|inactif}}"
+        "fr": "Le sondage ECU est !{{actif|inactif}}",
+        "ar": "استطلاع ECU !{{نشط|غير نشط}}",
+        "da": "ECU-aflæsning er !{{aktiv|ikke aktiv}}",
+        "es": "La consulta de la ECU está !{{activa|inactiva}}",
+        "it": "Il polling della ECU è !{{attivo|non attivo}}",
+        "ko": "ECU 폴링이 !{{활성|비활성}} 상태입니다",
+        "no": "ECU-avlesning er !{{aktiv|ikke aktiv}}",
+        "pl": "Odpytywanie ECU jest !{{aktywne|nieaktywne}}",
+        "ru": "Опрос ECU !{{активен|неактивен}}",
+        "sv": "ECU-avläsning är !{{aktiv|inaktiv}}"
   },
     "hint": {
         "en": "Check if ECU polling is active or paused",
         "nl": "Controleer of ECU polling actief of gepauzeerd is",
         "de": "Überprüfen Sie, ob die ECU-Abfrage aktiv oder pausiert ist",
-        "fr": "Vérifiez si le sondage ECU est actif ou en pause"
+        "fr": "Vérifiez si le sondage ECU est actif ou en pause",
+        "ar": "تحقق مما إذا كان استطلاع ECU نشطًا أو متوقفًا مؤقتًا",
+        "da": "Kontrollér, om ECU-aflæsning er aktiv eller sat på pause",
+        "es": "Comprueba si la consulta de la ECU está activa o en pausa",
+        "it": "Verifica se il polling della ECU è attivo o in pausa",
+        "ko": "ECU 폴링이 활성 상태인지 일시 중지되었는지 확인합니다",
+        "no": "Kontroller om ECU-avlesning er aktiv eller satt på pause",
+        "pl": "Sprawdź, czy odpytywanie ECU jest aktywne lub wstrzymane",
+        "ru": "Проверить, активен ли опрос ECU или приостановлен",
+        "sv": "Kontrollera om ECU-avläsningen är aktiv eller pausad"
   }
 }
 ]

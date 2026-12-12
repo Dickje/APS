@@ -89,13 +89,31 @@
           "en": "Error in retreiving ECU-data",
           "nl": "Fout bij het ophalen van ECU-gegevens",
           "de": "Fehler beim Abrufen der ECU-Daten",
-          "fr": "Erreur lors de la récupération des données ECU"
+          "fr": "Erreur lors de la récupération des données ECU",
+          "ar": "خطأ في استرداد بيانات ECU",
+          "da": "Fejl ved hentning af ECU-data",
+          "es": "Error al obtener los datos de la ECU",
+          "it": "Errore nel recupero dei dati della ECU",
+          "ko": "ECU 데이터 검색 오류",
+          "no": "Feil ved henting av ECU-data",
+          "pl": "Błąd pobierania danych ECU",
+          "ru": "Ошибка получения данных ECU",
+          "sv": "Fel vid hämtning av ECU-data"
         },
         "hint": {
           "en": "Let's you know when the ECU is not communicating",
           "nl": "Laat je weten dat de ECU niet communiceert",
           "de": "Informiert Sie darüber, dass die ECU nicht kommuniziert",
-          "fr": "Vous permet de savoir que l'ECU ne communique pas"
+          "fr": "Vous permet de savoir que l'ECU ne communique pas",
+          "ar": "يُعلمك عندما لا تتصل وحدة ECU",
+          "da": "Giver dig besked, når ECU'en ikke kommunikerer",
+          "es": "Te avisa cuando la ECU no se comunica",
+          "it": "Ti avvisa quando la ECU non comunica",
+          "ko": "ECU가 통신하지 않을 때 알려줍니다",
+          "no": "Varsler deg når ECU-en ikke kommuniserer",
+          "pl": "Powiadamia, gdy ECU nie komunikuje się",
+          "ru": "Сообщает, если ECU не отвечает",
+          "sv": "Meddelar dig när ECU:n inte kommunicerar"
         },
         "tokens": [
           {
@@ -105,13 +123,31 @@
               "en": "Error message",
               "de": "Fehlermeldung",
               "fr": "Message d'erreur",
-              "nl": "Foutmelding"
+              "nl": "Foutmelding",
+              "ar": "رسالة الخطأ",
+              "da": "Fejlmeddelelse",
+              "es": "Mensaje de error",
+              "it": "Messaggio di errore",
+              "ko": "오류 메시지",
+              "no": "Feilmelding",
+              "pl": "Komunikat o błędzie",
+              "ru": "Сообщение об ошибке",
+              "sv": "Felmeddelande"
             },
             "example": {
               "en": "No connection to ECU",
               "fr": "Aucune connexion à l'ECU",
               "de": "Keine Verbindung zur ECU",
-              "nl": "Geen verbinding met ECU"
+              "nl": "Geen verbinding met ECU",
+              "ar": "لا يوجد اتصال بوحدة ECU",
+              "da": "Ingen forbindelse til ECU",
+              "es": "Sin conexión con la ECU",
+              "it": "Nessuna connessione alla ECU",
+              "ko": "ECU에 연결되지 않음",
+              "no": "Ingen forbindelse til ECU",
+              "pl": "Brak połączenia z ECU",
+              "ru": "Нет соединения с ECU",
+              "sv": "Ingen anslutning till ECU"
             }
           }
         ],
@@ -129,13 +165,31 @@
           "en": "Power has changed",
           "nl": "Vermogen is veranderd",
           "de": "Leistung hat sich geändert",
-          "fr": "La puissance a changé"
+          "fr": "La puissance a changé",
+          "ar": "تغيرت القدرة",
+          "da": "Effekten er ændret",
+          "es": "La potencia ha cambiado",
+          "it": "La potenza è cambiata",
+          "ko": "전력이 변경됨",
+          "no": "Effekten er endret",
+          "pl": "Moc uległa zmianie",
+          "ru": "Мощность изменилась",
+          "sv": "Effekten har ändrats"
         },
         "hint": {
           "en": "Triggers when the ECU power changes",
           "nl": "Wordt geactiveerd als het vermogen van de ECU verandert",
           "de": "Wird ausgelöst, wenn sich die ECU-Leistung ändert",
-          "fr": "Déclenché lorsque la puissance de l'ECU change"
+          "fr": "Déclenché lorsque la puissance de l'ECU change",
+          "ar": "يتم تشغيله عند تغير قدرة وحدة ECU",
+          "da": "Udløses, når ECU-effekten ændres",
+          "es": "Se activa cuando cambia la potencia de la ECU",
+          "it": "Si attiva quando cambia la potenza della ECU",
+          "ko": "ECU 전력이 변경되면 실행됩니다",
+          "no": "Utløses når ECU-effekten endres",
+          "pl": "Uruchamia się, gdy zmieni się moc ECU",
+          "ru": "Срабатывает при изменении мощности ECU",
+          "sv": "Utlöses när ECU-effekten ändras"
         },
         "tokens": [
           {
@@ -145,13 +199,31 @@
               "en": "New power",
               "de": "Neue Leistung",
               "fr": "Nouvelle puissance",
-              "nl": "Nieuw vermogen"
+              "nl": "Nieuw vermogen",
+              "ar": "القدرة الجديدة",
+              "da": "Ny effekt",
+              "es": "Nueva potencia",
+              "it": "Nuova potenza",
+              "ko": "새 전력",
+              "no": "Ny effekt",
+              "pl": "Nowa moc",
+              "ru": "Новая мощность",
+              "sv": "Ny effekt"
             },
             "example": {
               "en": "3500",
               "fr": "3500",
               "de": "3500",
-              "nl": "3500"
+              "nl": "3500",
+              "ar": "3500",
+              "da": "3500",
+              "es": "3500",
+              "it": "3500",
+              "ko": "3500",
+              "no": "3500",
+              "pl": "3500",
+              "ru": "3500",
+              "sv": "3500"
             }
           }
         ],
@@ -169,13 +241,31 @@
           "en": "EZ1 connection error",
           "nl": "EZ1 verbinding fout",
           "de": "EZ1 Verbindungsfehler",
-          "fr": "Erreur de connexion EZ1"
+          "fr": "Erreur de connexion EZ1",
+          "ar": "خطأ في اتصال EZ1",
+          "da": "EZ1-forbindelsesfejl",
+          "es": "Error de conexión de EZ1",
+          "it": "Errore di connessione EZ1",
+          "ko": "EZ1 연결 오류",
+          "no": "EZ1-tilkoblingsfeil",
+          "pl": "Błąd połączenia EZ1",
+          "ru": "Ошибка подключения EZ1",
+          "sv": "EZ1-anslutningsfel"
         },
         "hint": {
           "en": "Lets you know that the EZ1 has a connection error",
           "nl": "Laat je weten dat de EZ1 een verbindingsfout heeft",
           "de": "Informiert Sie darüber, dass die EZ1 einen Verbindungsfehler hat",
-          "fr": "Vous permet de savoir que l'EZ1 a une erreur de connexion"
+          "fr": "Vous permet de savoir que l'EZ1 a une erreur de connexion",
+          "ar": "يُعلمك بوجود خطأ في اتصال EZ1",
+          "da": "Giver dig besked, når EZ1 har en forbindelsesfejl",
+          "es": "Te avisa de que EZ1 tiene un error de conexión",
+          "it": "Ti avvisa che EZ1 ha un errore di connessione",
+          "ko": "EZ1 연결 오류가 발생하면 알려줍니다",
+          "no": "Varsler deg om at EZ1 har en tilkoblingsfeil",
+          "pl": "Powiadamia o błędzie połączenia EZ1",
+          "ru": "Сообщает об ошибке подключения EZ1",
+          "sv": "Meddelar dig om att EZ1 har ett anslutningsfel"
         },
         "tokens": [
           {
@@ -185,13 +275,31 @@
               "en": "Error message",
               "de": "Fehlermeldung",
               "fr": "Message d'erreur",
-              "nl": "Foutmelding"
+              "nl": "Foutmelding",
+              "ar": "رسالة الخطأ",
+              "da": "Fejlmeddelelse",
+              "es": "Mensaje de error",
+              "it": "Messaggio di errore",
+              "ko": "오류 메시지",
+              "no": "Feilmelding",
+              "pl": "Komunikat o błędzie",
+              "ru": "Сообщение об ошибке",
+              "sv": "Felmeddelande"
             },
             "example": {
               "en": "No connection to EZ1",
               "fr": "Pas de connexion à l'EZ1",
               "de": "Keine Verbindung zu EZ1",
-              "nl": "Geen verbinding met EZ1"
+              "nl": "Geen verbinding met EZ1",
+              "ar": "لا يوجد اتصال بـ EZ1",
+              "da": "Ingen forbindelse til EZ1",
+              "es": "Sin conexión con EZ1",
+              "it": "Nessuna connessione a EZ1",
+              "ko": "EZ1에 연결되지 않음",
+              "no": "Ingen forbindelse til EZ1",
+              "pl": "Brak połączenia z EZ1",
+              "ru": "Нет соединения с EZ1",
+              "sv": "Ingen anslutning till EZ1"
             }
           }
         ],
@@ -209,13 +317,31 @@
           "en": "EZ1 timeout",
           "nl": "EZ1 timeout",
           "de": "EZ1 Timeout",
-          "fr": "Timeout EZ1"
+          "fr": "Timeout EZ1",
+          "ar": "انتهاء مهلة EZ1",
+          "da": "EZ1-timeout",
+          "es": "Tiempo de espera agotado de EZ1",
+          "it": "Timeout EZ1",
+          "ko": "EZ1 시간 초과",
+          "no": "Tidsavbrudd for EZ1",
+          "pl": "Przekroczenie limitu czasu EZ1",
+          "ru": "Тайм-аут EZ1",
+          "sv": "Tidsgräns för EZ1"
         },
         "hint": {
           "en": "Lets you know that the EZ1 has a timeout",
           "nl": " Laat je weten dat de EZ1 een timeout heeft",
           "de": "Informiert Sie darüber, dass die EZ1 einen Timeout hat",
-          "fr": "Vous permet de savoir que l'EZ1 a un timeout"
+          "fr": "Vous permet de savoir que l'EZ1 a un timeout",
+          "ar": "يُعلمك بانتهاء مهلة EZ1",
+          "da": "Giver dig besked, når EZ1 får timeout",
+          "es": "Te avisa de que EZ1 ha agotado el tiempo de espera",
+          "it": "Ti avvisa che EZ1 è andato in timeout",
+          "ko": "EZ1 시간 초과가 발생하면 알려줍니다",
+          "no": "Varsler deg når EZ1 får tidsavbrudd",
+          "pl": "Powiadamia o przekroczeniu limitu czasu EZ1",
+          "ru": "Сообщает о тайм-ауте EZ1",
+          "sv": "Meddelar dig när EZ1 får ett tidsgränsfel"
         },
         "tokens": [
           {
@@ -225,13 +351,31 @@
               "en": "Error message",
               "de": "Fehlermeldung",
               "fr": "Message d'erreur",
-              "nl": "Foutmelding"
+              "nl": "Foutmelding",
+              "ar": "رسالة الخطأ",
+              "da": "Fejlmeddelelse",
+              "es": "Mensaje de error",
+              "it": "Messaggio di errore",
+              "ko": "오류 메시지",
+              "no": "Feilmelding",
+              "pl": "Komunikat o błędzie",
+              "ru": "Сообщение об ошибке",
+              "sv": "Felmeddelande"
             },
             "example": {
               "en": "EZ1 timeout",
               "fr": "Timeout EZ1",
               "de": "EZ1 Timeout",
-              "nl": "EZ1 timeout"
+              "nl": "EZ1 timeout",
+              "ar": "انتهاء مهلة EZ1",
+              "da": "EZ1-timeout",
+              "es": "Tiempo de espera agotado de EZ1",
+              "it": "Timeout EZ1",
+              "ko": "EZ1 시간 초과",
+              "no": "Tidsavbrudd for EZ1",
+              "pl": "Przekroczenie limitu czasu EZ1",
+              "ru": "Тайм-аут EZ1",
+              "sv": "Tidsgräns för EZ1"
             }
           }
         ],
@@ -249,13 +393,31 @@
           "en": "EZ1 alarm",
           "nl": "EZ1 alarm",
           "de": "EZ1 Alarm",
-          "fr": "Alarme EZ1"
+          "fr": "Alarme EZ1",
+          "ar": "إنذار EZ1",
+          "da": "EZ1-alarm",
+          "es": "Alarma de EZ1",
+          "it": "Allarme EZ1",
+          "ko": "EZ1 경보",
+          "no": "EZ1-alarm",
+          "pl": "Alarm EZ1",
+          "ru": "Аварийный сигнал EZ1",
+          "sv": "EZ1-larm"
         },
         "hint": {
           "en": "Lets you know that the EZ1 has an alarm",
           "nl": "Laat je weten dat de EZ1 een alarm heeft",
           "de": "Informiert Sie darüber, dass die EZ1 einen Alarm hat",
-          "fr": "Vous permet de savoir que l'EZ1 a une alarme"
+          "fr": "Vous permet de savoir que l'EZ1 a une alarme",
+          "ar": "يُعلمك بوجود إنذار في EZ1",
+          "da": "Giver dig besked, når EZ1 har en alarm",
+          "es": "Te avisa de que EZ1 tiene una alarma",
+          "it": "Ti avvisa che EZ1 ha un allarme",
+          "ko": "EZ1 경보가 발생하면 알려줍니다",
+          "no": "Varsler deg når EZ1 har en alarm",
+          "pl": "Powiadamia o alarmie EZ1",
+          "ru": "Сообщает о тревоге EZ1",
+          "sv": "Meddelar dig om att EZ1 har ett larm"
         },
         "tokens": [
           {
@@ -265,13 +427,31 @@
               "en": "Error message",
               "de": "Fehlermeldung",
               "fr": "Message d'erreur",
-              "nl": "Foutmelding"
+              "nl": "Foutmelding",
+              "ar": "رسالة الخطأ",
+              "da": "Fejlmeddelelse",
+              "es": "Mensaje de error",
+              "it": "Messaggio di errore",
+              "ko": "오류 메시지",
+              "no": "Feilmelding",
+              "pl": "Komunikat o błędzie",
+              "ru": "Сообщение об ошибке",
+              "sv": "Felmeddelande"
             },
             "example": {
               "en": "DC1 short circuit",
               "fr": "Court-circuit DC1",
               "de": "Kurzschluss DC1",
-              "nl": "Kortsluiting DC1"
+              "nl": "Kortsluiting DC1",
+              "ar": "قصر كهربائي في DC1",
+              "da": "Kortslutning i DC1",
+              "es": "Cortocircuito en DC1",
+              "it": "Cortocircuito in DC1",
+              "ko": "DC1 단락",
+              "no": "Kortslutning i DC1",
+              "pl": "Zwarcie w DC1",
+              "ru": "Короткое замыкание в DC1",
+              "sv": "Kortslutning i DC1"
             }
           }
         ],
@@ -289,13 +469,31 @@
           "en": "Power has changed",
           "nl": "Vermogen is veranderd",
           "de": "Leistung hat sich geändert",
-          "fr": "La puissance a changé"
+          "fr": "La puissance a changé",
+          "ar": "تغيرت القدرة",
+          "da": "Effekten er ændret",
+          "es": "La potencia ha cambiado",
+          "it": "La potenza è cambiata",
+          "ko": "전력이 변경됨",
+          "no": "Effekten er endret",
+          "pl": "Moc uległa zmianie",
+          "ru": "Мощность изменилась",
+          "sv": "Effekten har ändrats"
         },
         "hint": {
           "en": "Triggers when the EZ1 power changes",
           "nl": "Wordt geactiveerd als het vermogen van de EZ1 verandert",
           "de": "Wird ausgelöst, wenn sich die EZ1-Leistung ändert",
-          "fr": "Déclenché lorsque la puissance de l'EZ1 change"
+          "fr": "Déclenché lorsque la puissance de l'EZ1 change",
+          "ar": "يتم تشغيله عند تغير قدرة EZ1",
+          "da": "Udløses, når EZ1-effekten ændres",
+          "es": "Se activa cuando cambia la potencia de EZ1",
+          "it": "Si attiva quando cambia la potenza di EZ1",
+          "ko": "EZ1 전력이 변경되면 실행됩니다",
+          "no": "Utløses når EZ1-effekten endres",
+          "pl": "Uruchamia się, gdy zmieni się moc EZ1",
+          "ru": "Срабатывает при изменении мощности EZ1",
+          "sv": "Utlöses när EZ1-effekten ändras"
         },
         "tokens": [
           {
@@ -305,13 +503,31 @@
               "en": "New power",
               "de": "Neue Leistung",
               "fr": "Nouvelle puissance",
-              "nl": "Nieuw vermogen"
+              "nl": "Nieuw vermogen",
+              "ar": "القدرة الجديدة",
+              "da": "Ny effekt",
+              "es": "Nueva potencia",
+              "it": "Nuova potenza",
+              "ko": "새 전력",
+              "no": "Ny effekt",
+              "pl": "Nowa moc",
+              "ru": "Новая мощность",
+              "sv": "Ny effekt"
             },
             "example": {
               "en": "3500",
               "fr": "3500",
               "de": "3500",
-              "nl": "3500"
+              "nl": "3500",
+              "ar": "3500",
+              "da": "3500",
+              "es": "3500",
+              "it": "3500",
+              "ko": "3500",
+              "no": "3500",
+              "pl": "3500",
+              "ru": "3500",
+              "sv": "3500"
             }
           }
         ],
@@ -329,13 +545,31 @@
           "en": "API call rejected ",
           "nl": "API-aanroep afgewezen",
           "de": "API-Aufruf abgelehnt",
-          "fr": "Appel API rejeté"
+          "fr": "Appel API rejeté",
+          "ar": "تم رفض استدعاء API",
+          "da": "API-kald afvist",
+          "es": "Llamada API rechazada",
+          "it": "Chiamata API rifiutata",
+          "ko": "API 호출 거부됨",
+          "no": "API-kall avvist",
+          "pl": "Odrzucono wywołanie API",
+          "ru": "Вызов API отклонен",
+          "sv": "API-anrop avvisat"
         },
         "hint": {
           "en": "Check your API settings and amount of calls",
           "nl": "Controleer uw API-instellingen en het aantal oproepen",
           "de": "Überprüfen Sie Ihre API-Einstellungen und die Anzahl der Aufrufe",
-          "fr": "Vérifiez vos paramètres API et le nombre d'appels"
+          "fr": "Vérifiez vos paramètres API et le nombre d'appels",
+          "ar": "تحقق من إعدادات API وعدد الاستدعاءات",
+          "da": "Kontrollér dine API-indstillinger og antal kald",
+          "es": "Comprueba la configuración de la API y el número de llamadas",
+          "it": "Controlla le impostazioni API e il numero di chiamate",
+          "ko": "API 설정과 호출 횟수를 확인하세요",
+          "no": "Kontroller API-innstillingene og antall kall",
+          "pl": "Sprawdź ustawienia API i liczbę wywołań",
+          "ru": "Проверьте настройки API и количество вызовов",
+          "sv": "Kontrollera API-inställningarna och antalet anrop"
         },
         "tokens": [
           {
@@ -345,7 +579,16 @@
               "en": "API Return Code",
               "nl": "API Retourcode",
               "de": "API-Rückgabecode",
-              "fr": "Code de retour API"
+              "fr": "Code de retour API",
+              "ar": "رمز استجابة API",
+              "da": "API-returkode",
+              "es": "Código de respuesta de la API",
+              "it": "Codice di risposta API",
+              "ko": "API 반환 코드",
+              "no": "API-returkode",
+              "pl": "Kod odpowiedzi API",
+              "ru": "Код ответа API",
+              "sv": "API-returkod"
             }
           },
           {
@@ -355,7 +598,16 @@
               "en": "API Return Message",
               "nl": "API Retourbericht",
               "de": "API-Rückgabemeldung",
-              "fr": "Message de retour API"
+              "fr": "Message de retour API",
+              "ar": "رسالة استجابة API",
+              "da": "API-returmeddelelse",
+              "es": "Mensaje de respuesta de la API",
+              "it": "Messaggio di risposta API",
+              "ko": "API 반환 메시지",
+              "no": "API-returmelding",
+              "pl": "Komunikat odpowiedzi API",
+              "ru": "Сообщение ответа API",
+              "sv": "API-returmeddelande"
             }
           }
         ],
@@ -375,19 +627,46 @@
           "en": "!{{Not all|All}} inverters are online",
           "nl": "!{{Niet alle|Alle}} omvormers zijn online",
           "de": "!{{Nicht alle|Alle}} Wechselrichter sind online",
-          "fr": "Tous les onduleurs !{{sont|ne sont pas}} en ligne"
+          "fr": "Tous les onduleurs !{{sont|ne sont pas}} en ligne",
+          "ar": "العاكسات !{{ليست كلها|كلها}} متصلة",
+          "da": "!{{Ikke alle|Alle}} invertere er online",
+          "es": "!{{No todos|Todos}} los inversores están en línea",
+          "it": "!{{Non tutti|Tutti}} gli inverter sono online",
+          "ko": "인버터가 !{{모두 온라인 상태인 것은 아닙니다|모두 온라인 상태입니다}}",
+          "no": "!{{Ikke alle|Alle}} vekselrettere er tilkoblet",
+          "pl": "!{{Nie wszystkie|Wszystkie}} falowniki są online",
+          "ru": "!{{Не все|Все}} инверторы в сети",
+          "sv": "!{{Inte alla|Alla}} växelriktare är online"
         },
         "hint": {
           "en": "Check if all inverters are online",
           "nl": "Controleer of alle omvormers online zijn",
           "de": "Überprüfen Sie, ob alle Wechselrichter online sind",
-          "fr": "Vérifiez si tous les onduleurs sont en ligne"
+          "fr": "Vérifiez si tous les onduleurs sont en ligne",
+          "ar": "تحقق مما إذا كانت جميع العاكسات متصلة",
+          "da": "Kontrollér, om alle invertere er online",
+          "es": "Comprueba si todos los inversores están en línea",
+          "it": "Verifica se tutti gli inverter sono online",
+          "ko": "모든 인버터가 온라인 상태인지 확인합니다",
+          "no": "Kontroller om alle vekselrettere er tilkoblet",
+          "pl": "Sprawdź, czy wszystkie falowniki są online",
+          "ru": "Проверить, подключены ли все инверторы",
+          "sv": "Kontrollera om alla växelriktare är online"
         },
         "titleFormatted": {
           "en": "[[amountonline]] of inverter(s) online.",
           "nl": "[[amountonline]] omvormer(s) online.",
           "de": "[[amountonline]] Wechselrichter online.",
-          "fr": "[[amountonline]] onduleur(s) en ligne."
+          "fr": "[[amountonline]] onduleur(s) en ligne.",
+          "ar": "[[amountonline]] من العاكسات متصل.",
+          "da": "[[amountonline]] inverter(e) online.",
+          "es": "[[amountonline]] inversor(es) en línea.",
+          "it": "[[amountonline]] inverter online.",
+          "ko": "온라인 인버터 [[amountonline]]대.",
+          "no": "[[amountonline]] vekselretter(e) tilkoblet.",
+          "pl": "[[amountonline]] falownik(i) online.",
+          "ru": "Инверторов в сети: [[amountonline]].",
+          "sv": "[[amountonline]] växelriktare online."
         },
         "args": [
           {
@@ -407,13 +686,31 @@
           "en": "ECU polling is !{{active|not active}}",
           "nl": "ECU polling is !{{actief|niet actief}}",
           "de": "ECU-Abfrage ist !{{aktiv|nicht aktiv}}",
-          "fr": "Le sondage ECU est !{{actif|inactif}}"
+          "fr": "Le sondage ECU est !{{actif|inactif}}",
+          "ar": "استطلاع ECU !{{نشط|غير نشط}}",
+          "da": "ECU-aflæsning er !{{aktiv|ikke aktiv}}",
+          "es": "La consulta de la ECU está !{{activa|inactiva}}",
+          "it": "Il polling della ECU è !{{attivo|non attivo}}",
+          "ko": "ECU 폴링이 !{{활성|비활성}} 상태입니다",
+          "no": "ECU-avlesning er !{{aktiv|ikke aktiv}}",
+          "pl": "Odpytywanie ECU jest !{{aktywne|nieaktywne}}",
+          "ru": "Опрос ECU !{{активен|неактивен}}",
+          "sv": "ECU-avläsning är !{{aktiv|inaktiv}}"
         },
         "hint": {
           "en": "Check if ECU polling is active or paused",
           "nl": "Controleer of ECU polling actief of gepauzeerd is",
           "de": "Überprüfen Sie, ob die ECU-Abfrage aktiv oder pausiert ist",
-          "fr": "Vérifiez si le sondage ECU est actif ou en pause"
+          "fr": "Vérifiez si le sondage ECU est actif ou en pause",
+          "ar": "تحقق مما إذا كان استطلاع ECU نشطًا أو متوقفًا مؤقتًا",
+          "da": "Kontrollér, om ECU-aflæsning er aktiv eller sat på pause",
+          "es": "Comprueba si la consulta de la ECU está activa o en pausa",
+          "it": "Verifica se il polling della ECU è attivo o in pausa",
+          "ko": "ECU 폴링이 활성 상태인지 일시 중지되었는지 확인합니다",
+          "no": "Kontroller om ECU-avlesning er aktiv eller satt på pause",
+          "pl": "Sprawdź, czy odpytywanie ECU jest aktywne lub wstrzymane",
+          "ru": "Проверить, активен ли опрос ECU или приостановлен",
+          "sv": "Kontrollera om ECU-avläsningen är aktiv eller pausad"
         },
         "args": [
           {
@@ -429,13 +726,31 @@
           "en": "EZ1 polling is !{{active|not active}}",
           "nl": "EZ1 polling is !{{actief|niet actief}}",
           "de": "EZ1-Abfrage ist !{{aktiv|nicht aktiv}}",
-          "fr": "Le sondage EZ1 est !{{actif|inactif}}"
+          "fr": "Le sondage EZ1 est !{{actif|inactif}}",
+          "ar": "استطلاع EZ1 !{{نشط|غير نشط}}",
+          "da": "EZ1-aflæsning er !{{aktiv|ikke aktiv}}",
+          "es": "La consulta de EZ1 está !{{activa|inactiva}}",
+          "it": "Il polling di EZ1 è !{{attivo|non attivo}}",
+          "ko": "EZ1 폴링이 !{{활성|비활성}} 상태입니다",
+          "no": "EZ1-avlesning er !{{aktiv|ikke aktiv}}",
+          "pl": "Odpytywanie EZ1 jest !{{aktywne|nieaktywne}}",
+          "ru": "Опрос EZ1 !{{активен|неактивен}}",
+          "sv": "EZ1-avläsning är !{{aktiv|inaktiv}}"
         },
         "hint": {
           "en": "Check if EZ1 polling is active or paused",
           "nl": "Controleer of EZ1 polling actief of gepauzeerd is",
           "de": "Überprüfen Sie, ob die EZ1-Abfrage aktiv oder pausiert ist",
-          "fr": "Vérifiez si le sondage EZ1 est actif ou en pause"
+          "fr": "Vérifiez si le sondage EZ1 est actif ou en pause",
+          "ar": "تحقق مما إذا كان استطلاع EZ1 نشطًا أو متوقفًا مؤقتًا",
+          "da": "Kontrollér, om EZ1-aflæsning er aktiv eller sat på pause",
+          "es": "Comprueba si la consulta de EZ1 está activa o en pausa",
+          "it": "Verifica se il polling di EZ1 è attivo o in pausa",
+          "ko": "EZ1 폴링이 활성 상태인지 일시 중지되었는지 확인합니다",
+          "no": "Kontroller om EZ1-avlesning er aktiv eller satt på pause",
+          "pl": "Sprawdź, czy odpytywanie EZ1 jest aktywne lub wstrzymane",
+          "ru": "Проверить, активен ли опрос EZ1 или приостановлен",
+          "sv": "Kontrollera om EZ1-avläsningen är aktiv eller pausad"
         },
         "args": [
           {
@@ -451,13 +766,31 @@
           "en": "EZ1 status is !{{active|not active}}",
           "nl": "EZ1 status is !{{actief|niet actief}}",
           "de": "EZ1-Status ist !{{aktiv|nicht aktiv}}",
-          "fr": "Le statut EZ1 est !{{actif|inactif}}"
+          "fr": "Le statut EZ1 est !{{actif|inactif}}",
+          "ar": "حالة EZ1 !{{نشطة|غير نشطة}}",
+          "da": "EZ1-status er !{{aktiv|ikke aktiv}}",
+          "es": "El estado de EZ1 está !{{activo|inactivo}}",
+          "it": "Lo stato di EZ1 è !{{attivo|non attivo}}",
+          "ko": "EZ1 상태가 !{{활성|비활성}}입니다",
+          "no": "EZ1-status er !{{aktiv|ikke aktiv}}",
+          "pl": "Stan EZ1 jest !{{aktywny|nieaktywny}}",
+          "ru": "Статус EZ1 !{{активен|неактивен}}",
+          "sv": "EZ1-status är !{{aktiv|inaktiv}}"
         },
         "hint": {
           "en": "Check if EZ1 status is active or not",
           "nl": "Controleer of EZ1 status actief is of niet",
           "de": "Überprüfen Sie, ob der EZ1-Status aktiv ist oder nicht",
-          "fr": "Vérifiez si le statut EZ1 est actif ou inactif"
+          "fr": "Vérifiez si le statut EZ1 est actif ou inactif",
+          "ar": "تحقق مما إذا كانت حالة EZ1 نشطة أم لا",
+          "da": "Kontrollér, om EZ1-status er aktiv eller ej",
+          "es": "Comprueba si el estado de EZ1 está activo o no",
+          "it": "Verifica se lo stato di EZ1 è attivo o meno",
+          "ko": "EZ1 상태가 활성인지 확인합니다",
+          "no": "Kontroller om EZ1-status er aktiv eller ikke",
+          "pl": "Sprawdź, czy stan EZ1 jest aktywny",
+          "ru": "Проверить, активен ли статус EZ1",
+          "sv": "Kontrollera om EZ1-status är aktiv eller inte"
         },
         "args": [
           {
@@ -473,13 +806,31 @@
           "en": "WEB polling is !{{active|not active}}",
           "nl": "WEB polling is !{{actief|niet actief}}",
           "de": "WEB-Abfrage ist !{{aktiv|nicht aktiv}}",
-          "fr": "Le sondage WEB est !{{actif|inactif}}"
+          "fr": "Le sondage WEB est !{{actif|inactif}}",
+          "ar": "استطلاع WEB !{{نشط|غير نشط}}",
+          "da": "WEB-aflæsning er !{{aktiv|ikke aktiv}}",
+          "es": "La consulta WEB está !{{activa|inactiva}}",
+          "it": "Il polling WEB è !{{attivo|non attivo}}",
+          "ko": "WEB 폴링이 !{{활성|비활성}} 상태입니다",
+          "no": "WEB-avlesning er !{{aktiv|ikke aktiv}}",
+          "pl": "Odpytywanie WEB jest !{{aktywne|nieaktywne}}",
+          "ru": "Опрос WEB !{{активен|неактивен}}",
+          "sv": "WEB-avläsning är !{{aktiv|inaktiv}}"
         },
         "hint": {
           "en": "Check if WEB polling is active or paused",
           "nl": "Controleer of WEB polling actief of gepauzeerd is",
           "de": "Überprüfen Sie, ob die WEB-Abfrage aktiv oder pausiert ist",
-          "fr": "Vérifiez si le sondage WEB est actif ou en pause"
+          "fr": "Vérifiez si le sondage WEB est actif ou en pause",
+          "ar": "تحقق مما إذا كان استطلاع WEB نشطًا أو متوقفًا مؤقتًا",
+          "da": "Kontrollér, om WEB-aflæsning er aktiv eller sat på pause",
+          "es": "Comprueba si la consulta WEB está activa o en pausa",
+          "it": "Verifica se il polling WEB è attivo o in pausa",
+          "ko": "WEB 폴링이 활성 상태인지 일시 중지되었는지 확인합니다",
+          "no": "Kontroller om WEB-avlesning er aktiv eller satt på pause",
+          "pl": "Sprawdź, czy odpytywanie WEB jest aktywne lub wstrzymane",
+          "ru": "Проверить, активен ли опрос WEB или приостановлен",
+          "sv": "Kontrollera om WEB-avläsningen är aktiv eller pausad"
         },
         "args": [
           {
@@ -497,13 +848,31 @@
           "en": "Start ECU polling",
           "nl": "Start ECU polling",
           "de": "Umfrage ECU starten",
-          "fr": "Démarrer le sondage ECU "
+          "fr": "Démarrer le sondage ECU ",
+          "ar": "بدء استطلاع ECU",
+          "da": "Start ECU-aflæsning",
+          "es": "Iniciar consulta de la ECU",
+          "it": "Avvia il polling della ECU",
+          "ko": "ECU 폴링 시작",
+          "no": "Start ECU-avlesning",
+          "pl": "Rozpocznij odpytywanie ECU",
+          "ru": "Начать опрос ECU",
+          "sv": "Starta ECU-avläsning"
         },
         "hint": {
           "en": "This overrides pause end time",
           "nl": "Dit overschrijft de pauze eindtijd",
           "de": "Dies überschreibt die Pausenendzeit",
-          "fr": "Ceci remplace l'heure de fin de la pause"
+          "fr": "Ceci remplace l'heure de fin de la pause",
+          "ar": "سيؤدي هذا إلى تجاوز وقت انتهاء الإيقاف المؤقت",
+          "da": "Dette tilsidesætter pausenes sluttid",
+          "es": "Esto reemplaza la hora de finalización de la pausa",
+          "it": "Questo sovrascrive l'ora di fine della pausa",
+          "ko": "일시 중지 종료 시간을 덮어씁니다",
+          "no": "Dette overstyrer sluttiden for pausen",
+          "pl": "Zastępuje czas zakończenia wstrzymania",
+          "ru": "Это заменяет время окончания паузы",
+          "sv": "Detta åsidosätter pausens sluttid"
         },
         "args": [
           {
@@ -519,13 +888,31 @@
           "en": "Pause ECU polling",
           "nl": "Pauzeer ECU polling",
           "de": "Umfrage ECU pausieren",
-          "fr": "Suspendre le ECU sondage"
+          "fr": "Suspendre le ECU sondage",
+          "ar": "إيقاف استطلاع ECU مؤقتًا",
+          "da": "Sæt ECU-aflæsning på pause",
+          "es": "Pausar la consulta de la ECU",
+          "it": "Metti in pausa il polling della ECU",
+          "ko": "ECU 폴링 일시 중지",
+          "no": "Sett ECU-avlesning på pause",
+          "pl": "Wstrzymaj odpytywanie ECU",
+          "ru": "Приостановить опрос ECU",
+          "sv": "Pausa ECU-avläsning"
         },
         "hint": {
           "en": "This overrides pause start time",
           "nl": "Dit overschrijft de pauze starttijd",
           "de": "Dies überschreibt die Pausenstartzeit",
-          "fr": "Ceci remplace l'heure de début de la pause"
+          "fr": "Ceci remplace l'heure de début de la pause",
+          "ar": "سيؤدي هذا إلى تجاوز وقت بدء الإيقاف المؤقت",
+          "da": "Dette tilsidesætter pausenes starttid",
+          "es": "Esto reemplaza la hora de inicio de la pausa",
+          "it": "Questo sovrascrive l'ora di inizio della pausa",
+          "ko": "일시 중지 시작 시간을 덮어씁니다",
+          "no": "Dette overstyrer starttiden for pausen",
+          "pl": "Zastępuje czas rozpoczęcia wstrzymania",
+          "ru": "Это заменяет время начала паузы",
+          "sv": "Detta åsidosätter pausens starttid"
         },
         "args": [
           {
@@ -541,19 +928,46 @@
           "en": "Set EZ1 maximum device power",
           "nl": "Stel de maximale apparaatstroom van EZ1 in",
           "de": "Maximale Gerätestromstärke des EZ1 festlegen",
-          "fr": "Définir la puissance maximale de l'appareil EZ1 "
+          "fr": "Définir la puissance maximale de l'appareil EZ1 ",
+          "ar": "تعيين الحد الأقصى لقدرة جهاز EZ1",
+          "da": "Indstil EZ1-enhedens maksimale effekt",
+          "es": "Establecer la potencia máxima del dispositivo EZ1",
+          "it": "Imposta la potenza massima del dispositivo EZ1",
+          "ko": "EZ1 장치 최대 전력 설정",
+          "no": "Angi maksimal effekt for EZ1-enheten",
+          "pl": "Ustaw maksymalną moc urządzenia EZ1",
+          "ru": "Установить максимальную мощность устройства EZ1",
+          "sv": "Ställ in EZ1-enhetens maximala effekt"
         },
         "titleFormatted": {
           "en": "Set EZ1 maximum device power to [[set_maxPower]] watts",
           "nl": "Stel de maximale apparaatstroom van EZ1 in op [[set_maxPower]] watt",
           "de": "Maximale Gerätestromstärke des EZ1 auf [[set_maxPower]] Watt festlegen",
-          "fr": "Définir la puissance maximale de l'appareil EZ1 à [[set_maxPower]] watts"
+          "fr": "Définir la puissance maximale de l'appareil EZ1 à [[set_maxPower]] watts",
+          "ar": "تعيين الحد الأقصى لقدرة جهاز EZ1 على [[set_maxPower]] واط",
+          "da": "Indstil EZ1-enhedens maksimale effekt til [[set_maxPower]] watt",
+          "es": "Establecer la potencia máxima del dispositivo EZ1 en [[set_maxPower]] vatios",
+          "it": "Imposta la potenza massima del dispositivo EZ1 a [[set_maxPower]] watt",
+          "ko": "EZ1 장치 최대 전력을 [[set_maxPower]]와트로 설정",
+          "no": "Angi maksimal effekt for EZ1-enheten til [[set_maxPower]] watt",
+          "pl": "Ustaw maksymalną moc urządzenia EZ1 na [[set_maxPower]] W",
+          "ru": "Установить максимальную мощность устройства EZ1 на [[set_maxPower]] Вт",
+          "sv": "Ställ in EZ1-enhetens maximala effekt på [[set_maxPower]] watt"
         },
         "hint": {
           "en": "Control the maximum power output of the EZ1 device",
           "nl": "Controleer de maximale stroomuitvoer van het EZ1 apparaat",
           "de": "Steuerung der maximalen Stromausgabe des EZ1-Geräts",
-          "fr": "Contrôle la puissance maximale de sortie du dispositif EZ1"
+          "fr": "Contrôle la puissance maximale de sortie du dispositif EZ1",
+          "ar": "التحكم في الحد الأقصى لقدرة خرج جهاز EZ1",
+          "da": "Styr EZ1-enhedens maksimale udgangseffekt",
+          "es": "Controla la potencia máxima de salida del dispositivo EZ1",
+          "it": "Controlla la potenza massima in uscita del dispositivo EZ1",
+          "ko": "EZ1 장치의 최대 출력 전력을 제어합니다",
+          "no": "Styr maksimal utgangseffekt for EZ1-enheten",
+          "pl": "Steruj maksymalną mocą wyjściową urządzenia EZ1",
+          "ru": "Управление максимальной выходной мощностью устройства EZ1",
+          "sv": "Styr EZ1-enhetens maximala uteffekt"
         },
         "args": [
           {
@@ -568,13 +982,31 @@
               "en": "Maximum power in watts",
               "nl": "Maximaal vermogen in watt",
               "de": "Maximale Leistung in Watt",
-              "fr": "Puissance maximale en watts"
+              "fr": "Puissance maximale en watts",
+              "ar": "الحد الأقصى للقدرة بالواط",
+              "da": "Maksimal effekt i watt",
+              "es": "Potencia máxima en vatios",
+              "it": "Potenza massima in watt",
+              "ko": "최대 전력(와트)",
+              "no": "Maksimal effekt i watt",
+              "pl": "Maksymalna moc w watach",
+              "ru": "Максимальная мощность в ваттах",
+              "sv": "Maximal effekt i watt"
             },
             "example": {
               "en": "500",
               "fr": "500",
               "de": "500",
-              "nl": "500"
+              "nl": "500",
+              "ar": "500",
+              "da": "500",
+              "es": "500",
+              "it": "500",
+              "ko": "500",
+              "no": "500",
+              "pl": "500",
+              "ru": "500",
+              "sv": "500"
             }
           }
         ]
@@ -585,13 +1017,31 @@
           "en": "Start EZ1 polling",
           "nl": "Start EZ1 polling",
           "de": "Umfrage EZ1 starten",
-          "fr": "Démarrer le sondage EZ1 "
+          "fr": "Démarrer le sondage EZ1 ",
+          "ar": "بدء استطلاع EZ1",
+          "da": "Start EZ1-aflæsning",
+          "es": "Iniciar consulta de EZ1",
+          "it": "Avvia il polling di EZ1",
+          "ko": "EZ1 폴링 시작",
+          "no": "Start EZ1-avlesning",
+          "pl": "Rozpocznij odpytywanie EZ1",
+          "ru": "Начать опрос EZ1",
+          "sv": "Starta EZ1-avläsning"
         },
         "hint": {
           "en": "This overrides pause end time",
           "nl": "Dit overschrijft de pauze eindtijd",
           "de": "Dies überschreibt die Pausenendzeit",
-          "fr": "Ceci remplace l'heure de fin de la pause"
+          "fr": "Ceci remplace l'heure de fin de la pause",
+          "ar": "سيؤدي هذا إلى تجاوز وقت انتهاء الإيقاف المؤقت",
+          "da": "Dette tilsidesætter pausens sluttid",
+          "es": "Esto reemplaza la hora de finalización de la pausa",
+          "it": "Questo sovrascrive l'ora di fine della pausa",
+          "ko": "일시 중지 종료 시간을 덮어씁니다",
+          "no": "Dette overstyrer sluttiden for pausen",
+          "pl": "Zastępuje czas zakończenia wstrzymania",
+          "ru": "Это заменяет время окончания паузы",
+          "sv": "Detta åsidosätter pausens sluttid"
         },
         "args": [
           {
@@ -607,13 +1057,31 @@
           "en": "Pause EZ1 polling",
           "nl": "Pauzeer EZ1 polling",
           "de": "Umfrage EZ1 pausieren",
-          "fr": "Suspendre le EZ1 sondage"
+          "fr": "Suspendre le EZ1 sondage",
+          "ar": "إيقاف استطلاع EZ1 مؤقتًا",
+          "da": "Sæt EZ1-aflæsning på pause",
+          "es": "Pausar la consulta de EZ1",
+          "it": "Metti in pausa il polling di EZ1",
+          "ko": "EZ1 폴링 일시 중지",
+          "no": "Sett EZ1-avlesning på pause",
+          "pl": "Wstrzymaj odpytywanie EZ1",
+          "ru": "Приостановить опрос EZ1",
+          "sv": "Pausa EZ1-avläsning"
         },
         "hint": {
           "en": "This overrides pause start time",
           "nl": "Dit overschrijft de pauze starttijd",
           "de": "Dies überschreibt die Pausenstartzeit",
-          "fr": "Ceci remplace l'heure de début de la pause"
+          "fr": "Ceci remplace l'heure de début de la pause",
+          "ar": "سيؤدي هذا إلى تجاوز وقت بدء الإيقاف المؤقت",
+          "da": "Dette tilsidesætter pausens starttid",
+          "es": "Esto reemplaza la hora de inicio de la pausa",
+          "it": "Questo sovrascrive l'ora di inizio della pausa",
+          "ko": "일시 중지 시작 시간을 덮어씁니다",
+          "no": "Dette overstyrer starttiden for pausen",
+          "pl": "Zastępuje czas rozpoczęcia wstrzymania",
+          "ru": "Это заменяет время начала паузы",
+          "sv": "Detta åsidosätter pausens starttid"
         },
         "args": [
           {
@@ -629,19 +1097,46 @@
           "en": "Switch the EZ1 on or off",
           "nl": "Schakel de EZ1 aan of uit",
           "de": "Schalten Sie den EZ1 ein oder aus",
-          "fr": "Allumer ou éteindre l'EZ1"
+          "fr": "Allumer ou éteindre l'EZ1",
+          "ar": "تشغيل EZ1 أو إيقافه",
+          "da": "Tænd eller sluk EZ1",
+          "es": "Encender o apagar EZ1",
+          "it": "Accendi o spegni EZ1",
+          "ko": "EZ1 켜기 또는 끄기",
+          "no": "Slå EZ1 på eller av",
+          "pl": "Włącz lub wyłącz EZ1",
+          "ru": "Включить или выключить EZ1",
+          "sv": "Slå på eller av EZ1"
         },
         "titleFormatted": {
           "en": "Switch the EZ1 [[state]]",
           "nl": "Schakel de EZ1 [[state]]",
           "de": "Schalten Sie den EZ1 [[state]]",
-          "fr": "[[state]] l'EZ1"
+          "fr": "[[state]] l'EZ1",
+          "ar": "[[state]] EZ1",
+          "da": "EZ1 [[state]]",
+          "es": "[[state]] EZ1",
+          "it": "[[state]] EZ1",
+          "ko": "EZ1 [[state]]",
+          "no": "EZ1 [[state]]",
+          "pl": "[[state]] EZ1",
+          "ru": "[[state]] EZ1",
+          "sv": "[[state]] EZ1"
         },
         "hint": {
           "en": "Turn solar panel converter on or off",
           "nl": "Schakel de omzetter aan of uit",
           "de": "Schalten Sie den Konverter ein oder aus.",
-          "fr": "Mettez le convertisseur en marche ou hors tension"
+          "fr": "Mettez le convertisseur en marche ou hors tension",
+          "ar": "تشغيل محول الألواح الشمسية أو إيقافه",
+          "da": "Tænd eller sluk solcellekonverteren",
+          "es": "Enciende o apaga el convertidor del panel solar",
+          "it": "Accendi o spegni il convertitore del pannello solare",
+          "ko": "태양광 패널 변환기를 켜거나 끕니다",
+          "no": "Slå solcelleomformeren på eller av",
+          "pl": "Włącz lub wyłącz konwerter panelu słonecznego",
+          "ru": "Включение или выключение преобразователя солнечной панели",
+          "sv": "Slå på eller av solpanelens omvandlare"
         },
         "args": [
           {
@@ -656,7 +1151,16 @@
               "en": "on or off",
               "nl": "aan of uit",
               "de": "ein oder aus",
-              "fr": "Allumer ou éteindre"
+              "fr": "Allumer ou éteindre",
+              "ar": "تشغيل أو إيقاف",
+              "da": "tænd eller sluk",
+              "es": "encendido o apagado",
+              "it": "acceso o spento",
+              "ko": "켜기 또는 끄기",
+              "no": "på eller av",
+              "pl": "włącz lub wyłącz",
+              "ru": "включить или выключить",
+              "sv": "på eller av"
             },
             "filters": {
               "driver_id": "ez1"
@@ -668,7 +1172,16 @@
                   "en": "on",
                   "nl": "aan",
                   "de": "ein",
-                  "fr": "Allumé"
+                  "fr": "Allumé",
+                  "ar": "تشغيل",
+                  "da": "tændt",
+                  "es": "encendido",
+                  "it": "acceso",
+                  "ko": "켜기",
+                  "no": "på",
+                  "pl": "włącz",
+                  "ru": "включено",
+                  "sv": "på"
                 }
               },
               {
@@ -677,7 +1190,16 @@
                   "en": "off",
                   "nl": "uit",
                   "de": "aus",
-                  "fr": "Éteint"
+                  "fr": "Éteint",
+                  "ar": "إيقاف",
+                  "da": "slukket",
+                  "es": "apagado",
+                  "it": "spento",
+                  "ko": "끄기",
+                  "no": "av",
+                  "pl": "wyłącz",
+                  "ru": "выключено",
+                  "sv": "av"
                 }
               }
             ]
@@ -690,13 +1212,31 @@
           "en": "Pause solarpanel polling",
           "nl": "Pauzeer zonnepaneel polling",
           "de": "Solarpanel-Abfrage anhalten",
-          "fr": "Suspendre le sondage sur les panneaux solaires"
+          "fr": "Suspendre le sondage sur les panneaux solaires",
+          "ar": "إيقاف استطلاع الألواح الشمسية مؤقتًا",
+          "da": "Sæt solcelleaflæsning på pause",
+          "es": "Pausar la consulta de los paneles solares",
+          "it": "Metti in pausa il polling dei pannelli solari",
+          "ko": "태양광 패널 폴링 일시 중지",
+          "no": "Sett solcelleavlesning på pause",
+          "pl": "Wstrzymaj odpytywanie paneli słonecznych",
+          "ru": "Приостановить опрос солнечных панелей",
+          "sv": "Pausa avläsningen av solpaneler"
         },
         "hint": {
           "en": "This overrides pause start time",
           "nl": "Dit overschrijft de pauze starttijd",
           "de": "Dies überschreibt die Pausenstartzeit",
-          "fr": "Ceci remplace l'heure de début de la pause"
+          "fr": "Ceci remplace l'heure de début de la pause",
+          "ar": "سيؤدي هذا إلى تجاوز وقت بدء الإيقاف المؤقت",
+          "da": "Dette tilsidesætter pausens starttid",
+          "es": "Esto reemplaza la hora de inicio de la pausa",
+          "it": "Questo sovrascrive l'ora di inizio della pausa",
+          "ko": "일시 중지 시작 시간을 덮어씁니다",
+          "no": "Dette overstyrer starttiden for pausen",
+          "pl": "Zastępuje czas rozpoczęcia wstrzymania",
+          "ru": "Это заменяет время начала паузы",
+          "sv": "Detta åsidosätter pausens starttid"
         },
         "args": [
           {
@@ -712,13 +1252,31 @@
           "en": "Start solarpanel polling",
           "nl": "Start zonnepaneel polling",
           "de": "Solarpanel-Abfrage starten",
-          "fr": "Démarrer le sondage sur les panneaux solaires"
+          "fr": "Démarrer le sondage sur les panneaux solaires",
+          "ar": "بدء استطلاع الألواح الشمسية",
+          "da": "Start solcelleaflæsning",
+          "es": "Iniciar consulta de los paneles solares",
+          "it": "Avvia il polling dei pannelli solari",
+          "ko": "태양광 패널 폴링 시작",
+          "no": "Start solcelleavlesning",
+          "pl": "Rozpocznij odpytywanie paneli słonecznych",
+          "ru": "Начать опрос солнечных панелей",
+          "sv": "Starta avläsningen av solpaneler"
         },
         "hint": {
           "en": "This overrides pause end time",
           "nl": "Dit overschrijft de pauze eindtijd",
           "de": "Dies überschreibt die Pausenendzeit",
-          "fr": "Ceci remplace l'heure de fin de la pause"
+          "fr": "Ceci remplace l'heure de fin de la pause",
+          "ar": "سيؤدي هذا إلى تجاوز وقت انتهاء الإيقاف المؤقت",
+          "da": "Dette tilsidesætter pausens sluttid",
+          "es": "Esto reemplaza la hora de finalización de la pausa",
+          "it": "Questo sovrascrive l'ora di fine della pausa",
+          "ko": "일시 중지 종료 시간을 덮어씁니다",
+          "no": "Dette overstyrer sluttiden for pausen",
+          "pl": "Zastępuje czas zakończenia wstrzymania",
+          "ru": "Это заменяет время окончания паузы",
+          "sv": "Detta åsidosätter pausens sluttid"
         },
         "args": [
           {
@@ -734,13 +1292,31 @@
           "en": "Reset polling counter",
           "nl": "Reset polling teller",
           "fr": "Réinitialiser le compteur de sondage",
-          "de": "Polling-Zähler zurücksetzen"
+          "de": "Polling-Zähler zurücksetzen",
+          "ar": "إعادة تعيين عداد الاستطلاع",
+          "da": "Nulstil pollingtælleren",
+          "es": "Restablecer el contador de consultas",
+          "it": "Reimposta il contatore di polling",
+          "ko": "폴링 카운터 초기화",
+          "no": "Tilbakestill pollingtelleren",
+          "pl": "Zresetuj licznik odpytywania",
+          "ru": "Сбросить счетчик опросов",
+          "sv": "Återställ avläsningsräknaren"
         },
         "hint": {
           "en": "Reset the counter to zero",
           "nl": "Zet de teller weer op nul",
           "de": "Den Zähler auf Null zurücksetzen",
-          "fr": "Réinitialiser le compteur à zéro"
+          "fr": "Réinitialiser le compteur à zéro",
+          "ar": "إعادة ضبط العداد إلى الصفر",
+          "da": "Nulstil tælleren til nul",
+          "es": "Restablece el contador a cero",
+          "it": "Reimposta il contatore a zero",
+          "ko": "카운터를 0으로 초기화합니다",
+          "no": "Tilbakestill telleren til null",
+          "pl": "Zresetuj licznik do zera",
+          "ru": "Сбросить счетчик до нуля",
+          "sv": "Återställ räknaren till noll"
         },
         "args": [
           {
@@ -764,11 +1340,50 @@
       "capabilities": [
         "measure_power",
         "peak_power",
+        "meter_power.lifetime",
         "meter_power.exported",
         "measure_voltage",
         "measure_temperature",
         "inverters_online"
       ],
+      "capabilitiesOptions": {
+        "meter_power.lifetime": {
+          "title": {
+            "en": "Total production",
+            "nl": "Totale productie",
+            "fr": "Production totale",
+            "de": "Gesamtproduktion",
+            "ar": "إجمالي الإنتاج",
+            "da": "Samlet produktion",
+            "es": "Producción total",
+            "it": "Produzione totale",
+            "ko": "총 생산량",
+            "no": "Total produksjon",
+            "pl": "Całkowita produkcja",
+            "ru": "Общая выработка",
+            "sv": "Total produktion"
+          },
+          "icon": "assets/icons/lifetime.svg"
+        },
+        "meter_power.exported": {
+          "title": {
+            "en": "Production today",
+            "nl": "Productie vandaag",
+            "fr": "Production du jour",
+            "de": "Produktion heute",
+            "ar": "إنتاج اليوم",
+            "da": "Produktion i dag",
+            "es": "Producción de hoy",
+            "it": "Produzione di oggi",
+            "ko": "오늘 생산량",
+            "no": "Produksjon i dag",
+            "pl": "Produkcja dzisiaj",
+            "ru": "Выработка за сегодня",
+            "sv": "Produktion idag"
+          },
+          "icon": "assets/icons/measure_power.svg"
+        }
+      },
       "platforms": [
         "local"
       ],
@@ -807,7 +1422,16 @@
             "en": "ECU data",
             "nl": "ECU gegevens",
             "de": "Steuergerätedaten",
-            "fr": "Données de l'ECU"
+            "fr": "Données de l'ECU",
+            "ar": "بيانات ECU",
+            "da": "ECU-data",
+            "es": "Datos de la ECU",
+            "it": "Dati ECU",
+            "ko": "ECU 데이터",
+            "no": "ECU-data",
+            "pl": "Dane ECU",
+            "ru": "Данные ECU",
+            "sv": "ECU-data"
           },
           "children": [
             {
@@ -817,14 +1441,32 @@
                 "en": "The serial number of the ECU",
                 "nl": "Het serienummer van de ECU",
                 "fr": "Le numéro de série de l'ECU",
-                "de": "Die Seriennummer der ECU"
+                "de": "Die Seriennummer der ECU",
+                "ar": "الرقم التسلسلي لوحدة ECU",
+                "da": "ECU'ens serienummer",
+                "es": "El número de serie de la ECU",
+                "it": "Il numero di serie della ECU",
+                "ko": "ECU 일련 번호",
+                "no": "ECU-ens serienummer",
+                "pl": "Numer seryjny ECU",
+                "ru": "Серийный номер ECU",
+                "sv": "ECU:ns serienummer"
               },
               "value": "123456789012",
               "hint": {
                 "en": "The number is on the device.",
                 "nl": "Het nummer op het apparaat ",
                 "fr": "Le numéro sur l'appareil",
-                "de": "Die Nummer auf dem Gerät"
+                "de": "Die Nummer auf dem Gerät",
+                "ar": "الرقم موجود على الجهاز.",
+                "da": "Nummeret står på enheden.",
+                "es": "El número está en el dispositivo.",
+                "it": "Il numero si trova sul dispositivo.",
+                "ko": "번호는 기기에 표시되어 있습니다.",
+                "no": "Nummeret står på enheten.",
+                "pl": "Numer znajduje się na urządzeniu.",
+                "ru": "Номер указан на устройстве.",
+                "sv": "Numret finns på enheten."
               }
             },
             {
@@ -834,24 +1476,51 @@
                 "en": "The IP adress of ECU",
                 "nl": "Het IP adres van de ECU",
                 "fr": "L'adresse IP de l'ECU",
-                "de": "Die IP-Adresse der ECU"
+                "de": "Die IP-Adresse der ECU",
+                "ar": "عنوان IP لوحدة ECU",
+                "da": "ECU'ens IP-adresse",
+                "es": "La dirección IP de la ECU",
+                "it": "L'indirizzo IP della ECU",
+                "ko": "ECU IP 주소",
+                "no": "ECU-ens IP-adresse",
+                "pl": "Adres IP ECU",
+                "ru": "IP-адрес ECU",
+                "sv": "ECU:ns IP-adress"
               },
               "value": "192.192.192.192",
               "hint": {
                 "en": "The wifi IP address.",
                 "nl": "Het wifi IP adres",
                 "fr": "L'adresse IP du Wi-Fi",
-                "de": "Die WLAN-IP-Adresse"
+                "de": "Die WLAN-IP-Adresse",
+                "ar": "عنوان IP لشبكة Wi-Fi.",
+                "da": "Wi-Fi'ens IP-adresse.",
+                "es": "La dirección IP de Wi-Fi.",
+                "it": "L'indirizzo IP Wi-Fi.",
+                "ko": "Wi-Fi IP 주소입니다.",
+                "no": "Wi-Fi-ens IP-adresse.",
+                "pl": "Adres IP sieci Wi-Fi.",
+                "ru": "IP-адрес Wi-Fi.",
+                "sv": "Wi-Fi-nätverkets IP-adress."
               }
             },
             {
               "id": "ECU_firmware",
-              "type": "text",
+              "type": "label",
               "label": {
                 "en": "The current firmware of ECU",
                 "nl": "De firmware van de ECU",
                 "fr": "Le firmware actuel de l'ECU",
-                "de": "Die aktuelle Firmware des Steuergerätes"
+                "de": "Die aktuelle Firmware des Steuergerätes",
+                "ar": "البرنامج الثابت الحالي لوحدة ECU",
+                "da": "ECU'ens aktuelle firmware",
+                "es": "El firmware actual de la ECU",
+                "it": "Il firmware attuale della ECU",
+                "ko": "현재 ECU 펌웨어",
+                "no": "ECU-ens nåværende fastvare",
+                "pl": "Aktualne oprogramowanie sprzętowe ECU",
+                "ru": "Текущая прошивка ECU",
+                "sv": "ECU:ns aktuella fasta programvara"
               },
               "value": "",
               "setable": false,
@@ -859,7 +1528,16 @@
                 "en": "This cannot be changed by the user",
                 "nl": "Deze kan niet gewijzigd worden door de gebruiker",
                 "fr": "Cela ne peut pas être modifié par l'utilisateur",
-                "de": "Dies kann vom Benutzer nicht geändert werden"
+                "de": "Dies kann vom Benutzer nicht geändert werden",
+                "ar": "لا يمكن للمستخدم تغيير هذا.",
+                "da": "Dette kan ikke ændres af brugeren.",
+                "es": "El usuario no puede cambiar esto.",
+                "it": "Questo non può essere modificato dall'utente.",
+                "ko": "사용자가 변경할 수 없습니다.",
+                "no": "Dette kan ikke endres av brukeren.",
+                "pl": "Użytkownik nie może tego zmienić.",
+                "ru": "Пользователь не может это изменить.",
+                "sv": "Detta kan inte ändras av användaren."
               }
             }
           ]
@@ -870,7 +1548,16 @@
             "en": "Polling data",
             "nl": "Polling gegevens",
             "de": "Umfragedaten",
-            "fr": "Données de sondage"
+            "fr": "Données de sondage",
+            "ar": "بيانات الاستطلاع",
+            "da": "Aflæsningsdata",
+            "es": "Datos de consulta",
+            "it": "Dati di polling",
+            "ko": "폴링 데이터",
+            "no": "Avlesningsdata",
+            "pl": "Dane odpytywania",
+            "ru": "Данные опроса",
+            "sv": "Avläsningsdata"
           },
           "children": [
             {
@@ -880,7 +1567,16 @@
                 "en": "Pause start time (HH:MM)",
                 "nl": "Pauze start tijd (HH:MM)",
                 "de": "Pausenbeginn (HH:MM)",
-                "fr": "Heure de début de la pause (HH:MM)"
+                "fr": "Heure de début de la pause (HH:MM)",
+                "ar": "وقت بدء الإيقاف المؤقت (HH:MM)",
+                "da": "Pausens starttidspunkt (HH:MM)",
+                "es": "Hora de inicio de la pausa (HH:MM)",
+                "it": "Ora di inizio della pausa (HH:MM)",
+                "ko": "일시 중지 시작 시간(HH:MM)",
+                "no": "Starttid for pause (HH:MM)",
+                "pl": "Godzina rozpoczęcia wstrzymania (HH:MM)",
+                "ru": "Время начала паузы (HH:MM)",
+                "sv": "Pausens starttid (HH:MM)"
               },
               "default": "23:00"
             },
@@ -891,7 +1587,16 @@
                 "en": "Pause end time (HH:MM)",
                 "nl": "Pauze eind tijd (HH:MM)",
                 "de": "Endzeit der Pause (HH:MM)",
-                "fr": "Heure de fin de pause (HH:MM)"
+                "fr": "Heure de fin de pause (HH:MM)",
+                "ar": "وقت انتهاء الإيقاف المؤقت (HH:MM)",
+                "da": "Pausens sluttidspunkt (HH:MM)",
+                "es": "Hora de finalización de la pausa (HH:MM)",
+                "it": "Ora di fine della pausa (HH:MM)",
+                "ko": "일시 중지 종료 시간(HH:MM)",
+                "no": "Sluttid for pause (HH:MM)",
+                "pl": "Godzina zakończenia wstrzymania (HH:MM)",
+                "ru": "Время окончания паузы (HH:MM)",
+                "sv": "Pausens sluttid (HH:MM)"
               },
               "default": "06:00"
             },
@@ -902,14 +1607,32 @@
                 "en": "Polling interval",
                 "nl": "Polling interval",
                 "de": "Abfrageintervall",
-                "fr": "Intervalle d'interrogation"
+                "fr": "Intervalle d'interrogation",
+                "ar": "فترة الاستطلاع",
+                "da": "Aflæsningsinterval",
+                "es": "Intervalo de consulta",
+                "it": "Intervallo di polling",
+                "ko": "폴링 간격",
+                "no": "Avlesningsintervall",
+                "pl": "Interwał odpytywania",
+                "ru": "Интервал опроса",
+                "sv": "Avläsningsintervall"
               },
               "default": 5,
               "units": {
                 "en": "minutes",
                 "nl": "minuten",
                 "de": "Minuten",
-                "fr": "minutes"
+                "fr": "minutes",
+                "ar": "دقائق",
+                "da": "minutter",
+                "es": "minutos",
+                "it": "minuti",
+                "ko": "분",
+                "no": "minutter",
+                "pl": "minuty",
+                "ru": "минут",
+                "sv": "minuter"
               }
             },
             {
@@ -920,7 +1643,16 @@
                 "en": "Perform pauses through flowcards",
                 "nl": "Pauze uitvoeren door flowcards",
                 "de": "Pausen durch Flowcards durchführen",
-                "fr": "Effectuer des pauses à travers des flowcards"
+                "fr": "Effectuer des pauses à travers des flowcards",
+                "ar": "تنفيذ الإيقاف المؤقت من خلال بطاقات التدفق",
+                "da": "Udfør pauser via flowkort",
+                "es": "Realizar pausas mediante tarjetas de flujo",
+                "it": "Esegui le pause tramite le schede di flusso",
+                "ko": "플로우 카드를 통해 일시 중지 수행",
+                "no": "Utfør pauser via flowkort",
+                "pl": "Wykonuj wstrzymania za pomocą kart przepływu",
+                "ru": "Выполнять паузы с помощью Flow-карт",
+                "sv": "Utför pauser via flowkort"
               }
             }
           ]
@@ -1055,7 +1787,16 @@
             "en": "Set maximum power",
             "nl": "Stel maximaal vermogen in",
             "de": "Maximale Leistung einstellen",
-            "fr": "Définir la puissance maximale"
+            "fr": "Définir la puissance maximale",
+            "ar": "تعيين الحد الأقصى للقدرة",
+            "da": "Indstil maksimal effekt",
+            "es": "Establecer la potencia máxima",
+            "it": "Imposta la potenza massima",
+            "ko": "최대 전력 설정",
+            "no": "Angi maksimal effekt",
+            "pl": "Ustaw maksymalną moc",
+            "ru": "Установить максимальную мощность",
+            "sv": "Ställ in maximal effekt"
           }
         },
         {
@@ -1064,7 +1805,16 @@
             "en": "Polling data",
             "nl": "Polling gegevens",
             "de": "Umfragedaten",
-            "fr": "Données de sondage"
+            "fr": "Données de sondage",
+            "ar": "بيانات الاستطلاع",
+            "da": "Aflæsningsdata",
+            "es": "Datos de consulta",
+            "it": "Dati di polling",
+            "ko": "폴링 데이터",
+            "no": "Avlesningsdata",
+            "pl": "Dane odpytywania",
+            "ru": "Данные опроса",
+            "sv": "Avläsningsdata"
           },
           "children": [
             {
@@ -1074,7 +1824,16 @@
                 "en": "Pause start time (HH:MM)",
                 "nl": "Pauze start tijd (HH:MM)",
                 "de": "Pausenbeginn (HH:MM)",
-                "fr": "Heure de début de la pause (HH:MM)"
+                "fr": "Heure de début de la pause (HH:MM)",
+                "ar": "وقت بدء الإيقاف المؤقت (HH:MM)",
+                "da": "Pausens starttidspunkt (HH:MM)",
+                "es": "Hora de inicio de la pausa (HH:MM)",
+                "it": "Ora di inizio della pausa (HH:MM)",
+                "ko": "일시 중지 시작 시간(HH:MM)",
+                "no": "Starttid for pause (HH:MM)",
+                "pl": "Godzina rozpoczęcia wstrzymania (HH:MM)",
+                "ru": "Время начала паузы (HH:MM)",
+                "sv": "Pausens starttid (HH:MM)"
               },
               "default": "23:00"
             },
@@ -1085,7 +1844,16 @@
                 "en": "Pause end time (HH:MM)",
                 "nl": "Pauze eind tijd (HH:MM)",
                 "de": "Endzeit der Pause (HH:MM)",
-                "fr": "Heure de fin de pause (HH:MM)"
+                "fr": "Heure de fin de pause (HH:MM)",
+                "ar": "وقت انتهاء الإيقاف المؤقت (HH:MM)",
+                "da": "Pausens sluttidspunkt (HH:MM)",
+                "es": "Hora de finalización de la pausa (HH:MM)",
+                "it": "Ora di fine della pausa (HH:MM)",
+                "ko": "일시 중지 종료 시간(HH:MM)",
+                "no": "Sluttid for pause (HH:MM)",
+                "pl": "Godzina zakończenia wstrzymania (HH:MM)",
+                "ru": "Время окончания паузы (HH:MM)",
+                "sv": "Pausens sluttid (HH:MM)"
               },
               "default": "06:00"
             },
@@ -1096,7 +1864,16 @@
                 "en": "Polling interval",
                 "nl": "Polling interval",
                 "de": "Abfrageintervall",
-                "fr": "Intervalle d'interrogation"
+                "fr": "Intervalle d'interrogation",
+                "ar": "فترة الاستطلاع",
+                "da": "Aflæsningsinterval",
+                "es": "Intervalo de consulta",
+                "it": "Intervallo di polling",
+                "ko": "폴링 간격",
+                "no": "Avlesningsintervall",
+                "pl": "Interwał odpytywania",
+                "ru": "Интервал опроса",
+                "sv": "Avläsningsintervall"
               },
               "value": 5,
               "min": 1,
@@ -1104,7 +1881,16 @@
                 "en": "minutes",
                 "nl": "minuten",
                 "de": "Minuten",
-                "fr": "minutes"
+                "fr": "minutes",
+                "ar": "دقائق",
+                "da": "minutter",
+                "es": "minutos",
+                "it": "minuti",
+                "ko": "분",
+                "no": "minutter",
+                "pl": "minuty",
+                "ru": "минут",
+                "sv": "minuter"
               }
             },
             {
@@ -1115,7 +1901,16 @@
                 "en": "Perform pauses through flowcards",
                 "nl": "Pauze uitvoeren door flowcards",
                 "de": "Pausen durch Flowcards durchführen",
-                "fr": "Effectuer des pauses à travers des flowcards"
+                "fr": "Effectuer des pauses à travers des flowcards",
+                "ar": "تنفيذ الإيقاف المؤقت من خلال بطاقات التدفق",
+                "da": "Udfør pauser via flowkort",
+                "es": "Realizar pausas mediante tarjetas de flujo",
+                "it": "Esegui le pause tramite le schede di flusso",
+                "ko": "플로우 카드를 통해 일시 중지 수행",
+                "no": "Utfør pauser via flowkort",
+                "pl": "Wykonuj wstrzymania za pomocą kart przepływu",
+                "ru": "Выполнять паузы с помощью Flow-карт",
+                "sv": "Utför pauser via flowkort"
               }
             }
           ]
@@ -1170,7 +1965,16 @@
             "en": "Polling data",
             "nl": "Polling gegevens",
             "de": "Umfragedaten",
-            "fr": "Données de sondage"
+            "fr": "Données de sondage",
+            "ar": "بيانات الاستطلاع",
+            "da": "Aflæsningsdata",
+            "es": "Datos de consulta",
+            "it": "Dati di polling",
+            "ko": "폴링 데이터",
+            "no": "Avlesningsdata",
+            "pl": "Dane odpytywania",
+            "ru": "Данные опроса",
+            "sv": "Avläsningsdata"
           },
           "children": [
             {
@@ -1180,7 +1984,16 @@
                 "en": "Pause start time (HH:MM)",
                 "nl": "Pauze start tijd (HH:MM)",
                 "de": "Pausenbeginn (HH:MM)",
-                "fr": "Heure de début de la pause (HH:MM)"
+                "fr": "Heure de début de la pause (HH:MM)",
+                "ar": "وقت بدء الإيقاف المؤقت (HH:MM)",
+                "da": "Pausens starttidspunkt (HH:MM)",
+                "es": "Hora de inicio de la pausa (HH:MM)",
+                "it": "Ora di inizio della pausa (HH:MM)",
+                "ko": "일시 중지 시작 시간(HH:MM)",
+                "no": "Starttid for pause (HH:MM)",
+                "pl": "Godzina rozpoczęcia wstrzymania (HH:MM)",
+                "ru": "Время начала паузы (HH:MM)",
+                "sv": "Pausens starttid (HH:MM)"
               },
               "default": "23:00"
             },
@@ -1191,7 +2004,16 @@
                 "en": "Pause end time (HH:MM)",
                 "nl": "Pauze eind tijd (HH:MM)",
                 "de": "Endzeit der Pause (HH:MM)",
-                "fr": "Heure de fin de pause (HH:MM)"
+                "fr": "Heure de fin de pause (HH:MM)",
+                "ar": "وقت انتهاء الإيقاف المؤقت (HH:MM)",
+                "da": "Pausens sluttidspunkt (HH:MM)",
+                "es": "Hora de finalización de la pausa (HH:MM)",
+                "it": "Ora di fine della pausa (HH:MM)",
+                "ko": "일시 중지 종료 시간(HH:MM)",
+                "no": "Sluttid for pause (HH:MM)",
+                "pl": "Godzina zakończenia wstrzymania (HH:MM)",
+                "ru": "Время окончания паузы (HH:MM)",
+                "sv": "Pausens sluttid (HH:MM)"
               },
               "default": "06:00"
             },
@@ -1202,14 +2024,32 @@
                 "en": "Polling interval",
                 "nl": "Polling interval",
                 "de": "Abfrageintervall",
-                "fr": "Intervalle d'interrogation"
+                "fr": "Intervalle d'interrogation",
+                "ar": "فترة الاستطلاع",
+                "da": "Aflæsningsinterval",
+                "es": "Intervalo de consulta",
+                "it": "Intervallo di polling",
+                "ko": "폴링 간격",
+                "no": "Avlesningsintervall",
+                "pl": "Interwał odpytywania",
+                "ru": "Интервал опроса",
+                "sv": "Avläsningsintervall"
               },
               "default": 15,
               "units": {
                 "en": "minutes",
                 "nl": "minuten",
                 "de": "Minuten",
-                "fr": "minutes"
+                "fr": "minutes",
+                "ar": "دقائق",
+                "da": "minutter",
+                "es": "minutos",
+                "it": "minuti",
+                "ko": "분",
+                "no": "minutter",
+                "pl": "minuty",
+                "ru": "минут",
+                "sv": "minuter"
               }
             },
             {
@@ -1220,7 +2060,16 @@
                 "en": "Perform pauses through flowcards",
                 "nl": "Pauze uitvoeren door flowcards",
                 "de": "Pausen durch Flowcards durchführen",
-                "fr": "Effectuer des pauses à travers des flowcards"
+                "fr": "Effectuer des pauses à travers des flowcards",
+                "ar": "تنفيذ الإيقاف المؤقت من خلال بطاقات التدفق",
+                "da": "Udfør pauser via flowkort",
+                "es": "Realizar pausas mediante tarjetas de flujo",
+                "it": "Esegui le pause tramite le schede di flusso",
+                "ko": "플로우 카드를 통해 일시 중지 수행",
+                "no": "Utfør pauser via flowkort",
+                "pl": "Wykonuj wstrzymania za pomocą kart przepływu",
+                "ru": "Выполнять паузы с помощью Flow-карт",
+                "sv": "Utför pauser via flowkort"
               }
             }
           ]
@@ -1236,20 +2085,47 @@
           "en": "Short circuit in DC-1",
           "nl": "Kortsluiting in DC-1",
           "fr": "Court-circuit dans DC-1",
-          "de": "Kurzschluss in DC-1"
+          "de": "Kurzschluss in DC-1",
+          "ar": "دائرة قصر في DC-1",
+          "da": "Kortslutning i DC-1",
+          "es": "Cortocircuito en DC-1",
+          "it": "Cortocircuito in DC-1",
+          "ko": "DC-1 단락",
+          "no": "Kortslutning i DC-1",
+          "pl": "Zwarcie w DC-1",
+          "ru": "Короткое замыкание в DC-1",
+          "sv": "Kortslutning i DC-1"
         },
         "titleFalse": {
           "en": "No short circuit in DC-1",
           "nl": "Geen kortsluiting in DC-1",
           "fr": "Pas de court-circuit dans DC-1",
-          "de": "Kein Kurzschluss in DC-1"
+          "de": "Kein Kurzschluss in DC-1",
+          "ar": "لا توجد دائرة قصر في DC-1",
+          "da": "Ingen kortslutning i DC-1",
+          "es": "Sin cortocircuito en DC-1",
+          "it": "Nessun cortocircuito in DC-1",
+          "ko": "DC-1 단락 없음",
+          "no": "Ingen kortslutning i DC-1",
+          "pl": "Brak zwarcia w DC-1",
+          "ru": "Нет короткого замыкания в DC-1",
+          "sv": "Ingen kortslutning i DC-1"
         }
       },
       "title": {
         "en": "Status DC-1",
         "nl": "Status DC-1",
         "fr": "Statut DC-1",
-        "de": "Status DC-1"
+        "de": "Status DC-1",
+        "ar": "حالة DC-1",
+        "da": "Status for DC-1",
+        "es": "Estado de DC-1",
+        "it": "Stato DC-1",
+        "ko": "DC-1 상태",
+        "no": "Status for DC-1",
+        "pl": "Stan DC-1",
+        "ru": "Статус DC-1",
+        "sv": "Status för DC-1"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1267,20 +2143,47 @@
           "en": "Short circuit in DC-2",
           "nl": "Kortsluiting in DC-2",
           "fr": "Court-circuit dans DC-2",
-          "de": "Kurzschluss in DC-2"
+          "de": "Kurzschluss in DC-2",
+          "ar": "دائرة قصر في DC-2",
+          "da": "Kortslutning i DC-2",
+          "es": "Cortocircuito en DC-2",
+          "it": "Cortocircuito in DC-2",
+          "ko": "DC-2 단락",
+          "no": "Kortslutning i DC-2",
+          "pl": "Zwarcie w DC-2",
+          "ru": "Короткое замыкание в DC-2",
+          "sv": "Kortslutning i DC-2"
         },
         "titleFalse": {
           "en": "No short circuit in DC-2",
           "nl": "Geen kortsluiting in DC-2",
           "fr": "Pas de court-circuit dans DC-2",
-          "de": "Kein Kurzschluss in DC-2"
+          "de": "Kein Kurzschluss in DC-2",
+          "ar": "لا توجد دائرة قصر في DC-2",
+          "da": "Ingen kortslutning i DC-2",
+          "es": "Sin cortocircuito en DC-2",
+          "it": "Nessun cortocircuito in DC-2",
+          "ko": "DC-2 단락 없음",
+          "no": "Ingen kortslutning i DC-2",
+          "pl": "Brak zwarcia w DC-2",
+          "ru": "Нет короткого замыкания в DC-2",
+          "sv": "Ingen kortslutning i DC-2"
         }
       },
       "title": {
         "en": "Status DC-2",
         "nl": "Status DC-2",
         "fr": "Statut DC-2",
-        "de": "Status DC-2"
+        "de": "Status DC-2",
+        "ar": "حالة DC-2",
+        "da": "Status for DC-2",
+        "es": "Estado de DC-2",
+        "it": "Stato DC-2",
+        "ko": "DC-2 상태",
+        "no": "Status for DC-2",
+        "pl": "Stan DC-2",
+        "ru": "Статус DC-2",
+        "sv": "Status för DC-2"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1298,20 +2201,47 @@
           "en": "Output error alarm",
           "nl": "Outputfoutalarm",
           "fr": "Erreur de sortie",
-          "de": "Ausgabefehleralarm"
+          "de": "Ausgabefehleralarm",
+          "ar": "إنذار خطأ في المخرج",
+          "da": "Alarm for udgangsfejl",
+          "es": "Alarma de error de salida",
+          "it": "Allarme di errore in uscita",
+          "ko": "출력 오류 경보",
+          "no": "Alarm for utgangsfeil",
+          "pl": "Alarm błędu wyjścia",
+          "ru": "Аварийный сигнал ошибки выхода",
+          "sv": "Larm för utgångsfel"
         },
         "titleFalse": {
           "en": "No output error",
           "nl": "Geen outputfout",
           "fr": "Pas d'erreur de sortie",
-          "de": "Kein Ausgabefehler"
+          "de": "Kein Ausgabefehler",
+          "ar": "لا يوجد خطأ في المخرج",
+          "da": "Ingen udgangsfejl",
+          "es": "Sin error de salida",
+          "it": "Nessun errore in uscita",
+          "ko": "출력 오류 없음",
+          "no": "Ingen utgangsfeil",
+          "pl": "Brak błędu wyjścia",
+          "ru": "Ошибок выхода нет",
+          "sv": "Inget utgångsfel"
         }
       },
       "title": {
         "en": "Output",
         "nl": "Uitgang",
         "fr": "Sortie",
-        "de": "Ausgabe"
+        "de": "Ausgabe",
+        "ar": "المخرج",
+        "da": "Udgang",
+        "es": "Salida",
+        "it": "Uscita",
+        "ko": "출력",
+        "no": "Utgang",
+        "pl": "Wyjście",
+        "ru": "Выход",
+        "sv": "Utgång"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1329,20 +2259,47 @@
           "en": "AC connection alarm on",
           "nl": "AC verbinding alarm aan",
           "fr": "Connexion CA activée",
-          "de": "AC-Anschluss Alarm aktiviert"
+          "de": "AC-Anschluss Alarm aktiviert",
+          "ar": "إنذار اتصال التيار المتردد قيد التشغيل",
+          "da": "AC-forbindelsesalarm til",
+          "es": "Alarma de conexión de CA activada",
+          "it": "Allarme di connessione CA attivo",
+          "ko": "AC 연결 경보 켜짐",
+          "no": "AC-tilkoblingsalarm på",
+          "pl": "Alarm połączenia AC włączony",
+          "ru": "Сигнал тревоги подключения переменного тока включен",
+          "sv": "AC-anslutningslarm på"
         },
         "titleFalse": {
           "en": "AC connection alarm off",
           "nl": "AC verbinding alarm uit",
           "fr": "Connexion CA désactivée",
-          "de": "AC-Anschluss Alarm deaktiviert"
+          "de": "AC-Anschluss Alarm deaktiviert",
+          "ar": "إنذار اتصال التيار المتردد متوقف",
+          "da": "AC-forbindelsesalarm fra",
+          "es": "Alarma de conexión de CA desactivada",
+          "it": "Allarme di connessione CA disattivato",
+          "ko": "AC 연결 경보 꺼짐",
+          "no": "AC-tilkoblingsalarm av",
+          "pl": "Alarm połączenia AC wyłączony",
+          "ru": "Сигнал тревоги подключения переменного тока выключен",
+          "sv": "AC-anslutningslarm av"
         }
       },
       "title": {
         "en": "AC connection",
         "nl": "AC verbinding",
         "fr": "Connexion CA",
-        "de": "AC-Anschluss"
+        "de": "AC-Anschluss",
+        "ar": "اتصال التيار المتردد",
+        "da": "AC-forbindelse",
+        "es": "Conexión de CA",
+        "it": "Connessione CA",
+        "ko": "AC 연결",
+        "no": "AC-tilkobling",
+        "pl": "Połączenie AC",
+        "ru": "Подключение переменного тока",
+        "sv": "AC-anslutning"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1353,13 +2310,48 @@
       "insights": false,
       "icon": "/assets/icons/grid-off.svg"
     },
+    "all_inverters_online": {
+      "type": "boolean",
+      "title": {
+        "en": "All inverters online",
+        "nl": "Alle omvormers online",
+        "fr": "Tous les onduleurs en ligne",
+        "de": "Alle Wechselrichter online",
+        "ar": "جميع العواكس متصلة",
+        "da": "Alle invertere online",
+        "es": "Todos los inversores en línea",
+        "it": "Tutti gli inverter online",
+        "ko": "모든 인버터가 온라인 상태입니다",
+        "no": "Alle invertere online",
+        "pl": "Wszystkie inwertery online",
+        "ru": "Все инверторы онлайн",
+        "sv": "Alla växelriktare online"
+      },
+      "uiComponent": "sensor",
+      "getable": true,
+      "setable": false,
+      "units": {
+        "en": ""
+      },
+      "insights": false,
+      "icon": "/assets/icons/inverters_online.svg"
+    },
     "EZ1_status": {
       "type": "boolean",
       "title": {
         "en": "EZ1 Status",
         "nl": "EZ1 Status",
         "fr": "Statut EZ1",
-        "de": "EZ1-Status"
+        "de": "EZ1-Status",
+        "ar": "حالة EZ1",
+        "da": "EZ1-status",
+        "es": "Estado de EZ1",
+        "it": "Stato EZ1",
+        "ko": "EZ1 상태",
+        "no": "EZ1-status",
+        "pl": "Stan EZ1",
+        "ru": "Статус EZ1",
+        "sv": "EZ1-status"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1376,7 +2368,16 @@
         "en": "Inverters online",
         "nl": "Inverters online",
         "fr": "Onduleurs en ligne",
-        "de": "Wechselrichter online"
+        "de": "Wechselrichter online",
+        "ar": "العاكسات متصلة",
+        "da": "Invertere online",
+        "es": "Inversores en línea",
+        "it": "Inverter online",
+        "ko": "인버터 온라인",
+        "no": "Vekselrettere tilkoblet",
+        "pl": "Falowniki online",
+        "ru": "Инверторы в сети",
+        "sv": "Växelriktare online"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1393,7 +2394,16 @@
         "en": "Polling this month",
         "nl": "Polling deze maand",
         "fr": "Sondage ce mois-ci",
-        "de": "Umfrage in diesem Monat "
+        "de": "Umfrage in diesem Monat ",
+        "ar": "عدد مرات الاستطلاع هذا الشهر",
+        "da": "Polling denne måned",
+        "es": "Consultas este mes",
+        "it": "Rilevazioni questo mese",
+        "ko": "이번 달 폴링 횟수",
+        "no": "Avspørringer denne måneden",
+        "pl": "Odpytania w tym miesiącu",
+        "ru": "Опросы в этом месяце",
+        "sv": "Avläsningar den här månaden"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1410,7 +2420,16 @@
         "en": "Power",
         "nl": "Vermogen",
         "de": "Leistung",
-        "fr": "Énergie"
+        "fr": "Énergie",
+        "ar": "الطاقة",
+        "da": "Effekt",
+        "es": "Potencia",
+        "it": "Potenza",
+        "ko": "전력",
+        "no": "Effekt",
+        "pl": "Moc",
+        "ru": "Мощность",
+        "sv": "Effekt"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1421,13 +2440,22 @@
       "insights": false,
       "icon": "/assets/icons/measure_power.svg"
     },
-    "meter_power": {
+    "month_energy": {
       "type": "number",
       "title": {
-        "en": "Todays energy",
-        "nl": "Energie vandaag",
-        "fr": "Performance aujourd'hui",
-        "de": "Leistung heute"
+        "en": "Energy this month",
+        "nl": "Energie deze maand",
+        "fr": "Puissance ce mois-ci",
+        "de": "Leistung diesen Monat",
+        "ar": "الطاقة هذا الشهر",
+        "da": "Energi denne måned",
+        "es": "Energía de este mes",
+        "it": "Energia di questo mese",
+        "ko": "이번 달 에너지",
+        "no": "Energi denne måneden",
+        "pl": "Energia w tym miesiącu",
+        "ru": "Энергия за этот месяц",
+        "sv": "Energi den här månaden"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1438,13 +2466,22 @@
       "insights": true,
       "icon": "/assets/icons/measure_power.svg"
     },
-    "month_energy": {
+    "oude_meter_power": {
       "type": "number",
       "title": {
-        "en": "Energy this month",
-        "nl": "Energie deze maand",
-        "fr": "Puissance ce mois-ci",
-        "de": "Leistung diesen Monat"
+        "en": "Todays energy",
+        "nl": "Energie vandaag",
+        "fr": "Performance aujourd'hui",
+        "de": "Leistung heute",
+        "ar": "طاقة اليوم",
+        "da": "Dagens energi",
+        "es": "Energía de hoy",
+        "it": "Energia di oggi",
+        "ko": "오늘의 에너지",
+        "no": "Dagens energi",
+        "pl": "Energia dzisiaj",
+        "ru": "Энергия за сегодня",
+        "sv": "Dagens energi"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1461,7 +2498,16 @@
         "en": "Peak power",
         "nl": "Piekvermogen",
         "fr": "Puissance de crête",
-        "de": "Spitzenleistung"
+        "de": "Spitzenleistung",
+        "ar": "ذروة القدرة",
+        "da": "Spidseffekt",
+        "es": "Potencia máxima",
+        "it": "Potenza di picco",
+        "ko": "최대 전력",
+        "no": "Toppeffekt",
+        "pl": "Moc szczytowa",
+        "ru": "Пиковая мощность",
+        "sv": "Toppeffekt"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1478,7 +2524,16 @@
         "en": "Set maximum",
         "nl": "Ingesteld maximum",
         "fr": "Valeur maximale",
-        "de": "Maximale Leistung"
+        "de": "Maximale Leistung",
+        "ar": "تعيين الحد الأقصى",
+        "da": "Indstil maksimum",
+        "es": "Establecer máximo",
+        "it": "Imposta il massimo",
+        "ko": "최댓값 설정",
+        "no": "Angi maksimum",
+        "pl": "Ustaw maksimum",
+        "ru": "Установить максимум",
+        "sv": "Ange maxvärde"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1495,7 +2550,16 @@
         "en": "Total energy",
         "nl": "Totale energie",
         "fr": "Énergie totale",
-        "de": "Gesamtenergie"
+        "de": "Gesamtenergie",
+        "ar": "إجمالي الطاقة",
+        "da": "Samlet energi",
+        "es": "Energía total",
+        "it": "Energia totale",
+        "ko": "총 에너지",
+        "no": "Total energi",
+        "pl": "Energia całkowita",
+        "ru": "Общая энергия",
+        "sv": "Total energi"
       },
       "uiComponent": "sensor",
       "getable": true,
@@ -1512,7 +2576,16 @@
         "en": "This years energy",
         "nl": "Energie dit jaar",
         "fr": "Énergie de cette année",
-        "de": "Energie diesen Jahr"
+        "de": "Energie diesen Jahr",
+        "ar": "الطاقة هذا العام",
+        "da": "Energi i år",
+        "es": "Energía de este año",
+        "it": "Energia di quest'anno",
+        "ko": "올해의 에너지",
+        "no": "Energi i år",
+        "pl": "Energia w tym roku",
+        "ru": "Энергия за этот год",
+        "sv": "Energi i år"
       },
       "uiComponent": "sensor",
       "getable": true,

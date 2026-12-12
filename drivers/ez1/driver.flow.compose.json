@@ -6,19 +6,46 @@
         "en": "Set EZ1 maximum device power",
         "nl": "Stel de maximale apparaatstroom van EZ1 in",
         "de": "Maximale Gerätestromstärke des EZ1 festlegen",
-        "fr": "Définir la puissance maximale de l'appareil EZ1 "
+        "fr": "Définir la puissance maximale de l'appareil EZ1 ",
+        "ar": "تعيين الحد الأقصى لقدرة جهاز EZ1",
+        "da": "Indstil EZ1-enhedens maksimale effekt",
+        "es": "Establecer la potencia máxima del dispositivo EZ1",
+        "it": "Imposta la potenza massima del dispositivo EZ1",
+        "ko": "EZ1 장치 최대 전력 설정",
+        "no": "Angi maksimal effekt for EZ1-enheten",
+        "pl": "Ustaw maksymalną moc urządzenia EZ1",
+        "ru": "Установить максимальную мощность устройства EZ1",
+        "sv": "Ställ in EZ1-enhetens maximala effekt"
     },
       "titleFormatted": {
         "en": "Set EZ1 maximum device power to [[set_maxPower]] watts",
         "nl": "Stel de maximale apparaatstroom van EZ1 in op [[set_maxPower]] watt",
         "de": "Maximale Gerätestromstärke des EZ1 auf [[set_maxPower]] Watt festlegen",
-        "fr": "Définir la puissance maximale de l'appareil EZ1 à [[set_maxPower]] watts"
+        "fr": "Définir la puissance maximale de l'appareil EZ1 à [[set_maxPower]] watts",
+        "ar": "تعيين الحد الأقصى لقدرة جهاز EZ1 على [[set_maxPower]] واط",
+        "da": "Indstil EZ1-enhedens maksimale effekt til [[set_maxPower]] watt",
+        "es": "Establecer la potencia máxima del dispositivo EZ1 en [[set_maxPower]] vatios",
+        "it": "Imposta la potenza massima del dispositivo EZ1 a [[set_maxPower]] watt",
+        "ko": "EZ1 장치 최대 전력을 [[set_maxPower]]와트로 설정",
+        "no": "Angi maksimal effekt for EZ1-enheten til [[set_maxPower]] watt",
+        "pl": "Ustaw maksymalną moc urządzenia EZ1 na [[set_maxPower]] W",
+        "ru": "Установить максимальную мощность устройства EZ1 на [[set_maxPower]] Вт",
+        "sv": "Ställ in EZ1-enhetens maximala effekt på [[set_maxPower]] watt"
   },
     "hint": {
         "en": "Control the maximum power output of the EZ1 device",
         "nl": "Controleer de maximale stroomuitvoer van het EZ1 apparaat",
         "de": "Steuerung der maximalen Stromausgabe des EZ1-Geräts",
-        "fr": "Contrôle la puissance maximale de sortie du dispositif EZ1"
+        "fr": "Contrôle la puissance maximale de sortie du dispositif EZ1",
+        "ar": "التحكم في الحد الأقصى لقدرة خرج جهاز EZ1",
+        "da": "Styr EZ1-enhedens maksimale udgangseffekt",
+        "es": "Controla la potencia máxima de salida del dispositivo EZ1",
+        "it": "Controlla la potenza massima in uscita del dispositivo EZ1",
+        "ko": "EZ1 장치의 최대 출력 전력을 제어합니다",
+        "no": "Styr maksimal utgangseffekt for EZ1-enheten",
+        "pl": "Steruj maksymalną mocą wyjściową urządzenia EZ1",
+        "ru": "Управление максимальной выходной мощностью устройства EZ1",
+        "sv": "Styr EZ1-enhetens maximala uteffekt"
         },
         "args": [ 
           {
@@ -28,13 +55,31 @@
               "en": "Maximum power in watts",
               "nl": "Maximaal vermogen in watt",
               "de": "Maximale Leistung in Watt",
-              "fr": "Puissance maximale en watts"
+              "fr": "Puissance maximale en watts",
+              "ar": "الحد الأقصى للقدرة بالواط",
+              "da": "Maksimal effekt i watt",
+              "es": "Potencia máxima en vatios",
+              "it": "Potenza massima in watt",
+              "ko": "최대 전력(와트)",
+              "no": "Maksimal effekt i watt",
+              "pl": "Maksymalna moc w watach",
+              "ru": "Максимальная мощность в ваттах",
+              "sv": "Maximal effekt i watt"
             },
             "example":{
               "en": "500",
               "fr": "500",
               "de": "500",
-              "nl": "500"
+              "nl": "500",
+              "ar": "500",
+              "da": "500",
+              "es": "500",
+              "it": "500",
+              "ko": "500",
+              "no": "500",
+              "pl": "500",
+              "ru": "500",
+              "sv": "500"
             }
           }
         ]
@@ -46,13 +91,31 @@
         "en": "Start EZ1 polling",
         "nl": "Start EZ1 polling",
         "de": "Umfrage EZ1 starten",
-        "fr": "Démarrer le sondage EZ1 "
+        "fr": "Démarrer le sondage EZ1 ",
+        "ar": "بدء استطلاع EZ1",
+        "da": "Start EZ1-aflæsning",
+        "es": "Iniciar consulta de EZ1",
+        "it": "Avvia il polling di EZ1",
+        "ko": "EZ1 폴링 시작",
+        "no": "Start EZ1-avlesning",
+        "pl": "Rozpocznij odpytywanie EZ1",
+        "ru": "Начать опрос EZ1",
+        "sv": "Starta EZ1-avläsning"
     },
     "hint": {
         "en": "This overrides pause end time",
         "nl": "Dit overschrijft de pauze eindtijd",
         "de": "Dies überschreibt die Pausenendzeit",
-        "fr": "Ceci remplace l'heure de fin de la pause"
+        "fr": "Ceci remplace l'heure de fin de la pause",
+        "ar": "سيؤدي هذا إلى تجاوز وقت انتهاء الإيقاف المؤقت",
+        "da": "Dette tilsidesætter pausens sluttid",
+        "es": "Esto reemplaza la hora de finalización de la pausa",
+        "it": "Questo sovrascrive l'ora di fine della pausa",
+        "ko": "일시 중지 종료 시간을 덮어씁니다",
+        "no": "Dette overstyrer sluttiden for pausen",
+        "pl": "Zastępuje czas zakończenia wstrzymania",
+        "ru": "Это заменяет время окончания паузы",
+        "sv": "Detta åsidosätter pausens sluttid"
         }
     },   
     {
@@ -61,13 +124,31 @@
         "en": "Pause EZ1 polling",
         "nl": "Pauzeer EZ1 polling",
         "de": "Umfrage EZ1 pausieren",
-        "fr": "Suspendre le EZ1 sondage"
+        "fr": "Suspendre le EZ1 sondage",
+        "ar": "إيقاف استطلاع EZ1 مؤقتًا",
+        "da": "Sæt EZ1-aflæsning på pause",
+        "es": "Pausar la consulta de EZ1",
+        "it": "Metti in pausa il polling di EZ1",
+        "ko": "EZ1 폴링 일시 중지",
+        "no": "Sett EZ1-avlesning på pause",
+        "pl": "Wstrzymaj odpytywanie EZ1",
+        "ru": "Приостановить опрос EZ1",
+        "sv": "Pausa EZ1-avläsning"
   },
   "hint": {
         "en": "This overrides pause start time",
         "nl": "Dit overschrijft de pauze starttijd",
         "de": "Dies überschreibt die Pausenstartzeit",
-        "fr": "Ceci remplace l'heure de début de la pause"
+        "fr": "Ceci remplace l'heure de début de la pause",
+        "ar": "سيؤدي هذا إلى تجاوز وقت بدء الإيقاف المؤقت",
+        "da": "Dette tilsidesætter pausens starttid",
+        "es": "Esto reemplaza la hora de inicio de la pausa",
+        "it": "Questo sovrascrive l'ora di inizio della pausa",
+        "ko": "일시 중지 시작 시간을 덮어씁니다",
+        "no": "Dette overstyrer starttiden for pausen",
+        "pl": "Zastępuje czas rozpoczęcia wstrzymania",
+        "ru": "Это заменяет время начала паузы",
+        "sv": "Detta åsidosätter pausens starttid"
   }
 },
  {
@@ -76,19 +157,46 @@
         "en": "Switch the EZ1 on or off",
         "nl": "Schakel de EZ1 aan of uit",
         "de": "Schalten Sie den EZ1 ein oder aus",
-        "fr": "Allumer ou éteindre l'EZ1"
+        "fr": "Allumer ou éteindre l'EZ1",
+        "ar": "تشغيل EZ1 أو إيقافه",
+        "da": "Tænd eller sluk EZ1",
+        "es": "Encender o apagar EZ1",
+        "it": "Accendi o spegni EZ1",
+        "ko": "EZ1 켜기 또는 끄기",
+        "no": "Slå EZ1 på eller av",
+        "pl": "Włącz lub wyłącz EZ1",
+        "ru": "Включить или выключить EZ1",
+        "sv": "Slå på eller av EZ1"
   },
       "titleFormatted": {  
         "en": "Switch the EZ1 [[state]]",
         "nl": "Schakel de EZ1 [[state]]",
         "de": "Schalten Sie den EZ1 [[state]]",
-        "fr": "[[state]] l'EZ1"
+        "fr": "[[state]] l'EZ1",
+        "ar": "[[state]] EZ1",
+        "da": "EZ1 [[state]]",
+        "es": "[[state]] EZ1",
+        "it": "[[state]] EZ1",
+        "ko": "EZ1 [[state]]",
+        "no": "EZ1 [[state]]",
+        "pl": "[[state]] EZ1",
+        "ru": "[[state]] EZ1",
+        "sv": "[[state]] EZ1"
   },
   "hint": {
         "en": "Turn solar panel converter on or off",
         "nl": "Schakel de omzetter aan of uit",
         "de": "Schalten Sie den Konverter ein oder aus.",
-        "fr": "Mettez le convertisseur en marche ou hors tension"
+        "fr": "Mettez le convertisseur en marche ou hors tension",
+        "ar": "تشغيل محول الألواح الشمسية أو إيقافه",
+        "da": "Tænd eller sluk solcellekonverteren",
+        "es": "Enciende o apaga el convertidor del panel solar",
+        "it": "Accendi o spegni il convertitore del pannello solare",
+        "ko": "태양광 패널 변환기를 켜거나 끕니다",
+        "no": "Slå solcelleomformeren på eller av",
+        "pl": "Włącz lub wyłącz konwerter panelu słonecznego",
+        "ru": "Включение или выключение преобразователя солнечной панели",
+        "sv": "Slå på eller av solpanelens omvandlare"
   },
           "args": [ 
           {
@@ -98,14 +206,27 @@
               "en": "on or off",
               "nl": "aan of uit",
               "de": "ein oder aus",
-              "fr": "Allumer ou éteindre"
+              "fr": "Allumer ou éteindre",
+              "ar": "تشغيل أو إيقاف",
+              "da": "tænd eller sluk",
+              "es": "encendido o apagado",
+              "it": "acceso o spento",
+              "ko": "켜기 또는 끄기",
+              "no": "på eller av",
+              "pl": "włącz lub wyłącz",
+              "ru": "включить или выключить",
+              "sv": "på eller av"
             },
             "filters": {
               "driver_id": "ez1"
             },
             "values": [
-              { "id": "on", "title": { "en": "on", "nl": "aan", "de": "ein", "fr": "Allumé" } },
-              { "id": "off", "title": { "en": "off", "nl": "uit", "de": "aus", "fr": "Éteint" } }
+              { "id": "on", "title": { "en": "on", "nl": "aan", "de": "ein", "fr": "Allumé",
+                "ar": "تشغيل", "da": "tændt", "es": "encendido", "it": "acceso", "ko": "켜기",
+                "no": "på", "pl": "włącz", "ru": "включено", "sv": "på" } },
+              { "id": "off", "title": { "en": "off", "nl": "uit", "de": "aus", "fr": "Éteint",
+               "ar": "إيقاف", "da": "slukket", "es": "apagado", "it": "spento", "ko": "끄기",
+               "no": "av", "pl": "wyłącz", "ru": "выключено", "sv": "av" } }
             ]
           }
         ]
@@ -119,13 +240,31 @@
     "en": "EZ1 connection error",
     "nl": "EZ1 verbinding fout",
     "de": "EZ1 Verbindungsfehler",
-    "fr": "Erreur de connexion EZ1"
+    "fr": "Erreur de connexion EZ1",
+    "ar": "خطأ في اتصال EZ1",
+    "da": "EZ1-forbindelsesfejl",
+    "es": "Error de conexión de EZ1",
+    "it": "Errore di connessione EZ1",
+    "ko": "EZ1 연결 오류",
+    "no": "EZ1-tilkoblingsfeil",
+    "pl": "Błąd połączenia EZ1",
+    "ru": "Ошибка подключения EZ1",
+    "sv": "EZ1-anslutningsfel"
             },
   "hint":   {
     "en": "Lets you know that the EZ1 has a connection error",
     "nl": "Laat je weten dat de EZ1 een verbindingsfout heeft",
     "de": "Informiert Sie darüber, dass die EZ1 einen Verbindungsfehler hat",
-    "fr": "Vous permet de savoir que l'EZ1 a une erreur de connexion"
+    "fr": "Vous permet de savoir que l'EZ1 a une erreur de connexion",
+    "ar": "يُعلمك بوجود خطأ في اتصال EZ1",
+    "da": "Giver dig besked, når EZ1 har en forbindelsesfejl",
+    "es": "Te avisa de que EZ1 tiene un error de conexión",
+    "it": "Ti avvisa che EZ1 ha un errore di connessione",
+    "ko": "EZ1 연결 오류가 발생하면 알려줍니다",
+    "no": "Varsler deg om at EZ1 har en tilkoblingsfeil",
+    "pl": "Powiadamia o błędzie połączenia EZ1",
+    "ru": "Сообщает об ошибке подключения EZ1",
+    "sv": "Meddelar dig om att EZ1 har ett anslutningsfel"
             },
   "tokens": [
             {
@@ -135,13 +274,31 @@
         "en": "Error message",
         "de": "Fehlermeldung",
         "fr": "Message d'erreur",
-        "nl": "Foutmelding"
+        "nl": "Foutmelding",
+        "ar": "رسالة الخطأ",
+        "da": "Fejlmeddelelse",
+        "es": "Mensaje de error",
+        "it": "Messaggio di errore",
+        "ko": "오류 메시지",
+        "no": "Feilmelding",
+        "pl": "Komunikat o błędzie",
+        "ru": "Сообщение об ошибке",
+        "sv": "Felmeddelande"
                 },
       "example":{
         "en": "No connection to EZ1",
         "fr": "Pas de connexion à l'EZ1",
         "de": "Keine Verbindung zu EZ1",
-        "nl": "Geen verbinding met EZ1"
+        "nl": "Geen verbinding met EZ1",
+        "ar": "لا يوجد اتصال بـ EZ1",
+        "da": "Ingen forbindelse til EZ1",
+        "es": "Sin conexión con EZ1",
+        "it": "Nessuna connessione a EZ1",
+        "ko": "EZ1에 연결되지 않음",
+        "no": "Ingen forbindelse til EZ1",
+        "pl": "Brak połączenia z EZ1",
+        "ru": "Нет соединения с EZ1",
+        "sv": "Ingen anslutning till EZ1"
                 }
              }
             ]
@@ -152,13 +309,31 @@
     "en": "EZ1 timeout",
     "nl": "EZ1 timeout",
     "de": "EZ1 Timeout",
-    "fr": "Timeout EZ1"
+    "fr": "Timeout EZ1",
+    "ar": "انتهاء مهلة EZ1",
+    "da": "EZ1-timeout",
+    "es": "Tiempo de espera agotado de EZ1",
+    "it": "Timeout EZ1",
+    "ko": "EZ1 시간 초과",
+    "no": "Tidsavbrudd for EZ1",
+    "pl": "Przekroczenie limitu czasu EZ1",
+    "ru": "Тайм-аут EZ1",
+    "sv": "Tidsgräns för EZ1"
             },
   "hint":   {
     "en": "Lets you know that the EZ1 has a timeout",
     "nl": " Laat je weten dat de EZ1 een timeout heeft",
     "de": "Informiert Sie darüber, dass die EZ1 einen Timeout hat",
-    "fr": "Vous permet de savoir que l'EZ1 a un timeout"
+    "fr": "Vous permet de savoir que l'EZ1 a un timeout",
+    "ar": "يُعلمك بانتهاء مهلة EZ1",
+    "da": "Giver dig besked, når EZ1 får timeout",
+    "es": "Te avisa de que EZ1 ha agotado el tiempo de espera",
+    "it": "Ti avvisa che EZ1 è andato in timeout",
+    "ko": "EZ1 시간 초과가 발생하면 알려줍니다",
+    "no": "Varsler deg når EZ1 får tidsavbrudd",
+    "pl": "Powiadamia o przekroczeniu limitu czasu EZ1",
+    "ru": "Сообщает о тайм-ауте EZ1",
+    "sv": "Meddelar dig när EZ1 får ett tidsgränsfel"
             },
   "tokens": [
             {
@@ -168,13 +343,31 @@
         "en": "Error message",
         "de": "Fehlermeldung",
         "fr": "Message d'erreur",
-        "nl": "Foutmelding"
+        "nl": "Foutmelding",
+        "ar": "رسالة الخطأ",
+        "da": "Fejlmeddelelse",
+        "es": "Mensaje de error",
+        "it": "Messaggio di errore",
+        "ko": "오류 메시지",
+        "no": "Feilmelding",
+        "pl": "Komunikat o błędzie",
+        "ru": "Сообщение об ошибке",
+        "sv": "Felmeddelande"
                 },
       "example":{
         "en": "EZ1 timeout",
         "fr": "Timeout EZ1",
         "de": "EZ1 Timeout",
-        "nl": "EZ1 timeout"
+        "nl": "EZ1 timeout",
+        "ar": "انتهاء مهلة EZ1",
+        "da": "EZ1-timeout",
+        "es": "Tiempo de espera agotado de EZ1",
+        "it": "Timeout EZ1",
+        "ko": "EZ1 시간 초과",
+        "no": "Tidsavbrudd for EZ1",
+        "pl": "Przekroczenie limitu czasu EZ1",
+        "ru": "Тайм-аут EZ1",
+        "sv": "Tidsgräns för EZ1"
                 }
              }
             ]
@@ -185,13 +378,31 @@
     "en": "EZ1 alarm",
     "nl": "EZ1 alarm",
     "de": "EZ1 Alarm",
-    "fr": "Alarme EZ1"
+    "fr": "Alarme EZ1",
+    "ar": "إنذار EZ1",
+    "da": "EZ1-alarm",
+    "es": "Alarma de EZ1",
+    "it": "Allarme EZ1",
+    "ko": "EZ1 경보",
+    "no": "EZ1-alarm",
+    "pl": "Alarm EZ1",
+    "ru": "Аварийный сигнал EZ1",
+    "sv": "EZ1-larm"
             },
   "hint":   {
     "en": "Lets you know that the EZ1 has an alarm",
     "nl": "Laat je weten dat de EZ1 een alarm heeft",
     "de": "Informiert Sie darüber, dass die EZ1 einen Alarm hat",
-    "fr": "Vous permet de savoir que l'EZ1 a une alarme"
+    "fr": "Vous permet de savoir que l'EZ1 a une alarme",
+    "ar": "يُعلمك بوجود إنذار في EZ1",
+    "da": "Giver dig besked, når EZ1 har en alarm",
+    "es": "Te avisa de que EZ1 tiene una alarma",
+    "it": "Ti avvisa che EZ1 ha un allarme",
+    "ko": "EZ1 경보가 발생하면 알려줍니다",
+    "no": "Varsler deg når EZ1 har en alarm",
+    "pl": "Powiadamia o alarmie EZ1",
+    "ru": "Сообщает о тревоге EZ1",
+    "sv": "Meddelar dig om att EZ1 har ett larm"
             },
   "tokens": [
             {
@@ -201,13 +412,31 @@
         "en": "Error message",
         "de": "Fehlermeldung",
         "fr": "Message d'erreur",
-        "nl": "Foutmelding"
+        "nl": "Foutmelding",
+        "ar": "رسالة الخطأ",
+        "da": "Fejlmeddelelse",
+        "es": "Mensaje de error",
+        "it": "Messaggio di errore",
+        "ko": "오류 메시지",
+        "no": "Feilmelding",
+        "pl": "Komunikat o błędzie",
+        "ru": "Сообщение об ошибке",
+        "sv": "Felmeddelande"
                 },
       "example":{
         "en": "DC1 short circuit",
         "fr": "Court-circuit DC1",
         "de": "Kurzschluss DC1",
-        "nl": "Kortsluiting DC1"
+        "nl": "Kortsluiting DC1",
+        "ar": "قصر كهربائي في DC1",
+        "da": "Kortslutning i DC1",
+        "es": "Cortocircuito en DC1",
+        "it": "Cortocircuito in DC1",
+        "ko": "DC1 단락",
+        "no": "Kortslutning i DC1",
+        "pl": "Zwarcie w DC1",
+        "ru": "Короткое замыкание в DC1",
+        "sv": "Kortslutning i DC1"
                 }
              }
             ]
@@ -220,13 +449,31 @@
         "en": "Power has changed",
         "nl": "Vermogen is veranderd",
         "de": "Leistung hat sich geändert",
-        "fr": "La puissance a changé"
+        "fr": "La puissance a changé",
+        "ar": "تغيرت القدرة",
+        "da": "Effekten er ændret",
+        "es": "La potencia ha cambiado",
+        "it": "La potenza è cambiata",
+        "ko": "전력이 변경됨",
+        "no": "Effekten er endret",
+        "pl": "Moc uległa zmianie",
+        "ru": "Мощность изменилась",
+        "sv": "Effekten har ändrats"
   },
     "hint": {
         "en": "Triggers when the EZ1 power changes",
         "nl": "Wordt geactiveerd als het vermogen van de EZ1 verandert",
         "de": "Wird ausgelöst, wenn sich die EZ1-Leistung ändert",
-        "fr": "Déclenché lorsque la puissance de l'EZ1 change"
+        "fr": "Déclenché lorsque la puissance de l'EZ1 change",
+        "ar": "يتم تشغيله عند تغير قدرة EZ1",
+        "da": "Udløses, når EZ1-effekten ændres",
+        "es": "Se activa cuando cambia la potencia de EZ1",
+        "it": "Si attiva quando cambia la potenza di EZ1",
+        "ko": "EZ1 전력이 변경되면 실행됩니다",
+        "no": "Utløses når EZ1-effekten endres",
+        "pl": "Uruchamia się, gdy zmieni się moc EZ1",
+        "ru": "Срабатывает при изменении мощности EZ1",
+        "sv": "Utlöses när EZ1-effekten ändras"
   },
     "tokens": [
     {
@@ -236,13 +483,31 @@
         "en": "New power",
         "de": "Neue Leistung",
         "fr": "Nouvelle puissance",
-        "nl": "Nieuw vermogen"
+        "nl": "Nieuw vermogen",
+        "ar": "القدرة الجديدة",
+        "da": "Ny effekt",
+        "es": "Nueva potencia",
+        "it": "Nuova potenza",
+        "ko": "새 전력",
+        "no": "Ny effekt",
+        "pl": "Nowa moc",
+        "ru": "Новая мощность",
+        "sv": "Ny effekt"
       },
       "example": {
         "en": "3500",
         "fr": "3500",
         "de": "3500",
-        "nl": "3500"
+        "nl": "3500",
+        "ar": "3500",
+        "da": "3500",
+        "es": "3500",
+        "it": "3500",
+        "ko": "3500",
+        "no": "3500",
+        "pl": "3500",
+        "ru": "3500",
+        "sv": "3500"
       }
     }
   ]
@@ -256,13 +521,31 @@
         "en": "EZ1 polling is !{{active|not active}}",
         "nl": "EZ1 polling is !{{actief|niet actief}}",
         "de": "EZ1-Abfrage ist !{{aktiv|nicht aktiv}}",
-        "fr": "Le sondage EZ1 est !{{actif|inactif}}"
+        "fr": "Le sondage EZ1 est !{{actif|inactif}}",
+        "ar": "استطلاع EZ1 !{{نشط|غير نشط}}",
+        "da": "EZ1-aflæsning er !{{aktiv|ikke aktiv}}",
+        "es": "La consulta de EZ1 está !{{activa|inactiva}}",
+        "it": "Il polling di EZ1 è !{{attivo|non attivo}}",
+        "ko": "EZ1 폴링이 !{{활성|비활성}} 상태입니다",
+        "no": "EZ1-avlesning er !{{aktiv|ikke aktiv}}",
+        "pl": "Odpytywanie EZ1 jest !{{aktywne|nieaktywne}}",
+        "ru": "Опрос EZ1 !{{активен|неактивен}}",
+        "sv": "EZ1-avläsning är !{{aktiv|inaktiv}}"
   },
     "hint": {
         "en": "Check if EZ1 polling is active or paused",
         "nl": "Controleer of EZ1 polling actief of gepauzeerd is",
         "de": "Überprüfen Sie, ob die EZ1-Abfrage aktiv oder pausiert ist",
-        "fr": "Vérifiez si le sondage EZ1 est actif ou en pause"
+        "fr": "Vérifiez si le sondage EZ1 est actif ou en pause",
+        "ar": "تحقق مما إذا كان استطلاع EZ1 نشطًا أو متوقفًا مؤقتًا",
+        "da": "Kontrollér, om EZ1-aflæsning er aktiv eller sat på pause",
+        "es": "Comprueba si la consulta de EZ1 está activa o en pausa",
+        "it": "Verifica se il polling di EZ1 è attivo o in pausa",
+        "ko": "EZ1 폴링이 활성 상태인지 일시 중지되었는지 확인합니다",
+        "no": "Kontroller om EZ1-avlesning er aktiv eller satt på pause",
+        "pl": "Sprawdź, czy odpytywanie EZ1 jest aktywne lub wstrzymane",
+        "ru": "Проверить, активен ли опрос EZ1 или приостановлен",
+        "sv": "Kontrollera om EZ1-avläsningen är aktiv eller pausad"
   }
 },
 {
@@ -271,13 +554,31 @@
         "en": "EZ1 status is !{{active|not active}}",
         "nl": "EZ1 status is !{{actief|niet actief}}",
         "de": "EZ1-Status ist !{{aktiv|nicht aktiv}}",
-        "fr": "Le statut EZ1 est !{{actif|inactif}}"
+        "fr": "Le statut EZ1 est !{{actif|inactif}}",
+        "ar": "حالة EZ1 !{{نشطة|غير نشطة}}",
+        "da": "EZ1-status er !{{aktiv|ikke aktiv}}",
+        "es": "El estado de EZ1 está !{{activo|inactivo}}",
+        "it": "Lo stato di EZ1 è !{{attivo|non attivo}}",
+        "ko": "EZ1 상태가 !{{활성|비활성}}입니다",
+        "no": "EZ1-status er !{{aktiv|ikke aktiv}}",
+        "pl": "Stan EZ1 jest !{{aktywny|nieaktywny}}",
+        "ru": "Статус EZ1 !{{активен|неактивен}}",
+        "sv": "EZ1-status är !{{aktiv|inaktiv}}"
   },
     "hint": {
         "en": "Check if EZ1 status is active or not",
         "nl": "Controleer of EZ1 status actief is of niet",
         "de": "Überprüfen Sie, ob der EZ1-Status aktiv ist oder nicht",
-        "fr": "Vérifiez si le statut EZ1 est actif ou inactif"
+        "fr": "Vérifiez si le statut EZ1 est actif ou inactif",
+        "ar": "تحقق مما إذا كانت حالة EZ1 نشطة أم لا",
+        "da": "Kontrollér, om EZ1-status er aktiv eller ej",
+        "es": "Comprueba si el estado de EZ1 está activo o no",
+        "it": "Verifica se lo stato di EZ1 è attivo o meno",
+        "ko": "EZ1 상태가 활성인지 확인합니다",
+        "no": "Kontroller om EZ1-status er aktiv eller ikke",
+        "pl": "Sprawdź, czy stan EZ1 jest aktywny",
+        "ru": "Проверить, активен ли статус EZ1",
+        "sv": "Kontrollera om EZ1-status är aktiv eller inte"
   }
 }
 ]
