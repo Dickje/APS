@@ -103,5 +103,8 @@
   },
   "1.4.7": {
     "en": "Resolved an issue that settings were not saved"
+  },
+  "1.5.0": {
+    "en": "Added languages and changed the 'energy reset' for the next day (ECU)"
   }
 }
