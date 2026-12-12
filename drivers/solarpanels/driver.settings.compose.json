@@ -74,7 +74,7 @@
      "ru": "Интервал опроса",
      "sv": "Avläsningsintervall"
    },
-   "default": 15,
+   "default": 30,
    "units": {
      "en": "minutes",
      "nl": "minuten",

@@ -1344,7 +1344,8 @@
         "meter_power.exported",
         "measure_voltage",
         "measure_temperature",
-        "inverters_online"
+        "inverters_online",
+        "polling_active"
       ],
       "capabilitiesOptions": {
         "meter_power.lifetime": {
@@ -1362,6 +1363,9 @@
             "pl": "Całkowita produkcja",
             "ru": "Общая выработка",
             "sv": "Total produktion"
+          },
+          "units": {
+            "en": "MWh"
           },
           "icon": "assets/icons/lifetime.svg"
         },
@@ -1928,6 +1932,29 @@
         "meter_power",
         "measure_polling"
       ],
+      "capabilitiesOptions": {
+        "meter_power.lifetime": {
+          "title": {
+            "en": "Total production",
+            "nl": "Totale productie",
+            "fr": "Production totale",
+            "de": "Gesamtproduktion",
+            "ar": "إجمالي الإنتاج",
+            "da": "Samlet produktion",
+            "es": "Producción total",
+            "it": "Produzione totale",
+            "ko": "총 생산량",
+            "no": "Total produksjon",
+            "pl": "Całkowita produkcja",
+            "ru": "Общая выработка",
+            "sv": "Total produktion"
+          },
+          "units": {
+            "en": "MWh"
+          },
+          "icon": "assets/icons/lifetime.svg"
+        }
+      },
       "class": "solarpanel",
       "platforms": [
         "local"
@@ -1955,6 +1982,11 @@
         {
           "id": "add_devices",
           "template": "add_devices"
+        }
+      ],
+      "repair": [
+        {
+          "id": "enterkeys"
         }
       ],
       "id": "solarpanels",
@@ -2035,7 +2067,7 @@
                 "ru": "Интервал опроса",
                 "sv": "Avläsningsintervall"
               },
-              "default": 15,
+              "default": 30,
               "units": {
                 "en": "minutes",
                 "nl": "minuten",
@@ -2518,6 +2550,32 @@
       "insights": false,
       "icon": "/assets/icons/peak_power.svg"
     },
+    "polling_active": {
+      "type": "boolean",
+      "title": {
+        "en": "Polling active",
+        "nl": "Polling actief",
+        "fr": "Polling actif",
+        "de": "Polling aktiv",
+        "ar": "الاستعلام نشط",
+        "da": "Polling aktiv",
+        "es": "Sondeo activo",
+        "it": "Polling attivo",
+        "ko": "폴링 활성",
+        "no": "Polling aktiv",
+        "pl": "Odpytywanie aktywne",
+        "ru": "Опрос активен",
+        "sv": "Polling aktiv"
+      },
+      "uiComponent": "sensor",
+      "getable": true,
+      "setable": false,
+      "units": {
+        "en": ""
+      },
+      "insights": false,
+      "icon": "/assets/icons/refresh.svg"
+    },
     "set_DevicePower": {
       "type": "string",
       "title": {
@@ -2565,7 +2623,7 @@
       "getable": true,
       "setable": false,
       "units": {
-        "en": "kWh"
+        "en": "MWh"
       },
       "insights": true,
       "icon": "/assets/icons/measure_power.svg"

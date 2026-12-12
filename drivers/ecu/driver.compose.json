@@ -13,9 +13,10 @@
     "meter_power.exported",
     "measure_voltage",
     "measure_temperature",
-    "inverters_online"
+    "inverters_online",
+    "polling_active"
   ],
-"capabilitiesOptions": {
+  "capabilitiesOptions": {
     "meter_power.lifetime": {
       "title": {
         "en": "Total production",
@@ -32,7 +33,10 @@
         "ru": "Общая выработка",
         "sv": "Total produktion"
       },
-      "icon": "assets/icons/lifetime.svg"  
+      "units": {
+        "en": "MWh"
+      },
+      "icon": "assets/icons/lifetime.svg"
     },
     "meter_power.exported": {
       "title": {
@@ -50,10 +54,9 @@
         "ru": "Выработка за сегодня",
         "sv": "Produktion idag"
       },
-      "icon": "assets/icons/measure_power.svg"  
+      "icon": "assets/icons/measure_power.svg"
     }
   },
-
   "platforms": [
     "local"
   ],

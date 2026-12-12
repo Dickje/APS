@@ -1,0 +1,22 @@
+{
+  "type": "boolean",
+  "title": { "en": "Polling active",
+             "nl": "Polling actief",
+             "fr": "Polling actif",
+             "de": "Polling aktiv",
+             "ar": "الاستعلام نشط",
+             "da": "Polling aktiv",
+             "es": "Sondeo activo",
+             "it": "Polling attivo",
+             "ko": "폴링 활성",
+             "no": "Polling aktiv",
+             "pl": "Odpytywanie aktywne",
+             "ru": "Опрос активен",
+             "sv": "Polling aktiv" },
+  "uiComponent": "sensor",
+  "getable": true,
+  "setable": false,
+  "units": { "en": ""},
+  "insights": false,
+  "icon" : "/assets/icons/refresh.svg"
+}

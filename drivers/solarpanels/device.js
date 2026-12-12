@@ -3,16 +3,9 @@
 const Homey = require('homey');
 const MyApi = require('./api');
 const { setCapabilities } = require('../../lib/setWebAPIcapabilities');
-const { isValidTimeFormat, isPaused } = require('../../lib/apslib');
+const { isPaused } = require('../../lib/apslib');
 const { changeSettings } = require('../../lib/changeSettings');
 
-let pauseStartStr;
-let pauseEndStr;
-let pollingInterval=30;
-let pause_by_flowcard;
-let polling_on = true;
-let measure_polling;
- 
 module.exports = class MyWebApi extends Homey.Device {
 
   /**
@@ -20,179 +13,156 @@ module.exports = class MyWebApi extends Homey.Device {
    */
   async onInit() {
     try {
-    console.log('Initializing solarpanel');
+      console.log('Initializing solarpanel');
 
-    await setCapabilities.call(this)
-    await this.unsetWarning();
-    pause_by_flowcard = await this.getSetting('pause_by_flowcard');
-    console.log('Solarpanel has been initialized');
-    // Get polling settings (normalize: trim, fallback when empty)
-    {
-      const s = this.getSetting('pause_start');
-      pauseStartStr = (typeof s === 'string' && s.trim() !== '') ? s.trim() : '23:00';
+      await setCapabilities.call(this)
+      //await this.unsetWarning();
+      //pause_by_flowcard = await this.getSetting('pause_by_flowcard');
+      console.log('Solarpanel has been initialized');
+      // Get polling settings (normalize: trim, fallback when empty)
+
+      await this.getAppSettings();
+
+      this.homey.flow.getConditionCard('WEB_polling_active').registerRunListener(async () => {
+        return this.PollingActive;
+      })
+
+      this.homey.flow.getActionCard('polling_pause_panel').registerRunListener(async () => {
+        console.log('Flowcard polling_pause_panel triggered');
+        this.PollingActive = false;
+      });
+
+      this.homey.flow.getActionCard('polling_start_panel').registerRunListener(async () => {
+        console.log('Flowcard polling_start_panel triggered');
+        this.PollingActive = true;
+      });
+
+      this.homey.flow.getActionCard('polling_reset').registerRunListener(async () => {
+        console.log('Flowcard pollingcounter_reset');
+        this.polling_counter = 0;
+        await this.setStoreValue('measure_polling', this.polling_counter);
+      });
+
+      this.polling_counter = await this.getStoreValue('measure_polling');
+      if (this.polling_counter === undefined) {
+        this.polling_counter = 1;
+      }
+      const settings = this.getSettings();
+      console.log('Alle settings voor WEB:', settings);
+
+      this.pollLoop(); // Get data and repeat
+    } catch (error) {
+      console.log("Error initializing device", error);
     }
-    {
-      const e = this.getSetting('pause_end');
-      pauseEndStr = (typeof e === 'string' && e.trim() !== '') ? e.trim() : '05:00';
-    }
-    {
-      const p = this.getSetting('poll_interval');
-      const pi = Number.parseInt(p, 10);
-      pollingInterval = Number.isInteger(pi) ? pi : 30;
-      if (isNaN(pollingInterval) || pollingInterval < 1) { pollingInterval = 30; }
-    }
 
-    this.homey.flow.getConditionCard('WEB_polling_active').registerRunListener(async() => {
-      return polling_on; })
+  }
 
-    this.homey.flow.getActionCard('polling_pause_panel').registerRunListener(async () => {
-      console.log('Flowcard polling_pause_panel triggered');
-      polling_on = false;});
+  getAppSettings = async () => {
+    console.log('Getting app settings for', this.getName())
+    const storedPauseStartStr = this.getStoreValue('pause_start');
+    const storedPauseEndStr = this.getStoreValue('pause_end');
+    const storedPollingInterval = this.getStoreValue('poll_interval');
+    const storedPauseByFlowcard = this.getStoreValue('pause_by_flowcard');
 
-    this.homey.flow.getActionCard('polling_start_panel').registerRunListener(async () => {
-      console.log('Flowcard polling_start_panel triggered');
-      polling_on = true;});
+    // Getsetting used, to be backwards compatible
+    this.pauseStartStr = storedPauseStartStr ?? await this.homey.settings.get('pause_start') ?? '23:00';
+    this.pauseEndStr = storedPauseEndStr ?? await this.homey.settings.get('pause_end') ?? '05:00';
+    this.pollingInterval = storedPollingInterval ?? await this.homey.settings.get('poll_interval') ?? 30;
+    this.pause_by_flowcard = storedPauseByFlowcard ?? await this.getSetting('pause_by_flowcard') ?? false;
+    this.PollingActive = true;
 
-    this.homey.flow.getActionCard('polling_reset').registerRunListener(async () => {
-      console.log('Flowcard pollingcounter_reset');
-      measure_polling = 0;
-      await this.setStoreValue('measure_polling', measure_polling);});
-    
-    measure_polling = await this.getStoreValue('measure_polling');
-    if (measure_polling === undefined){
-      measure_polling = 1;
-    }
+    this.storeAppValues;
+  }
 
-    // await this.setSettings({
-    //   pause_start: pauseStartStr,
-    //   pause_end: pauseEndStr,
-    //   poll_interval: pollingInterval,
-    //   pause_by_flowcard: pause_by_flowcard,
-    //   polling_on: polling_on
-    // })
-
-    const settings = this.getSettings();
-    console.log('Alle settings voor WEB:', settings);
-
-    this.pollLoop(); // Get data and repeat
-  }catch(error){
-   console.log("Error initializing device", error);
- }
-
-    }
+  storeAppValues = async () => {
+    await this.setStoreValue('pause_start', this.pauseStartStr);
+    await this.setStoreValue('pause_end', this.pauseEndStr);
+    await this.setStoreValue('poll_interval', this.pollingInterval);
+    await this.setStoreValue('pause_by_flowcard', this.pause_by_flowcard);
+  }
 
   async getTodaysEnergy() {
     console.log('Get todays energy called');
 
-    try{
-    var sid=''; // System ID
-    var apiKey='';
-    var apiSecret='';
-    //const API_error = this.homey.flow.getDeviceTriggerCard('API_call_rejected')
-
-    sid = this.homey.settings.get("sid");
-    apiKey =  this.homey.settings.get("apiKey");
-    apiSecret = this.homey.settings.get("apiSecret");
-
-    const dateToday = this.epochToDate(Date.now().toString());
-
-    console.log(dateToday);
-
-    const DeviceApi = new MyApi;
-    const ApiResult = await DeviceApi.fetchData('/user/api/v2/systems/summary/' + sid , ' ', 'GET', apiKey, apiSecret);
-     
-    const total_energy = ApiResult.data.lifetime*1;
-    const year_energy = ApiResult.data.year*1;
-    const month_energy = ApiResult.data.month*1;
-    const meter_todays_energy = ApiResult.data.today*1;
-    measure_polling = await this.getStoreValue('measure_polling');
-
-    console.log('Total energy',total_energy);
-    console.log('Year energy', year_energy);
-    console.log('Month energy', month_energy);
-    console.log('Todays energy', meter_todays_energy);
-    console.log('Measure polling', measure_polling);
-    console.log('Polling interval', pollingInterval,'\n');
-
-    await this.setCapabilityValue("total_energy",Math.round(total_energy));
-    await this.setCapabilityValue("year_energy",Math.round(year_energy));
-    await this.setCapabilityValue("month_energy",Math.round(100*month_energy)/100);
-    await this.setCapabilityValue("meter_power",Math.round(100*meter_todays_energy)/100);
-    await this.setCapabilityValue("measure_polling", measure_polling);
-  
-    console.log('Solarpanel data updated','\n');
-        
-  }catch(error) {
-    console.log('Error fetching todays energy:', error.message);
-
-    let errorDetails;
     try {
+      const sid = this.getStoreValue("sid") ?? this.homey.settings.get("sid");
+      const apiKey = this.getStoreValue("apiKey") ?? this.homey.settings.get("apiKey");
+      const apiSecret = this.getStoreValue("apiSecret") ?? this.homey.settings.get("apiSecret");
+
+      const DeviceApi = new MyApi;
+      const ApiResult = await DeviceApi.fetchData('/user/api/v2/systems/summary/' + sid, ' ', 'GET', apiKey, apiSecret);
+
+      const total_energy = ApiResult.data.lifetime / 1000;
+      const year_energy = ApiResult.data.year * 1;
+      const month_energy = ApiResult.data.month * 1;
+      const meter_todays_energy = ApiResult.data.today * 1;
+      this.polling_counter = await this.getStoreValue('measure_polling');
+
+      await this.setCapabilityValue("total_energy", Math.round(100 * total_energy) / 100);
+      await this.setCapabilityValue("year_energy", Math.round(year_energy));
+      await this.setCapabilityValue("month_energy", Math.round(100 * month_energy) / 100);
+      await this.setCapabilityValue("meter_power", Math.round(100 * meter_todays_energy) / 100);
+      await this.setCapabilityValue("measure_polling", this.polling_counter);
+
+      console.log('Solarpanel data updated', '\n');
+
+    } catch (error) {
+      console.log('Error fetching todays energy:', error.message);
+
+      let errorDetails;
+      try {
         errorDetails = JSON.parse(error.message);
-    } catch (parseError) {
+      } catch (parseError) {
         errorDetails = { message: error.message, code: null };
-    }
-    const API_error = this.homey.flow.getDeviceTriggerCard('API_call_rejected')
-    if (errorDetails.message === 'API call rejected') {
+      }
+      const API_error = this.homey.flow.getDeviceTriggerCard('API_call_rejected')
+      if (errorDetails.message === 'API call rejected') {
         console.log('Triggering API call rejected flow card');
         const errorMessage = this.homey.__('API call rejected');
         await API_error.trigger(this, { 'API_return_code': errorDetails.code, 'API_return_message': errorMessage });
-    }
-  };
-}
- 
-   
-  epochToDate(epoch) {
-    try {
-      let date = new Date(epoch*1); //* 1 for typeconversion string to number
-      let year = date.getFullYear();
-      let month = String(date.getMonth() + 1).padStart(2, '0'); // January is 0, so add 1
-      let day = String(date.getDate()).padStart(2, '0'); // The last bit makes sure that the result is two digits
-      return `${year}-${month}-${day}`;
-    } catch (error){
-      console.log('Error in epochToDate ', error);
-      return
-    }
+      }
+    };
   }
 
   async onAdded() {
     this.log('Solarpanel has been added');
     //this.log('Mydevice', returndata);
-     }
+  }
 
-async onSettings({ oldSettings, newSettings, changedKeys }) {
-  try {
-    console.log('Solarpanel settings where changed');
-    console.log('🔧 Old settings:', oldSettings);
-    console.log('🆕 New settings:', newSettings);
-    console.log('🔑 Changed keys:', changedKeys);
+  async onSettings({ oldSettings, newSettings, changedKeys }) {
+    try {
+      console.log('Solarpanel settings where changed');
+      console.log('🔧 Old settings:', oldSettings);
+      console.log('🆕 New settings:', newSettings);
+      console.log('🔑 Changed keys:', changedKeys);
 
-    const updatedSettings = await changeSettings.call(this, oldSettings, newSettings, changedKeys);
-  
-    //Restart polling to reflect changes
-    setImmediate(async () => {
-      try {
-        await this.pollLoop(); 
-      } catch (err) {
-        this.error('Error restarting pollLoop:', err);
-      }
-    });
-    //   await this.setSettings({
-    //   pause_start: pauseStartStr,
-    //   pause_end: pauseEndStr,
-    //   poll_interval: pollingInterval,
-    //   pause_by_flowcard: pause_by_flowcard
-    // })
+      const updatedSettings = await changeSettings.call(this, oldSettings, newSettings, changedKeys);
+      this.storeAppValues;
+      //Restart polling to reflect changes
+      setImmediate(async () => {
+        try {
+          await this.pollLoop();
+        } catch (err) {
+          this.error('Error restarting pollLoop:', err);
+        }
+      });
+      //   await this.setSettings({
+      //   pause_start: pauseStartStr,
+      //   pause_end: pauseEndStr,
+      //   poll_interval: pollingInterval,
+      //   pause_by_flowcard: pause_by_flowcard
+      // })
 
-  // Combine all messages into a single return value
-  //Promise.resolve().then(() => this.onInit()); // To prevent that setSettings is still running when callin onInit
-  return updatedSettings;
+      // Combine all messages into a single return value
+      //Promise.resolve().then(() => this.onInit()); // To prevent that setSettings is still running when callin onInit
+      return updatedSettings;
 
-  } catch (err) {
-    console.log(`❌ Error in onSettings: ${err.message}`);
-    throw err;
-  } 
+    } catch (err) {
+      console.log(`❌ Error in onSettings: ${err.message}`);
+      throw err;
+    }
 
-}
+  }
 
   async onRenamed(name) {
     this.log('Solarpanel was renamed to ', name);
@@ -201,51 +171,30 @@ async onSettings({ oldSettings, newSettings, changedKeys }) {
   async onDeleted() {
     this.log('Solarpanel has been deleted');
     this.homey.clearTimeout;
-    this.homey.clearInterval;
     this.destroy();
   }
 
-async pollLoop() {
-  try {
-      
-  if (!isValidTimeFormat(pauseStartStr)) {
-    console.log("pause_start is no valid time!")
-    return;
-  }
-  if (!isValidTimeFormat(pauseEndStr)) {
-    console.log("pause_end is no valid time!");
-    return;
-  }
-  if (isNaN(pollingInterval) || pollingInterval < 1) {
-    console.log("poll_interval must be greater or equal to 1.");
-    return;
-  }
+  async pollLoop() {
+    try {
 
-  // this.homey.flow.getConditionCard('WEB_polling_active').registerRunListener(async() => {
-  //     return polling_on;
-  // })
-
-  try {
-    pause_by_flowcard = this.getSetting('pause_by_flowcard');
-    if (!isPaused( pauseStartStr, pauseEndStr, pollingInterval, pause_by_flowcard, polling_on, this.homey, "solarpanel")) {
-      console.log(`⏸️ Web polling paused between ${pauseStartStr} and ${pauseEndStr}.`);
-      await Promise.all([
-        console.log('Polling active, getting data from web API'),
-        await this.getTodaysEnergy(),
-        measure_polling = measure_polling + 1,
-        await this.setStoreValue('measure_polling', measure_polling)
-      ]);
+      // this.pause_by_flowcard = this.getSetting('pause_by_flowcard');
+      const deviceName = this.getName();
+      if (!isPaused(this.pauseStartStr, this.pauseEndStr, this.pause_by_flowcard, this.PollingActive, this.homey, deviceName)) {
+        console.log(`⏸️ Web polling paused between ${this.pauseStartStr} and ${this.pauseEndStr}.`);
+        await Promise.all([
+          console.log('Polling active, getting data from web API'),
+          await this.getTodaysEnergy(),
+          this.polling_counter = this.polling_counter + 1,
+          await this.setStoreValue('measure_polling', this.polling_counter)
+        ]);
+      }
+    } finally {
+      this.pollingInterval = parseInt(this.getSetting('poll_interval'));
+      console.log(`⏸️ Polling on web is running at an interval of ${this.pollingInterval} minutes`);
+      this.homey.setTimeout(() => this.pollLoop(), this.pollingInterval * 60 * 1000);
     }
-  } catch (err) {
-    console.warn("Polling error:", err);
-  } finally {
-    pollingInterval = parseInt(this.getSetting('poll_interval'));
-    console.log(`⏸️ Polling on web is running at an interval of ${pollingInterval} minutes`);
-    setTimeout(() => this.pollLoop(), pollingInterval * 60 * 1000);
-  }
-} catch (err) {
+  } catch(err) {
     console.log(`❌ Error in pollLoop: ${err.message}`);
-  }
-};
+  };
 
 }

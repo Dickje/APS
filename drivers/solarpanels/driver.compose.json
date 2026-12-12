@@ -9,6 +9,28 @@
     "meter_power",
     "measure_polling"
   ], 
+  "capabilitiesOptions": {
+    "meter_power.lifetime": {
+      "title": {
+        "en": "Total production",
+        "nl": "Totale productie",
+        "fr": "Production totale",
+        "de": "Gesamtproduktion",
+        "ar": "إجمالي الإنتاج",
+        "da": "Samlet produktion",
+        "es": "Producción total",
+        "it": "Produzione totale",
+        "ko": "총 생산량",
+        "no": "Total produksjon",
+        "pl": "Całkowita produkcja",
+        "ru": "Общая выработка",
+        "sv": "Total produktion"
+      },
+      "units": { "en": "MWh"},
+      "icon": "assets/icons/lifetime.svg"  
+    }
+    },
+  
 
   "class": "solarpanel",
      "platforms": [
@@ -36,5 +58,10 @@
        "id": "add_devices",
        "template": "add_devices"
     } 
+    ],
+    "repair": [
+    {
+      "id": "enterkeys"
+     }
     ]
 }

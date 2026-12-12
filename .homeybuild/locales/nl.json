@@ -1,7 +1,7 @@
 {
     "pair": {
     "ecu": {
-      "title": "Voer de gegevens van uw ECU in"
+      "title": "Voer het IP-adres van de ECU in"
     },
     "ez1": {
       "title": "Voer het IP-adres van uw EZ1 in"
@@ -15,14 +15,6 @@
     "api_key": "APsystems API-sleutel",
     "system_identity": "APsystems-systeemidentiteit"
   },
-    "repair": {
-    "ecurep": {
-      "title": "Voer de (gewijzigde) gegevens van uw ECU in"
-    },
-    "ip_address": "IP-adres",
-    "connect": "Verbinden"
-  },
-
     "IP_address_saved": "Het IP adres van __setting__ is nu __value__.",
     "IP_address_invalid": "Het IP adres is ongeldig.",
     "ECU_ID_saved": "ECU serienummer is nu __value__.",

@@ -17,7 +17,7 @@
   "uiComponent": "sensor",
   "getable": true,
   "setable": false,
-  "units": { "en": "kWh"},
+  "units": { "en": "MWh"},
   "insights": true,
    "icon" : "/assets/icons/measure_power.svg"
 }

@@ -7,7 +7,6 @@ const ECU_connector = require('./ecu_connector');
 const { changeSettings, sendNotification } = require('../../lib/changeSettings');
 
 let buffer = '';
-let peak_power = 0;
 let maxPossiblePower = 20000;
 let lastPower = 0;
 let ECU_query = 'APS1100160001'; // ECU command to get ECU data like inverter count, power for the day and firmware version
@@ -27,16 +26,6 @@ module.exports = class MyECU extends Homey.Device {
       await setCapabilities.call(this);
       await this.getAppSettings();
 
-      this.ECU_address = await this.homey.settings.get('ECU_address') ?? '';
-      this.ECU_ID = await this.homey.settings.get('ECU_ID') ?? '';
-      this.invertersOnline = 0;
-      //this.pause_by_flowcard = await this.getSetting('pause_by_flowcard');
-      // this.pauseStartStr = await this.getSetting('pause_start');
-      // this.pauseEndStr = await this.getSetting('pause_end');
-      // this.pollingInterval = await this.getSetting('poll_interval');
-      this.PollingActive = true;
-
-
       await this.setCapabilityValue("peak_power", null);
 
       this.homey.flow.getConditionCard('All_Inverters_Online').registerRunListener(async (args) => {
@@ -46,12 +35,16 @@ module.exports = class MyECU extends Homey.Device {
 
       this.homey.flow.getActionCard('polling_pause_ECU').registerRunListener(() => {
         console.log('Flowcard polling_pause_ECU triggered');
+        this.setCapabilityValue("polling_active", false);
         this.PollingActive = false;
+        this.pollLoop();
       });
 
       this.homey.flow.getActionCard('polling_start_ECU').registerRunListener(() => {
         console.log('Flowcard polling_start_ECU triggered');
+        this.setCapabilityValue("polling_active", true);
         this.PollingActive = true;
+        this.pollLoop();
       });
 
       this.homey.flow.getConditionCard('ECU_polling_active').registerRunListener(() => {
@@ -59,40 +52,19 @@ module.exports = class MyECU extends Homey.Device {
         return this.PollingActive;
       })
 
-      //console.log("Get ECU pause, start and interval");
-      // Normalize settings: trim strings and provide safe defaults when empty
-      // {
-      //   const s = await this.homey.settings.get('pause_start');
-      //   this.pauseStartStr = (typeof s === 'string' && s.trim() !== '') ? s.trim() : '23:00';
-      // }
-      // {
-      //   const e = await this.homey.settings.get('pause_end');
-      //   this.pauseEndStr = (typeof e === 'string' && e.trim() !== '') ? e.trim() : '05:00';
-      // }
-
-      // {
-      //   const p = await this.homey.settings.get('poll_interval');
-      //   const pi = Number.parseInt(p, 10);
-      //   this.pollingInterval = Number.isInteger(pi) ? pi : 5;
-      //   if (isNaN(this.pollingInterval) || this.pollingInterval < 1) { this.pollingInterval = 5; }
-      // }
-
       console.log("Getting firmware and # of inverters")
-      await this.getFirmwareAndInverters(await this.getECUbuffer());
+      //await this.getFirmwareAndInverters(await this.getECUbuffer());
+      await this.getFirmwareAndInverters(await this.getECUdata(ECU_query, '', this.ECU_address));
 
       //Checks the time every 10 minutes and calls datareset
       console.log("Interval set");
-      this.dataTimer = this.homey.setInterval(() => { this.datareset(); }, 10 * 60 * 1000);
-
+      //this.dataTimer = this.homey.setInterval(() => { this.datareset(); }, 10 * 60 * 1000);
+      this.homey.setInterval(() => { this.datareset(); }, 10 * 60 * 1000);
       // Get data and repeat
-      this.pollTimer = this.homey.setTimeout(() => this.pollLoop(), this.pollingInterval * 60 * 1000);
+      this.homey.setInterval(() => this.pollLoop(), this.pollingInterval * 60 * 1000);
       this.pollLoop();
 
-      const settings = this.getSettings();
-      console.log('Alle settings voor ECU:', settings);
-
-      console.log('ECU has been initialized');
-      console.log('');
+      console.log('ECU has been initialized', '\n');
 
     } catch (err) {
       console.log(`Error initializing ECU: ${err.message}`);
@@ -100,40 +72,32 @@ module.exports = class MyECU extends Homey.Device {
   };
 
   getAppSettings = async () => {
+    console.log('Getting app settings for', this.getName())
     const storedPauseStartStr = this.getStoreValue('pause_start');
     const storedPauseEndStr = this.getStoreValue('pause_end');
     const storedPollingInterval = this.getStoreValue('poll_interval');
     const storedPauseByFlowcard = this.getStoreValue('pause_by_flowcard');
+    const storedECU_address = this.getStoreValue('ECU_address');
 
-    if (storedPauseStartStr === null || storedPauseStartStr === undefined) {
-      this.pauseStartStr = '23:00';
-      // this.setStoreValue('pause_start', this.pauseStartStr);
-    } else {
-      this.pauseStartStr = storedPauseStartStr;
-    }
+    // getSetting used, to be backward compatible
+    // this.pauseStartStr = storedPauseStartStr ?? await this.homey.settings.get('pause_start') ?? '23:00';
+    // this.pauseEndStr = storedPauseEndStr ?? await this.homey.settings.get('pause_end') ?? '05:00';
+    // this.pollingInterval = storedPollingInterval ?? await this.homey.settings.get('poll_interval') ?? 5;
+    // this.pause_by_flowcard = storedPauseByFlowcard ?? await this.getSetting('pause_by_flowcard') ?? false;
+    // this.ECU_address = storedECU_address ?? await this.homey.settings.get('ECU_address') ?? null;
+    // this.ECU_ID = storedECU_ID ?? await this.homey.settings.get('ECU_ID') ?? null;
 
-    if (storedPauseEndStr === null || storedPauseEndStr === undefined) {
-      this.pauseEndStr = '05:00';
-      //await this.setStoreValue('pause_end', this.pauseEndStr);
-    } else {
-      this.pauseEndStr = storedPauseEndStr;
-    }
+    this.pauseStartStr = await this.getSetting('pause_start') ?? storedPauseStartStr ?? '23:00';
+    this.pauseEndStr = await this.getSetting('pause_end') ?? storedPauseEndStr ?? '05:00';
+    this.pollingInterval = await this.getSetting('poll_interval') ?? storedPollingInterval ?? 5;
+    this.pause_by_flowcard = await this.getSetting('pause_by_flowcard') ?? storedPauseByFlowcard ?? false;
+    this.ECU_address = await this.getSetting('ECU_address') ?? storedECU_address ?? null;
+    this.ECU_ID = await this.getSetting('ECU_ID') ?? null;
 
-    if (storedPollingInterval === null || storedPollingInterval === undefined) {
-      this.pollingInterval = 5;
-      //await this.setStoreValue('poll_interval', this.pollingInterval);
-    } else {
-      this.pollingInterval = storedPollingInterval;
-    }
+    this.peak_power = 0;
+    this.PollingActive = true;
 
-    if (storedPauseByFlowcard === null || storedPauseByFlowcard === undefined) {
-      this.pause_by_flowcard = false;
-      //await this.setStoreValue('pause_by_flowcard', this.pause_by_flowcard);
-    } else {
-      this.pause_by_flowcard = storedPauseByFlowcard;
-    }
-
-    this.storeAppValues;
+    await this.storeAppValues();
   }
 
   storeAppValues = async () => {
@@ -141,47 +105,8 @@ module.exports = class MyECU extends Homey.Device {
     await this.setStoreValue('pause_end', this.pauseEndStr);
     await this.setStoreValue('poll_interval', this.pollingInterval);
     await this.setStoreValue('pause_by_flowcard', this.pause_by_flowcard);
+    await this.setStoreValue('ECU_address', this.ECU_address);
   }
-
-
-  getInverterBuffer = async () => {
-    console.log('');
-    console.log('Getting inverter buffer data');
-    try {
-      buffer = await this.getECUdata(Inverter_query, this.ECU_ID, this.ECU_address);
-      console.log('Type of buffer:', typeof (buffer));
-      if (buffer != null) {
-        this.hexdumpall(buffer);
-        return buffer;
-      } else {
-        console.log('No valid buffer received from ECU.');
-        return null;
-      }
-    } catch (err) {
-      console.log(`❌ Error in getInverterBufferData: ${err.message}`);
-      return null;
-    }
-  };
-
-
-  getECUbuffer = async () => {
-    console.log('');
-    console.log('Getting ECU buffer data from IP ', this.ECU_address);
-    try {
-      buffer = await this.getECUdata(ECU_query, '', this.ECU_address);
-      console.log('Type of buffer:', typeof (buffer));
-      if (buffer != null) {
-        this.hexdumpall(buffer);
-        return buffer;
-      } else {
-        console.log('No valid buffer received from ECU.');
-        return null;
-      }
-    } catch (err) {
-      console.log(`❌ Error in getECUbufferData: ${err.message}`);
-      return null;
-    }
-  };
 
   getInverterdata = async (buffer) => {
     console.log('');
@@ -236,7 +161,8 @@ module.exports = class MyECU extends Homey.Device {
 
       const currentPower = ((buffer[31] << 24) | (buffer[32] << 16) | (buffer[33] << 8) | buffer[34]) >>> 0;
       const todaysEnergy = (((buffer[35] << 24) | (buffer[36] << 16) | (buffer[37] << 8) | buffer[38]) >>> 0) / 100;
-      const lifetimeEnergy = (((buffer[27] << 24) | (buffer[28] << 16) | (buffer[29] << 8) | buffer[30]) >>> 0) / 10;
+      const lifetimeEnergy = (((buffer[27] << 24) | (buffer[28] << 16) | (buffer[29] << 8) | buffer[30]) >>> 0) / 10000;
+      const lifetimeEnergyRounded = Math.round(lifetimeEnergy * 100) / 100
 
       this.invertersOnline = parseInt(buffer[49], 10);
       console.log('currentPower', currentPower);
@@ -244,31 +170,24 @@ module.exports = class MyECU extends Homey.Device {
       console.log('lifetime energy', lifetimeEnergy);
       console.log('Inverters online', this.invertersOnline, '\n');
 
-      if (currentPower > peak_power && currentPower <= maxPossiblePower) {
-        peak_power = currentPower;
+      if (currentPower > this.peak_power && currentPower <= maxPossiblePower) {
+        this.peak_power = currentPower ?? 0;
       }
-      console.log('Peak power', peak_power);
 
       if (currentPower > maxPossiblePower) {
         await sendNotification.call(this, `Unrealistic power value (${currentPower} kW). 
                  Probably a communication error. ECU response: ${buffer}`);
       } else { await this.setCapabilityValue("measure_power", currentPower); }
 
-
-      await this.setCapabilityValue("meter_power.lifetime", lifetimeEnergy);
+      await this.setCapabilityValue("meter_power.lifetime", lifetimeEnergyRounded);
       await this.setCapabilityValue("meter_power.exported", todaysEnergy);
       await this.setCapabilityValue("inverters_online", String(this.invertersOnline) + "/" + String(this.invertersPresent));
-      await this.setCapabilityValue("peak_power", peak_power);
+      await this.setCapabilityValue("peak_power", this.peak_power);
       if (this.invertersOnline == 0) {
-        // await this.setCapabilityValue("measure_power", null);
-        // await this.setCapabilityValue("measure_voltage", null);
-        // await this.setCapabilityValue("measure_temperature", null);
-        const rstCapabilities = [
-          "measure power",
+        this.setCapabilitiesToNull([
+          "measure_power",
           "measure_voltage",
-          "measure_temperature"
-        ]
-        this.setCapabilitiesToNull(rstCapabilities);
+          "measure_temperature"]);
       }
 
       if (lastPower !== currentPower) {
@@ -287,13 +206,8 @@ module.exports = class MyECU extends Homey.Device {
 
   async onSettings({ oldSettings, newSettings, changedKeys }) {
     try {
-      this.log('ECU settings were changed');
-      console.log('🔧 Old settings:', oldSettings);
-      console.log('🆕 New settings:', newSettings);
-      console.log('🔑 Changed keys:', changedKeys);
-
       const updatedSettings = await changeSettings.call(this, oldSettings, newSettings, changedKeys);
-      this.storeAppValues;
+      await this.storeAppValues();
 
       //Restart polling to reflect changes
       setImmediate(async () => {
@@ -303,9 +217,7 @@ module.exports = class MyECU extends Homey.Device {
           this.error('Error restarting pollLoop:', err);
         }
       });
-
       return updatedSettings;
-
     } catch (err) {
       console.log(`❌ Error in onSettings: ${err.message}`);
       throw err;
@@ -392,81 +304,67 @@ module.exports = class MyECU extends Homey.Device {
 
   async pollLoop() {
     try {
-
+      await this.setCapabilityValue("polling_active", this.PollingActive);
       if (!isPaused(
         this.pauseStartStr,
         this.pauseEndStr,
-        this.pollingInterval,
         this.pause_by_flowcard,
         this.PollingActive, this.homey, "ECU")) {
 
         console.log('Polling active, getting data from ECU'),
-          InverterBuffer = await this.getInverterBuffer()
+          //InverterBuffer = await this.getInverterBuffer()
+          InverterBuffer = await this.getECUdata(Inverter_query, this.ECU_ID, this.ECU_address);
+
 
         if (InverterBuffer != null) {
+          //this.hexdumpall(buffer);
+          this.hexdumpall(InverterBuffer);
           await this.getInverterdata(InverterBuffer)
           await this.sleep(2000);
-          ECUbuffer = await this.getECUbuffer()
+          // ECUbuffer = await this.getECUbuffer()
+          ECUbuffer = await this.getECUdata(ECU_query, '', this.ECU_address)
         }
 
         if (ECUbuffer != null) {
+          //this.hexdumpall(buffer);
+          this.hexdumpall(ECUbuffer);
           await this.getPowerData(ECUbuffer),
             await this.getFirmwareAndInverters(ECUbuffer)
         }
 
       } else {
         console.log('⏸️ Polling is paused currently.');
-        const rstCapabilities = [
+
+        this.setCapabilitiesToNull([
           "measure_power",
-          "peak_power",
           "measure_voltage",
           "measure_temperature",
           "inverters_online",
-        ];
-        this.setCapabilitiesToNull(rstCapabilities);
+        ]);
+
+
       }
     } catch (err) {
       console.log(`❌ Error in pollLoop: ${err.message}`);
     };
   }
 
-
-
   async datareset() {
     try {
       const time = getTime(this.homey);
       const hour = parseInt(time.split(':')[0]);
-      //if (hour === 0 || hour === "00") { // Reset data aftermidnight
       if (hour >= 0 && hour < 2) { // Reset data aftermidnight
         console.log("Data reset");
-        const rstCapabilities = [
-          "measure_power",
-          "peak_power",
-          "meter_power.exported",
-          "measure_voltage",
-          "measure_temperature",
-          "inverters_online",
-        ];
 
-        this.setCapabilitiesToNull(rstCapabilities);
-        //await this.setCapabilityValue("peak_power", null); // Does only need to be reset after midnight
-        // const rstCapabilities = [
-        //   "measure_power",
-        //   "peak_power",
-        //   "meter_power.exported",
-        //   "measure_voltage",
-        //   "measure_temperature",
-        //   "inverters_online",
-        // ];
-
-        //   for (const capability of rstCapabilities) {
-        //     await this.setCapabilityValue(capability, null);
-        //   }
-
-        // await this.setCapabilityValue("meter_power.exported", null);
-        // await this.setCapabilityValue("measure_voltage", null);
-        // await this.setCapabilityValue("measure_temperature", null);
-        // await this.setCapabilityValue("inverters_online", null);  
+        this.setCapabilitiesToNull(
+          ["measure_power",
+            "peak_power",
+            "meter_power.exported",
+            "measure_voltage",
+            "measure_temperature",
+            "inverters_online",
+          ]);
+        this.peak_power = 0;
       }
     } catch (err) {
       console.log(`❌ Error in datareset: ${err.message}`);
@@ -474,14 +372,6 @@ module.exports = class MyECU extends Homey.Device {
   };
 
   async setCapabilitiesToNull(rstCapabilities) {
-    // const rstCapabilities = [
-    //   "measure_power",
-    //   "meter_power.exported",
-    //   "measure_voltage",
-    //   "measure_temperature",
-    //   "inverters_online",
-    // ];
-
     try {
       for (const capability of rstCapabilities) {
         await this.setCapabilityValue(capability, null);
@@ -491,8 +381,6 @@ module.exports = class MyECU extends Homey.Device {
       console.log("Error resetting ECU capabilities:", error);
     }
   }
-
-
 
   async sleep(ms) {
     return new Promise(resolve => setTimeout(resolve, ms));
@@ -504,8 +392,8 @@ module.exports = class MyECU extends Homey.Device {
 
   async onDeleted() {
     this.log('ECU has been deleted');
-    this.homey.clearTimeout(this.pollTimer);
-    this.homey.clearInterval(this.dataTimer);
+    this.homey.clearTimeout();
+    this.homey.clearInterval();
     this.destroy();
   };
 }

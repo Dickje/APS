@@ -15,13 +15,6 @@
         "api_key": "Clé API APsystems",
         "system_identity": "Identité du système APsystems"
     },
-    "repair": {
-        "ecurep": {
-            "title": "Saisissez les informations (modifiées) de votre ECU"
-        },
-        "ip_address": "Adresse IP",
-        "connect": "Connecter"
-    },
     "IP_address_saved": "L'adresse IP de __setting__ est maintenant __value__.",
     "IP_address_invalid": "Il s'agit d'une adresse IP invalide.",
     "ECU_ID_saved": "Le numéro de série de l'ECU est maintenant __value__.",

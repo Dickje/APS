@@ -15,13 +15,6 @@
         "api_key": "APsystems API-Schlüssel",
         "system_identity": "APsystems-Systemidentität"
     },
-    "repair": {
-        "ecurep": {
-            "title": "Geben Sie die (geänderten) Daten Ihrer ECU ein"
-        },
-        "ip_address": "IP-Adresse",
-        "connect": "Verbinden"
-    },
     "IP_address_saved": "Die IP-Adresse von __setting__ ist jetzt __value__.",
     "IP_address_invalid": "Dies ist eine ungültige IP-Adresse.",
     "ECU_ID_saved": "Die ECU-Seriennummer ist jetzt __value__.",
@@ -42,7 +35,7 @@
     "pause_by_flowcard_false": "Polling über Flowcard für __setting__ deaktiviert.",
     "pause_by_flowcard_incorrect": "Fehler bei der Änderung der Umfrageauswahl",
     "API call rejected": "API-Aufruf abgelehnt",
-    "maxDevicePower_incorrect": "Die Leistung muss ein ganzes Zahl von __min__ bis __max__ sein.",
+    "maxDevicePower_incorrect": "Die Leistung muss eine ganze Zahl von __min__ bis __max__ sein.",
     "Input_is_no_number": "Die Eingabe ist keine gültige Zahl.",
     "connection_error": "Keine Verbindung zum Gerät",
     "timeout_error": "Keine Antwort vom Gerät",
