@@ -1,8 +1,8 @@
 {
-"actions":[
-        {
- "id": "polling_pause_panel",
-    "title": {
+  "actions": [
+    {
+      "id": "polling_pause_panel",
+      "title": {
         "en": "Pause solarpanel polling",
         "nl": "Pauzeer zonnepaneel polling",
         "de": "Solarpanel-Abfrage anhalten",
@@ -16,8 +16,8 @@
         "pl": "Wstrzymaj odpytywanie paneli słonecznych",
         "ru": "Приостановить опрос солнечных панелей",
         "sv": "Pausa avläsningen av solpaneler"
-  },
-  "hint": {
+      },
+      "hint": {
         "en": "This overrides pause start time",
         "nl": "Dit overschrijft de pauze starttijd",
         "de": "Dies überschreibt die Pausenstartzeit",
@@ -31,11 +31,11 @@
         "pl": "Zastępuje czas rozpoczęcia wstrzymania",
         "ru": "Это заменяет время начала паузы",
         "sv": "Detta åsidosätter pausens starttid"
-  }
-},
-{
-"id": "polling_start_panel",
-    "title": { 
+      }
+    },
+    {
+      "id": "polling_start_panel",
+      "title": {
         "en": "Start solarpanel polling",
         "nl": "Start zonnepaneel polling",
         "de": "Solarpanel-Abfrage starten",
@@ -49,8 +49,8 @@
         "pl": "Rozpocznij odpytywanie paneli słonecznych",
         "ru": "Начать опрос солнечных панелей",
         "sv": "Starta avläsningen av solpaneler"
-    },              
-    "hint": {
+      },
+      "hint": {
         "en": "This overrides pause end time",
         "nl": "Dit overschrijft de pauze eindtijd",
         "de": "Dies überschreibt die Pausenendzeit",
@@ -64,27 +64,27 @@
         "pl": "Zastępuje czas zakończenia wstrzymania",
         "ru": "Это заменяет время окончания паузы",
         "sv": "Detta åsidosätter pausens sluttid"
-  }
-},
-{
-"id": "polling_reset",
-    "title": { 
-      "en": "Reset polling counter",
-      "nl": "Reset polling teller",
-      "fr": "Réinitialiser le compteur de sondage",
-      "de": "Polling-Zähler zurücksetzen",
-      "ar": "إعادة تعيين عداد الاستطلاع",
-      "da": "Nulstil pollingtælleren",
-      "es": "Restablecer el contador de consultas",
-      "it": "Reimposta il contatore di polling",
-      "ko": "폴링 카운터 초기화",
-      "no": "Tilbakestill pollingtelleren",
-      "pl": "Zresetuj licznik odpytywania",
-      "ru": "Сбросить счетчик опросов",
-      "sv": "Återställ avläsningsräknaren"
+      }
     },
+    {
+      "id": "polling_reset",
+      "title": {
+        "en": "Reset polling counter",
+        "nl": "Reset polling teller",
+        "fr": "Réinitialiser le compteur de sondage",
+        "de": "Polling-Zähler zurücksetzen",
+        "ar": "إعادة تعيين عداد الاستطلاع",
+        "da": "Nulstil pollingtælleren",
+        "es": "Restablecer el contador de consultas",
+        "it": "Reimposta il contatore di polling",
+        "ko": "폴링 카운터 초기화",
+        "no": "Tilbakestill pollingtelleren",
+        "pl": "Zresetuj licznik odpytywania",
+        "ru": "Сбросить счетчик опросов",
+        "sv": "Återställ avläsningsräknaren"
+      },
       "hint": {
-        "en": "Reset the counter to zero"               ,
+        "en": "Reset the counter to zero",
         "nl": "Zet de teller weer op nul",
         "de": "Den Zähler auf Null zurücksetzen",
         "fr": "Réinitialiser le compteur à zéro",
@@ -97,13 +97,13 @@
         "pl": "Zresetuj licznik do zera",
         "ru": "Сбросить счетчик до нуля",
         "sv": "Återställ räknaren till noll"
-  }
-}     
-],
-"triggers": [
+      }
+    }
+  ],
+  "triggers": [
     {
- "id": "API_call_rejected",
-    "title": {
+      "id": "API_call_rejected",
+      "title": {
         "en": "API call rejected ",
         "nl": "API-aanroep afgewezen",
         "de": "API-Aufruf abgelehnt",
@@ -117,8 +117,8 @@
         "pl": "Odrzucono wywołanie API",
         "ru": "Вызов API отклонен",
         "sv": "API-anrop avvisat"
-  },
-    "hint": {
+      },
+      "hint": {
         "en": "Check your API settings and amount of calls",
         "nl": "Controleer uw API-instellingen en het aantal oproepen",
         "de": "Überprüfen Sie Ihre API-Einstellungen und die Anzahl der Aufrufe",
@@ -132,12 +132,12 @@
         "pl": "Sprawdź ustawienia API i liczbę wywołań",
         "ru": "Проверьте настройки API и количество вызовов",
         "sv": "Kontrollera API-inställningarna och antalet anrop"
-  },
-     "tokens": [
-    {    
-      "name": "API_return_code",
-      "type": "number",
-      "title": {
+      },
+      "tokens": [
+        {
+          "name": "API_return_code",
+          "type": "number",
+          "title": {
             "en": "API Return Code",
             "nl": "API Retourcode",
             "de": "API-Rückgabecode",
@@ -151,12 +151,12 @@
             "pl": "Kod odpowiedzi API",
             "ru": "Код ответа API",
             "sv": "API-returkod"
-      }
-    },
-    {    
-      "name": "API_return_message",
-      "type": "string",
-      "title": {
+          }
+        },
+        {
+          "name": "API_return_message",
+          "type": "string",
+          "title": {
             "en": "API Return Message",
             "nl": "API Retourbericht",
             "de": "API-Rückgabemeldung",
@@ -170,13 +170,15 @@
             "pl": "Komunikat odpowiedzi API",
             "ru": "Сообщение ответа API",
             "sv": "API-returmeddelande"
-      }
-    }]
+          }
+        }
+      ]
     }
-],
-"conditions":[
-{"id": "WEB_polling_active",
-    "title": {
+  ],
+  "conditions": [
+    {
+      "id": "WEB_polling_active",
+      "title": {
         "en": "WEB polling is !{{active|not active}}",
         "nl": "WEB polling is !{{actief|niet actief}}",
         "de": "WEB-Abfrage ist !{{aktiv|nicht aktiv}}",
@@ -190,8 +192,8 @@
         "pl": "Odpytywanie WEB jest !{{aktywne|nieaktywne}}",
         "ru": "Опрос WEB !{{активен|неактивен}}",
         "sv": "WEB-avläsning är !{{aktiv|inaktiv}}"
-  },
-    "hint": {
+      },
+      "hint": {
         "en": "Check if WEB polling is active or paused",
         "nl": "Controleer of WEB polling actief of gepauzeerd is",
         "de": "Überprüfen Sie, ob die WEB-Abfrage aktiv oder pausiert ist",
@@ -205,7 +207,27 @@
         "pl": "Sprawdź, czy odpytywanie WEB jest aktywne lub wstrzymane",
         "ru": "Проверить, активен ли опрос WEB или приостановлен",
         "sv": "Kontrollera om WEB-avläsningen är aktiv eller pausad"
-  }
-}
-]
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "id": "energy_token",
+      "title": {
+        "en": "Energy produced so far",
+        "nl": "De tot nu toe geproduceerde energie",
+        "de": "Bis jetzt erzeugte Energie",
+        "fr": "Énergie produite jusqu'à présent",
+        "ar": "الطاقة المنتجة حتى الآن",
+        "da": "Energi produceret hidtil",
+        "es": "Energía producida hasta ahora",
+        "it": "Energia prodotta finora",
+        "ko": "지금까지 생산된 에너지",
+        "no": "Energi produsert så langt",
+        "pl": "Dotychczas wyprodukowana energia",
+        "ru": "Произведенная до настоящего времени энергия",
+        "sv": "Energi som producerats hittills"
+      }
+    }
+  ]
 }

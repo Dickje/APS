@@ -79,6 +79,8 @@ module.exports = class MyECU extends Homey.Device {
     const storedPauseByFlowcard = this.getStoreValue('pause_by_flowcard');
     const storedECU_address = this.getStoreValue('ECU_address');
 
+    console.log('Settings', this.homey.settings.get('ECU_address'))
+
     // getSetting used, to be backward compatible
     // this.pauseStartStr = storedPauseStartStr ?? await this.homey.settings.get('pause_start') ?? '23:00';
     // this.pauseEndStr = storedPauseEndStr ?? await this.homey.settings.get('pause_end') ?? '05:00';
@@ -91,9 +93,13 @@ module.exports = class MyECU extends Homey.Device {
     this.pauseEndStr = await this.getSetting('pause_end') ?? storedPauseEndStr ?? '05:00';
     this.pollingInterval = await this.getSetting('poll_interval') ?? storedPollingInterval ?? 5;
     this.pause_by_flowcard = await this.getSetting('pause_by_flowcard') ?? storedPauseByFlowcard ?? false;
-    this.ECU_address = await this.getSetting('ECU_address') ?? storedECU_address ?? null;
-    this.ECU_ID = await this.getSetting('ECU_ID') ?? null;
+    //this.ECU_address = await this.getSetting('ECU_address') ?? storedECU_address ?? null;
+    this.ECU_address = this.homey.settings.get('ECU_address') ?? storedECU_address ?? null;
+    //this.ECU_ID = await this.getSetting('ECU_ID') ?? null;
+    this.ECU_ID = this.homey.settings.get("ECU_ID") ?? null;
 
+    await this.setSettings({ 'ECU_address': this.ECU_address });
+    await this.setSettings({ 'ECU_ID': this.ECU_ID });
     this.peak_power = 0;
     this.PollingActive = true;
 

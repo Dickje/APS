@@ -3,7 +3,7 @@
 const Homey = require('homey');
 const MyApi = require('./api');
 const { setCapabilities } = require('../../lib/setWebAPIcapabilities');
-const { isPaused } = require('../../lib/apslib');
+const { isPaused, getTime } = require('../../lib/apslib');
 const { changeSettings } = require('../../lib/changeSettings');
 
 module.exports = class MyWebApi extends Homey.Device {
@@ -16,10 +16,8 @@ module.exports = class MyWebApi extends Homey.Device {
       console.log('Initializing solarpanel');
 
       await setCapabilities.call(this)
-      //await this.unsetWarning();
-      //pause_by_flowcard = await this.getSetting('pause_by_flowcard');
+
       console.log('Solarpanel has been initialized');
-      // Get polling settings (normalize: trim, fallback when empty)
 
       await this.getAppSettings();
 
@@ -43,12 +41,19 @@ module.exports = class MyWebApi extends Homey.Device {
         await this.setStoreValue('measure_polling', this.polling_counter);
       });
 
+      // this.energyToken = await this.homey.flow.createToken("energy_token", {
+      //   type: "number",
+      //   title: "Produced energy"
+      // })
+
       this.polling_counter = await this.getStoreValue('measure_polling');
       if (this.polling_counter === undefined) {
         this.polling_counter = 1;
       }
       const settings = this.getSettings();
       console.log('Alle settings voor WEB:', settings);
+
+      this.homey.setInterval(() => { this.datareset(); }, 10 * 60 * 1000);
 
       this.pollLoop(); // Get data and repeat
     } catch (error) {
@@ -96,6 +101,10 @@ module.exports = class MyWebApi extends Homey.Device {
       const year_energy = ApiResult.data.year * 1;
       const month_energy = ApiResult.data.month * 1;
       const meter_todays_energy = ApiResult.data.today * 1;
+      //await this.energyToken.setValue(meter_todays_energy);
+
+      console.log('vandaag', meter_todays_energy);
+
       this.polling_counter = await this.getStoreValue('measure_polling');
 
       await this.setCapabilityValue("total_energy", Math.round(100 * total_energy) / 100);
@@ -124,9 +133,24 @@ module.exports = class MyWebApi extends Homey.Device {
     };
   }
 
+  async datareset() {
+    try {
+      const time = getTime(this.homey);
+      const hour = parseInt(time.split(':')[0]);
+      if (hour >= 0 && hour < 2) { // Reset data aftermidnight
+        console.log("Data reset");
+
+        await this.setCapabilityValue("meter_power", null);
+
+        //await this.energyToken.setValue(null);
+      }
+    } catch (err) {
+      console.log(`❌ Error in datareset: ${err.message}`);
+    }
+  };
+
   async onAdded() {
     this.log('Solarpanel has been added');
-    //this.log('Mydevice', returndata);
   }
 
   async onSettings({ oldSettings, newSettings, changedKeys }) {
@@ -171,6 +195,7 @@ module.exports = class MyWebApi extends Homey.Device {
   async onDeleted() {
     this.log('Solarpanel has been deleted');
     this.homey.clearTimeout;
+    this.homey.clearInterval;
     this.destroy();
   }
 
